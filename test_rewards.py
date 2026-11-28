@@ -25,6 +25,15 @@ ALIGNMENT_MODES = (
     "alignment_potential",
 )
 
+WEIGHT_MODES = (
+    "alignment_linear_w001",
+    "alignment_linear_w005",
+    "alignment_quadratic_w001",
+    "alignment_quadratic_w005",
+)
+
+ALL_ALIGNMENT_MODES = ALIGNMENT_MODES + WEIGHT_MODES
+
 
 # ============================================================
 # SYNTHETIC OBSERVATION
@@ -93,9 +102,9 @@ class RewardTests(unittest.TestCase):
             )
         )
 
-    # --------------------------------------------------------
+    # ========================================================
     # DEFAULT AND SURVIVAL
-    # --------------------------------------------------------
+    # ========================================================
 
     def test_default(self):
 
@@ -172,9 +181,9 @@ class RewardTests(unittest.TestCase):
             0.1
         )
 
-    # --------------------------------------------------------
+    # ========================================================
     # GEOMETRY
-    # --------------------------------------------------------
+    # ========================================================
 
     def test_center_distance(self):
 
@@ -231,9 +240,9 @@ class RewardTests(unittest.TestCase):
             0.5
         )
 
-    # --------------------------------------------------------
+    # ========================================================
     # LINEAR ALIGNMENT
-    # --------------------------------------------------------
+    # ========================================================
 
     def test_linear_center(self):
 
@@ -262,9 +271,9 @@ class RewardTests(unittest.TestCase):
             0.0
         )
 
-    # --------------------------------------------------------
+    # ========================================================
     # QUADRATIC ALIGNMENT
-    # --------------------------------------------------------
+    # ========================================================
 
     def test_quadratic_center(self):
 
@@ -293,9 +302,9 @@ class RewardTests(unittest.TestCase):
             0.0
         )
 
-    # --------------------------------------------------------
+    # ========================================================
     # ALIGNMENT PENALTY
-    # --------------------------------------------------------
+    # ========================================================
 
     def test_penalty_center(self):
 
@@ -324,9 +333,9 @@ class RewardTests(unittest.TestCase):
             -0.02
         )
 
-    # --------------------------------------------------------
+    # ========================================================
     # ALIGNMENT PROGRESS
-    # --------------------------------------------------------
+    # ========================================================
 
     def test_progress_improving(self):
 
@@ -370,9 +379,9 @@ class RewardTests(unittest.TestCase):
             0.0
         )
 
-    # --------------------------------------------------------
+    # ========================================================
     # POTENTIAL-BASED ALIGNMENT
-    # --------------------------------------------------------
+    # ========================================================
 
     def test_potential_improving(self):
 
@@ -460,9 +469,132 @@ class RewardTests(unittest.TestCase):
 
         self.assertAlmostEqual(total, expected)
 
-    # --------------------------------------------------------
+    # ========================================================
+    # ALIGNMENT WEIGHT SENSITIVITY
+    # ========================================================
+
+    def test_alignment_weights(self):
+
+        expected_weights = {
+            "alignment_linear_w001": 0.01,
+            "alignment_linear": 0.02,
+            "alignment_linear_w005": 0.05,
+
+            "alignment_quadratic_w001": 0.01,
+            "alignment_quadratic": 0.02,
+            "alignment_quadratic_w005": 0.05,
+        }
+
+        for mode, weight in expected_weights.items():
+
+            with self.subTest(mode=mode):
+
+                reward = make_reward(mode)
+
+                self.assertAlmostEqual(
+                    reward.weight,
+                    weight
+                )
+
+                self.assertAlmostEqual(
+                    reward.bonus(self.transition(0, 0)),
+                    weight
+                )
+
+                self.assertEqual(
+                    default_models(mode),
+                    ("baseline",)
+                )
+
+                self.assertAlmostEqual(
+                    reward.config()["alignment_weight"],
+                    weight
+                )
+
+                self.assertAlmostEqual(
+                    reward.diagnostics()["alignment_weight"],
+                    weight
+                )
+
+    def test_linear_weight_sensitivity(self):
+
+        modes = {
+            "alignment_linear_w001": 0.01,
+            "alignment_linear": 0.02,
+            "alignment_linear_w005": 0.05,
+        }
+
+        for mode, weight in modes.items():
+
+            with self.subTest(mode=mode):
+
+                reward = make_reward(mode)
+
+                for distance in (
+                    0, 0.25, 0.5, 0.75, 1, 1.5
+                ):
+
+                    expected = weight * max(
+                        0.0, 1.0 - distance
+                    )
+
+                    self.assertAlmostEqual(
+                        reward.bonus(
+                            self.transition(0, distance)
+                        ),
+                        expected
+                    )
+
+    def test_quadratic_weight_sensitivity(self):
+
+        modes = {
+            "alignment_quadratic_w001": 0.01,
+            "alignment_quadratic": 0.02,
+            "alignment_quadratic_w005": 0.05,
+        }
+
+        for mode, weight in modes.items():
+
+            with self.subTest(mode=mode):
+
+                reward = make_reward(mode)
+
+                for distance in (
+                    0, 0.25, 0.5, 0.75, 1, 1.5
+                ):
+
+                    expected = weight * max(
+                        0.0, 1.0 - distance ** 2
+                    )
+
+                    self.assertAlmostEqual(
+                        reward.bonus(
+                            self.transition(0, distance)
+                        ),
+                        expected
+                    )
+
+    def test_weight_variants_terminal(self):
+
+        ctx = replace(
+            self.ctx,
+            terminated=True,
+            episode_done=True,
+            raw_reward=-1.0
+        )
+
+        for mode in WEIGHT_MODES:
+
+            with self.subTest(mode=mode):
+
+                self.assertEqual(
+                    make_reward(mode).shape(ctx),
+                    -1.0
+                )
+
+    # ========================================================
     # COMMON ALIGNMENT TESTS
-    # --------------------------------------------------------
+    # ========================================================
 
     def test_terminal_handling(self):
 
@@ -473,7 +605,7 @@ class RewardTests(unittest.TestCase):
             raw_reward=-1.0
         )
 
-        for mode in ALIGNMENT_MODES:
+        for mode in ALL_ALIGNMENT_MODES:
 
             if mode == "alignment_potential":
                 continue
@@ -500,7 +632,7 @@ class RewardTests(unittest.TestCase):
             next_state=state
         )
 
-        for mode in ALIGNMENT_MODES:
+        for mode in ALL_ALIGNMENT_MODES:
 
             with self.subTest(mode=mode):
 
@@ -509,9 +641,9 @@ class RewardTests(unittest.TestCase):
                     0.0
                 )
 
-    # --------------------------------------------------------
+    # ========================================================
     # HISTORY AND REGISTRY
-    # --------------------------------------------------------
+    # ========================================================
 
     def test_history_isolation(self):
 
@@ -539,7 +671,7 @@ class RewardTests(unittest.TestCase):
             ("baseline",)
         )
 
-        for mode in ALIGNMENT_MODES:
+        for mode in ALL_ALIGNMENT_MODES:
 
             self.assertEqual(
                 default_models(mode),

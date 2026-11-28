@@ -489,6 +489,49 @@ REGISTRY = {
 }
 
 
+# ============================================================
+# ALIGNMENT WEIGHT SENSITIVITY
+# ============================================================
+
+class LinearAlignmentW001(LinearAlignmentReward):
+    weight = 0.01
+
+
+class LinearAlignmentW005(LinearAlignmentReward):
+    weight = 0.05
+
+
+class QuadraticAlignmentW001(QuadraticAlignmentReward):
+    weight = 0.01
+
+
+class QuadraticAlignmentW005(QuadraticAlignmentReward):
+    weight = 0.05
+
+
+REGISTRY.update({
+    "alignment_linear_w001": RewardSpec(
+        LinearAlignmentW001,
+        ("baseline",)
+    ),
+
+    "alignment_linear_w005": RewardSpec(
+        LinearAlignmentW005,
+        ("baseline",)
+    ),
+
+    "alignment_quadratic_w001": RewardSpec(
+        QuadraticAlignmentW001,
+        ("baseline",)
+    ),
+
+    "alignment_quadratic_w005": RewardSpec(
+        QuadraticAlignmentW005,
+        ("baseline",)
+    ),
+})
+
+
 REWARD_MODES = tuple(REGISTRY)
 
 
