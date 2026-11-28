@@ -1,25 +1,22 @@
-"""Training-only reward strategies.
-
-Add new experiments to REGISTRY below.
-Never change a registered experiment after collecting results.
-Register a new name instead.
-"""
+"""Selected reward strategies for Flappy Bird DQN experiments."""
 
 from dataclasses import dataclass
 from collections import deque
-from math import isfinite
+from math import isfinite, exp
 from typing import Any, Mapping, Sequence
 
 
 # ============================================================
-# REWARD CONFIGURATION
+# FROZEN REWARD CONFIGURATION
 # ============================================================
 
-SURVIVAL_BONUS = 0.05
+SURVIVAL_WEIGHT = 0.025
+SURVIVAL_REFERENCE_STEPS = 100
 
 ALIGNMENT_WEIGHT = 0.02
 
-GAMMA = 0.99
+PIPE_QUADRATIC_WEIGHT = 0.005
+PIPE_PROGRESSIVE_CAP = 10
 
 
 # ============================================================
@@ -29,18 +26,14 @@ GAMMA = 0.99
 SCREEN_WIDTH = 288
 SCREEN_HEIGHT = 512
 
-PLAYER_WIDTH = 34
 PLAYER_HEIGHT = 24
+PLAYER_X = int(SCREEN_WIDTH * 0.2)
 
 PIPE_WIDTH = 52
 PIPE_GAP = 100
 PIPE_VEL_X = -4
 
-PLAYER_X = int(SCREEN_WIDTH * 0.2)
-
-PLAYER_CENTER_OFFSET = (
-    PLAYER_HEIGHT / 2 / SCREEN_HEIGHT
-)
+PLAYER_CENTER_OFFSET = PLAYER_HEIGHT / 2 / SCREEN_HEIGHT
 
 NORMALIZED_PIPE_WIDTH = PIPE_WIDTH / SCREEN_WIDTH
 NORMALIZED_PIPE_GAP = PIPE_GAP / SCREEN_HEIGHT
@@ -49,7 +42,7 @@ NORMALIZED_PIPE_VEL_X = PIPE_VEL_X / SCREEN_WIDTH
 
 
 # ============================================================
-# CONTEXT
+# REWARD CONTEXT
 # ============================================================
 
 @dataclass(frozen=True)
@@ -80,7 +73,7 @@ class EpisodeResult:
 
 
 # ============================================================
-# ALIGNMENT HELPERS
+# ALIGNMENT GEOMETRY
 # ============================================================
 
 @dataclass(frozen=True)
@@ -99,7 +92,6 @@ class PipeGap:
 
 
 def visible_pipes(state):
-    """Extract valid visible pipe gaps from observations."""
 
     if len(state) != 12:
         raise ValueError(
@@ -119,9 +111,6 @@ def visible_pipes(state):
 
         gap_height = bottom - top
 
-        # Ignore placeholder pipes outside the screen.
-        # Real pipe gaps have a known normalized height.
-
         if abs(gap_height - NORMALIZED_PIPE_GAP) > 1e-5:
             continue
 
@@ -131,7 +120,6 @@ def visible_pipes(state):
 
 
 def upcoming_pipe(state):
-    """Find the first pipe not fully cleared by the bird."""
 
     for pipe in visible_pipes(state):
 
@@ -144,7 +132,6 @@ def upcoming_pipe(state):
 
 
 def bird_center(state):
-    """Convert the bird's top position to its center."""
 
     y = float(state[9]) + PLAYER_CENTER_OFFSET
 
@@ -155,7 +142,6 @@ def bird_center(state):
 
 
 def normalized_distance(state, pipe=None):
-    """Distance from bird center to pipe gap center."""
 
     if pipe is None:
         pipe = upcoming_pipe(state)
@@ -168,46 +154,8 @@ def normalized_distance(state, pipe=None):
     ) / pipe.half_height
 
 
-def clipped_distance(state, pipe=None):
-
-    distance = normalized_distance(state, pipe)
-
-    if distance is None:
-        return None
-
-    return min(distance, 1.0)
-
-
-def alignment_quality(state):
-    """Return alignment quality between zero and one."""
-
-    distance = clipped_distance(state)
-
-    if distance is None:
-        return 0.0
-
-    return 1.0 - distance
-
-
-def same_pipe(previous_pipe, current_pipe):
-    """Determine whether two observations target the same pipe."""
-
-    if previous_pipe is None or current_pipe is None:
-        return False
-
-    expected_x = (
-        previous_pipe.x + NORMALIZED_PIPE_VEL_X
-    )
-
-    return (
-        abs(current_pipe.x - expected_x) < 1e-5
-        and abs(current_pipe.top - previous_pipe.top) < 1e-5
-        and abs(current_pipe.bottom - previous_pipe.bottom) < 1e-5
-    )
-
-
 # ============================================================
-# BASE REWARD STRATEGY
+# DEFAULT REWARD STRATEGY
 # ============================================================
 
 class RewardStrategy:
@@ -246,37 +194,80 @@ class RewardStrategy:
 
 
 # ============================================================
-# SURVIVAL REWARD
+# SELECTED SURVIVAL REWARD
 # ============================================================
 
-class SurvivalReward(RewardStrategy):
+class ExponentialSurvivalW0025(RewardStrategy):
+    """
+    Exponential increasing survival bonus.
+
+    B(t) = 0.025 * (1 - exp(-t / 100))
+
+    No additional bonus on episode-ending transitions.
+    """
+
+    weight = SURVIVAL_WEIGHT
+    reference_steps = SURVIVAL_REFERENCE_STEPS
+
+    def survival_bonus(self, t):
+
+        t = max(1, t)
+
+        return self.weight * (
+            1.0 - exp(-t / self.reference_steps)
+        )
 
     def bonus(self, ctx):
 
         if ctx.episode_done:
             return 0.0
 
-        return SURVIVAL_BONUS
+        return self.survival_bonus(ctx.episode_steps)
 
     def config(self):
+
         return dict(
             super().config(),
-            survival_bonus=SURVIVAL_BONUS
+            survival_bonus=self.weight,
+            survival_reference_steps=self.reference_steps
         )
 
     def diagnostics(self):
+
         return {
-            "survival_bonus": SURVIVAL_BONUS
+            "survival_bonus": self.weight,
+            "survival_reference_steps": self.reference_steps
         }
 
 
 # ============================================================
-# COMMON ALIGNMENT STRATEGY
+# SELECTED CENTER ALIGNMENT REWARD
 # ============================================================
 
-class AlignmentReward(RewardStrategy):
+class LinearAlignmentReward(RewardStrategy):
+    """
+    Linear center alignment bonus.
+
+    B(d) = 0.02 * max(0, 1 - d)
+
+    d is the normalized distance from the pipe gap center.
+    """
 
     weight = ALIGNMENT_WEIGHT
+
+    def bonus(self, ctx):
+
+        if ctx.episode_done:
+            return 0.0
+
+        distance = normalized_distance(ctx.next_state)
+
+        if distance is None:
+            return 0.0
+
+        return self.weight * max(
+            0.0, 1.0 - distance
+        )
 
     def config(self):
 
@@ -300,136 +291,52 @@ class AlignmentReward(RewardStrategy):
 
 
 # ============================================================
-# 1. LINEAR ALIGNMENT
+# SELECTED PIPE COMPLETION REWARD
 # ============================================================
 
-class LinearAlignmentReward(AlignmentReward):
+class QuadraticPipeW0005(RewardStrategy):
+    """
+    Capped quadratic pipe completion bonus.
+
+    B(n) = 0.005 * min(n, 10)^2
+
+    n is the cumulative number of pipes passed.
+    """
+
+    weight = PIPE_QUADRATIC_WEIGHT
+    cap = PIPE_PROGRESSIVE_CAP
+
+    def pipe_bonus(self, n):
+
+        return self.weight * min(n, self.cap) ** 2
 
     def bonus(self, ctx):
 
-        if ctx.episode_done:
+        if ctx.pipes <= ctx.previous_pipes:
             return 0.0
 
-        distance = normalized_distance(ctx.next_state)
-
-        if distance is None:
-            return 0.0
-
-        return self.weight * max(
-            0.0, 1.0 - distance
-        )
-
-
-# ============================================================
-# 2. QUADRATIC ALIGNMENT
-# ============================================================
-
-class QuadraticAlignmentReward(AlignmentReward):
-
-    def bonus(self, ctx):
-
-        if ctx.episode_done:
-            return 0.0
-
-        distance = normalized_distance(ctx.next_state)
-
-        if distance is None:
-            return 0.0
-
-        return self.weight * max(
-            0.0, 1.0 - distance ** 2
-        )
-
-
-# ============================================================
-# 3. ALIGNMENT PENALTY
-# ============================================================
-
-class PenaltyAlignmentReward(AlignmentReward):
-
-    def bonus(self, ctx):
-
-        if ctx.episode_done:
-            return 0.0
-
-        distance = clipped_distance(ctx.next_state)
-
-        if distance is None:
-            return 0.0
-
-        return -self.weight * distance
-
-
-# ============================================================
-# 4. ALIGNMENT PROGRESS
-# ============================================================
-
-class ProgressAlignmentReward(AlignmentReward):
-
-    def bonus(self, ctx):
-
-        if ctx.episode_done:
-            return 0.0
-
-        previous_pipe = upcoming_pipe(ctx.state)
-        current_pipe = upcoming_pipe(ctx.next_state)
-
-        # Do not compare distances to different pipes.
-
-        if not same_pipe(previous_pipe, current_pipe):
-            return 0.0
-
-        previous_distance = clipped_distance(
-            ctx.state,
-            previous_pipe
-        )
-
-        current_distance = clipped_distance(
-            ctx.next_state,
-            current_pipe
-        )
-
-        return self.weight * (
-            previous_distance - current_distance
-        )
-
-
-# ============================================================
-# 5. POTENTIAL-BASED ALIGNMENT
-# ============================================================
-
-class PotentialAlignmentReward(AlignmentReward):
-
-    def potential(self, state):
-
-        return self.weight * alignment_quality(state)
-
-    def bonus(self, ctx):
-
-        previous_potential = self.potential(ctx.state)
-
-        # A true terminal state has zero potential.
-        # Truncated transitions retain their next-state
-        # potential because our DQN bootstraps on truncation.
-
-        if ctx.terminated:
-            current_potential = 0.0
-        else:
-            current_potential = self.potential(
-                ctx.next_state
+        return sum(
+            self.pipe_bonus(n)
+            for n in range(
+                ctx.previous_pipes + 1,
+                ctx.pipes + 1
             )
-
-        return (
-            GAMMA * current_potential
-            - previous_potential
         )
 
     def config(self):
 
         return dict(
             super().config(),
-            gamma=GAMMA
+            pipe_weight=self.weight,
+            pipe_cap=self.cap
         )
+
+    def diagnostics(self):
+
+        return {
+            "pipe_weight": self.weight,
+            "pipe_cap": self.cap
+        }
 
 
 # ============================================================
@@ -449,6 +356,8 @@ ALL_MODELS = (
     "success_combined"
 )
 
+BASELINE_ONLY = ("baseline",)
+
 
 REGISTRY = {
 
@@ -457,79 +366,21 @@ REGISTRY = {
         ALL_MODELS
     ),
 
-    "survival": RewardSpec(
-        SurvivalReward,
-        ("baseline",)
+    "survival_exponential_w0025": RewardSpec(
+        ExponentialSurvivalW0025,
+        BASELINE_ONLY
     ),
 
     "alignment_linear": RewardSpec(
         LinearAlignmentReward,
-        ("baseline",)
+        BASELINE_ONLY
     ),
 
-    "alignment_quadratic": RewardSpec(
-        QuadraticAlignmentReward,
-        ("baseline",)
-    ),
-
-    "alignment_penalty": RewardSpec(
-        PenaltyAlignmentReward,
-        ("baseline",)
-    ),
-
-    "alignment_progress": RewardSpec(
-        ProgressAlignmentReward,
-        ("baseline",)
-    ),
-
-    "alignment_potential": RewardSpec(
-        PotentialAlignmentReward,
-        ("baseline",)
+    "pipe_quadratic_w0005": RewardSpec(
+        QuadraticPipeW0005,
+        BASELINE_ONLY
     ),
 }
-
-
-# ============================================================
-# ALIGNMENT WEIGHT SENSITIVITY
-# ============================================================
-
-class LinearAlignmentW001(LinearAlignmentReward):
-    weight = 0.01
-
-
-class LinearAlignmentW005(LinearAlignmentReward):
-    weight = 0.05
-
-
-class QuadraticAlignmentW001(QuadraticAlignmentReward):
-    weight = 0.01
-
-
-class QuadraticAlignmentW005(QuadraticAlignmentReward):
-    weight = 0.05
-
-
-REGISTRY.update({
-    "alignment_linear_w001": RewardSpec(
-        LinearAlignmentW001,
-        ("baseline",)
-    ),
-
-    "alignment_linear_w005": RewardSpec(
-        LinearAlignmentW005,
-        ("baseline",)
-    ),
-
-    "alignment_quadratic_w001": RewardSpec(
-        QuadraticAlignmentW001,
-        ("baseline",)
-    ),
-
-    "alignment_quadratic_w005": RewardSpec(
-        QuadraticAlignmentW005,
-        ("baseline",)
-    ),
-})
 
 
 REWARD_MODES = tuple(REGISTRY)

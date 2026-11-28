@@ -1,6 +1,9 @@
+"""Unit tests for the frozen reward strategies."""
+
 import unittest
 
 from dataclasses import replace
+from math import exp, isfinite
 
 from rewards import (
     StepContext,
@@ -12,27 +15,22 @@ from rewards import (
     PLAYER_CENTER_OFFSET,
     NORMALIZED_PIPE_GAP,
     NORMALIZED_PIPE_VEL_X,
+    SURVIVAL_WEIGHT,
+    SURVIVAL_REFERENCE_STEPS,
     ALIGNMENT_WEIGHT,
-    GAMMA,
+    PIPE_QUADRATIC_WEIGHT,
+    PIPE_PROGRESSIVE_CAP,
+    REWARD_MODES,
 )
 
 
-ALIGNMENT_MODES = (
-    "alignment_linear",
-    "alignment_quadratic",
-    "alignment_penalty",
-    "alignment_progress",
-    "alignment_potential",
-)
+# ============================================================
+# TEST CONFIGURATION
+# ============================================================
 
-WEIGHT_MODES = (
-    "alignment_linear_w001",
-    "alignment_linear_w005",
-    "alignment_quadratic_w001",
-    "alignment_quadratic_w005",
-)
-
-ALL_ALIGNMENT_MODES = ALIGNMENT_MODES + WEIGHT_MODES
+SURVIVAL_MODE = "survival_exponential_w0025"
+ALIGNMENT_MODE = "alignment_linear"
+PIPE_MODE = "pipe_quadratic_w0005"
 
 
 # ============================================================
@@ -55,7 +53,6 @@ def make_state(distance=0.0, x=0.4, center=0.4):
     return [
         x, top, bottom,
 
-        # Placeholder pipes
         1.0, 0.0, 1.0,
         1.0, 0.0, 1.0,
 
@@ -66,7 +63,18 @@ def make_state(distance=0.0, x=0.4, center=0.4):
 
 
 # ============================================================
-# TESTS
+# EXPECTED SURVIVAL FORMULA
+# ============================================================
+
+def expected_survival(t):
+
+    return 0.025 * (
+        1.0 - exp(-max(1, t) / 100)
+    )
+
+
+# ============================================================
+# UNIT TESTS
 # ============================================================
 
 class RewardTests(unittest.TestCase):
@@ -102,87 +110,325 @@ class RewardTests(unittest.TestCase):
             )
         )
 
+    def pipe_transition(self, n):
+
+        return replace(
+            self.ctx,
+            raw_reward=1.0,
+            previous_pipes=n - 1,
+            pipes=n
+        )
+
+    def survival_transition(self, t):
+
+        return replace(
+            self.ctx,
+            episode_steps=t
+        )
+
     # ========================================================
-    # DEFAULT AND SURVIVAL
+    # DEFAULT REWARD
     # ========================================================
 
-    def test_default(self):
+    def test_default_reward(self):
 
         reward = make_reward("default")
 
         for raw in (0.1, 1.0, -0.5, -1.0):
 
-            ctx = replace(
-                self.ctx,
-                raw_reward=raw
+            with self.subTest(raw=raw):
+
+                ctx = replace(
+                    self.ctx,
+                    raw_reward=raw
+                )
+
+                self.assertEqual(
+                    reward.bonus(ctx),
+                    0.0
+                )
+
+                self.assertEqual(
+                    reward.shape(ctx),
+                    raw
+                )
+
+    # ========================================================
+    # SURVIVAL CONFIGURATION
+    # ========================================================
+
+    def test_survival_configuration(self):
+
+        reward = make_reward(SURVIVAL_MODE)
+
+        self.assertEqual(SURVIVAL_WEIGHT, 0.025)
+        self.assertEqual(SURVIVAL_REFERENCE_STEPS, 100)
+
+        self.assertEqual(reward.weight, 0.025)
+        self.assertEqual(reward.reference_steps, 100)
+
+        for metadata in (
+            reward.config(),
+            reward.diagnostics()
+        ):
+
+            self.assertEqual(
+                metadata["survival_bonus"],
+                0.025
             )
 
             self.assertEqual(
-                reward.shape(ctx),
-                raw
+                metadata["survival_reference_steps"],
+                100
             )
 
-    def test_survival(self):
+    # ========================================================
+    # SURVIVAL FORMULA
+    # ========================================================
 
-        reward = make_reward("survival")
+    def test_survival_formula(self):
+
+        reward = make_reward(SURVIVAL_MODE)
+
+        for t in (
+            1, 2, 10, 25, 50, 75,
+            99, 100, 101, 200, 500, 1000
+        ):
+
+            with self.subTest(t=t):
+
+                ctx = self.survival_transition(t)
+
+                expected = expected_survival(t)
+
+                self.assertAlmostEqual(
+                    reward.bonus(ctx),
+                    expected
+                )
+
+                self.assertAlmostEqual(
+                    reward.shape(ctx),
+                    0.1 + expected
+                )
+
+    def test_survival_bounds(self):
+
+        reward = make_reward(SURVIVAL_MODE)
+
+        for t in (
+            1, 10, 100, 1000, 10000
+        ):
+
+            with self.subTest(t=t):
+
+                bonus = reward.bonus(
+                    self.survival_transition(t)
+                )
+
+                self.assertTrue(isfinite(bonus))
+                self.assertGreaterEqual(bonus, 0.0)
+                self.assertLessEqual(bonus, 0.025)
+
+    def test_survival_monotonicity(self):
+
+        reward = make_reward(SURVIVAL_MODE)
+
+        bonuses = [
+            reward.bonus(
+                self.survival_transition(t)
+            )
+            for t in (
+                1, 10, 25, 50, 100, 200, 500
+            )
+        ]
+
+        for a, b in zip(bonuses, bonuses[1:]):
+
+            self.assertLess(a, b)
+
+    def test_survival_asymptote(self):
+
+        reward = make_reward(SURVIVAL_MODE)
 
         self.assertAlmostEqual(
-            reward.shape(self.ctx),
-            0.15
+            reward.survival_bonus(10000),
+            0.025
         )
+
+    # ========================================================
+    # SURVIVAL TERMINAL CONDITIONS
+    # ========================================================
+
+    def test_survival_collision(self):
 
         ctx = replace(
             self.ctx,
-            raw_reward=1.0,
-            pipes=1
-        )
-
-        self.assertAlmostEqual(
-            reward.shape(ctx),
-            1.05
-        )
-
-    def test_survival_terminal(self):
-
-        ctx = replace(
-            self.ctx,
+            episode_steps=100,
             raw_reward=-1.0,
             terminated=True,
             episode_done=True
         )
 
-        self.assertEqual(
-            make_reward("survival").shape(ctx),
-            -1.0
-        )
+        reward = make_reward(SURVIVAL_MODE)
 
-    def test_survival_truncated(self):
+        self.assertEqual(reward.bonus(ctx), 0.0)
+        self.assertEqual(reward.shape(ctx), -1.0)
+
+    def test_survival_truncation(self):
 
         ctx = replace(
             self.ctx,
+            episode_steps=100,
             truncated=True,
             episode_done=True
         )
 
-        self.assertEqual(
-            make_reward("survival").shape(ctx),
-            0.1
-        )
+        reward = make_reward(SURVIVAL_MODE)
+
+        self.assertEqual(reward.bonus(ctx), 0.0)
+        self.assertEqual(reward.shape(ctx), 0.1)
 
     def test_survival_manual_cap(self):
 
         ctx = replace(
             self.ctx,
+            episode_steps=10000,
             episode_done=True
         )
 
         self.assertEqual(
-            make_reward("survival").shape(ctx),
-            0.1
+            make_reward(SURVIVAL_MODE).bonus(ctx),
+            0.0
+        )
+
+    def test_survival_above_screen(self):
+
+        ctx = replace(
+            self.ctx,
+            episode_steps=50,
+            raw_reward=-0.5
+        )
+
+        self.assertAlmostEqual(
+            make_reward(SURVIVAL_MODE).shape(ctx),
+            -0.5 + expected_survival(50)
+        )
+
+    def test_survival_pipe_completion(self):
+
+        ctx = replace(
+            self.pipe_transition(5),
+            episode_steps=100
+        )
+
+        self.assertAlmostEqual(
+            make_reward(SURVIVAL_MODE).shape(ctx),
+            1.0 + expected_survival(100)
         )
 
     # ========================================================
-    # GEOMETRY
+    # SURVIVAL INDEPENDENCE AND RESET
+    # ========================================================
+
+    def test_survival_independent_of_alignment(self):
+
+        reward = make_reward(SURVIVAL_MODE)
+
+        centered = replace(
+            self.survival_transition(50),
+            next_state=make_state(0)
+        )
+
+        off_center = replace(
+            self.survival_transition(50),
+            next_state=make_state(1.5)
+        )
+
+        self.assertEqual(
+            reward.bonus(centered),
+            reward.bonus(off_center)
+        )
+
+    def test_survival_independent_of_pipe_score(self):
+
+        reward = make_reward(SURVIVAL_MODE)
+
+        a = replace(
+            self.survival_transition(50),
+            previous_pipes=0,
+            pipes=0
+        )
+
+        b = replace(
+            self.survival_transition(50),
+            previous_pipes=4,
+            pipes=5
+        )
+
+        self.assertEqual(
+            reward.bonus(a),
+            reward.bonus(b)
+        )
+
+    def test_survival_episode_reset(self):
+
+        reward = make_reward(SURVIVAL_MODE)
+
+        first_bonus = reward.bonus(
+            self.survival_transition(1)
+        )
+
+        reward.bonus(
+            self.survival_transition(200)
+        )
+
+        reward.on_episode_end(
+            EpisodeResult(
+                1, 200, 3, 200, 20.0, 25.0
+            )
+        )
+
+        reward.on_episode_start(make_state(), {})
+
+        self.assertAlmostEqual(
+            reward.bonus(
+                self.survival_transition(1)
+            ),
+            first_bonus
+        )
+
+    def test_survival_episode_reward_total(self):
+
+        reward = make_reward(SURVIVAL_MODE)
+
+        for length in (10, 50, 100, 200):
+
+            actual = 0.0
+
+            for t in range(1, length + 1):
+
+                ctx = replace(
+                    self.survival_transition(t),
+                    episode_done=(t == length),
+                    terminated=(t == length)
+                )
+
+                actual += reward.bonus(ctx)
+
+            expected = sum(
+                expected_survival(t)
+                for t in range(1, length)
+            )
+
+            with self.subTest(length=length):
+
+                self.assertAlmostEqual(
+                    actual,
+                    expected
+                )
+
+    # ========================================================
+    # ALIGNMENT GEOMETRY
     # ========================================================
 
     def test_center_distance(self):
@@ -202,11 +448,11 @@ class RewardTests(unittest.TestCase):
     def test_gap_edge_distance(self):
 
         self.assertAlmostEqual(
-            normalized_distance(make_state(1.0)),
+            normalized_distance(make_state(1)),
             1.0
         )
 
-    def test_above_and_below_center(self):
+    def test_alignment_symmetry(self):
 
         self.assertAlmostEqual(
             normalized_distance(make_state(-0.5)),
@@ -233,391 +479,114 @@ class RewardTests(unittest.TestCase):
             0.3 + NORMALIZED_PIPE_GAP
         ]
 
-        pipe = upcoming_pipe(state)
-
         self.assertAlmostEqual(
-            pipe.x,
+            upcoming_pipe(state).x,
             0.5
         )
 
     # ========================================================
-    # LINEAR ALIGNMENT
+    # ALIGNMENT CONFIGURATION AND FORMULA
     # ========================================================
 
-    def test_linear_center(self):
+    def test_alignment_weight(self):
 
-        reward = make_reward("alignment_linear")
+        reward = make_reward(ALIGNMENT_MODE)
+
+        self.assertEqual(ALIGNMENT_WEIGHT, 0.02)
+        self.assertEqual(reward.weight, 0.02)
+
+        for metadata in (
+            reward.config(),
+            reward.diagnostics()
+        ):
+
+            self.assertEqual(
+                metadata["alignment_weight"],
+                0.02
+            )
+
+    def test_alignment_formula(self):
+
+        reward = make_reward(ALIGNMENT_MODE)
+
+        for distance in (
+            -1.5, -1.0, -0.5,
+            0, 0.25, 0.5, 0.75, 1, 1.5
+        ):
+
+            with self.subTest(distance=distance):
+
+                expected = 0.02 * max(
+                    0.0, 1.0 - abs(distance)
+                )
+
+                self.assertAlmostEqual(
+                    reward.bonus(
+                        self.transition(0, distance)
+                    ),
+                    expected
+                )
+
+    def test_alignment_survival(self):
 
         self.assertAlmostEqual(
-            reward.bonus(self.transition(0, 0)),
-            0.02
+            make_reward(ALIGNMENT_MODE).shape(self.ctx),
+            0.12
         )
 
-    def test_linear_halfway(self):
-
-        reward = make_reward("alignment_linear")
+    def test_alignment_pipe(self):
 
         self.assertAlmostEqual(
-            reward.bonus(self.transition(0, 0.5)),
-            0.01
-        )
-
-    def test_linear_outside(self):
-
-        reward = make_reward("alignment_linear")
-
-        self.assertAlmostEqual(
-            reward.bonus(self.transition(0, 1.5)),
-            0.0
-        )
-
-    # ========================================================
-    # QUADRATIC ALIGNMENT
-    # ========================================================
-
-    def test_quadratic_center(self):
-
-        reward = make_reward("alignment_quadratic")
-
-        self.assertAlmostEqual(
-            reward.bonus(self.transition(0, 0)),
-            0.02
-        )
-
-    def test_quadratic_halfway(self):
-
-        reward = make_reward("alignment_quadratic")
-
-        self.assertAlmostEqual(
-            reward.bonus(self.transition(0, 0.5)),
-            0.015
-        )
-
-    def test_quadratic_outside(self):
-
-        reward = make_reward("alignment_quadratic")
-
-        self.assertAlmostEqual(
-            reward.bonus(self.transition(0, 1.5)),
-            0.0
+            make_reward(ALIGNMENT_MODE).shape(
+                self.pipe_transition(1)
+            ),
+            1.02
         )
 
     # ========================================================
-    # ALIGNMENT PENALTY
+    # ALIGNMENT TERMINAL CONDITIONS
     # ========================================================
 
-    def test_penalty_center(self):
-
-        reward = make_reward("alignment_penalty")
-
-        self.assertAlmostEqual(
-            reward.bonus(self.transition(0, 0)),
-            0.0
-        )
-
-    def test_penalty_halfway(self):
-
-        reward = make_reward("alignment_penalty")
-
-        self.assertAlmostEqual(
-            reward.bonus(self.transition(0, 0.5)),
-            -0.01
-        )
-
-    def test_penalty_outside(self):
-
-        reward = make_reward("alignment_penalty")
-
-        self.assertAlmostEqual(
-            reward.bonus(self.transition(0, 1.5)),
-            -0.02
-        )
-
-    # ========================================================
-    # ALIGNMENT PROGRESS
-    # ========================================================
-
-    def test_progress_improving(self):
-
-        reward = make_reward("alignment_progress")
-
-        self.assertAlmostEqual(
-            reward.bonus(self.transition(0.8, 0.4)),
-            0.008
-        )
-
-    def test_progress_worsening(self):
-
-        reward = make_reward("alignment_progress")
-
-        self.assertAlmostEqual(
-            reward.bonus(self.transition(0.4, 0.8)),
-            -0.008
-        )
-
-    def test_progress_unchanged(self):
-
-        reward = make_reward("alignment_progress")
-
-        self.assertAlmostEqual(
-            reward.bonus(self.transition(0.4, 0.4)),
-            0.0
-        )
-
-    def test_progress_pipe_switch(self):
+    def test_alignment_terminal(self):
 
         ctx = replace(
             self.ctx,
-            state=make_state(0.8, x=0.4),
-            next_state=make_state(0.2, x=0.8)
+            raw_reward=-1.0,
+            terminated=True,
+            episode_done=True
         )
-
-        reward = make_reward("alignment_progress")
 
         self.assertEqual(
-            reward.bonus(ctx),
-            0.0
+            make_reward(ALIGNMENT_MODE).shape(ctx),
+            -1.0
         )
 
-    # ========================================================
-    # POTENTIAL-BASED ALIGNMENT
-    # ========================================================
-
-    def test_potential_improving(self):
-
-        reward = make_reward("alignment_potential")
-
-        expected = (
-            GAMMA * ALIGNMENT_WEIGHT * 0.6
-            - ALIGNMENT_WEIGHT * 0.2
-        )
-
-        self.assertAlmostEqual(
-            reward.bonus(self.transition(0.8, 0.4)),
-            expected
-        )
-
-    def test_potential_terminal(self):
-
-        reward = make_reward("alignment_potential")
+    def test_alignment_truncated(self):
 
         ctx = replace(
-            self.transition(0.0, 0.5),
-            terminated=True,
-            episode_done=True,
-            raw_reward=-1.0
-        )
-
-        self.assertAlmostEqual(
-            reward.bonus(ctx),
-            -0.02
-        )
-
-        self.assertAlmostEqual(
-            reward.shape(ctx),
-            -1.02
-        )
-
-    def test_potential_truncated(self):
-
-        reward = make_reward("alignment_potential")
-
-        ctx = replace(
-            self.transition(0.8, 0.4),
+            self.ctx,
             truncated=True,
             episode_done=True
         )
 
-        expected = (
-            GAMMA * ALIGNMENT_WEIGHT * 0.6
-            - ALIGNMENT_WEIGHT * 0.2
+        self.assertEqual(
+            make_reward(ALIGNMENT_MODE).shape(ctx),
+            0.1
         )
 
-        self.assertAlmostEqual(
-            reward.bonus(ctx),
-            expected
-        )
-
-    def test_potential_telescoping(self):
-
-        reward = make_reward("alignment_potential")
-
-        states = [
-            make_state(0.8),
-            make_state(0.5),
-            make_state(0.0),
-            make_state(0.3)
-        ]
-
-        total = 0.0
-
-        for t in range(len(states) - 1):
-
-            ctx = replace(
-                self.ctx,
-                state=states[t],
-                next_state=states[t + 1]
-            )
-
-            total += GAMMA ** t * reward.bonus(ctx)
-
-        expected = (
-            GAMMA ** (len(states) - 1)
-            * reward.potential(states[-1])
-            - reward.potential(states[0])
-        )
-
-        self.assertAlmostEqual(total, expected)
-
-    # ========================================================
-    # ALIGNMENT WEIGHT SENSITIVITY
-    # ========================================================
-
-    def test_alignment_weights(self):
-
-        expected_weights = {
-            "alignment_linear_w001": 0.01,
-            "alignment_linear": 0.02,
-            "alignment_linear_w005": 0.05,
-
-            "alignment_quadratic_w001": 0.01,
-            "alignment_quadratic": 0.02,
-            "alignment_quadratic_w005": 0.05,
-        }
-
-        for mode, weight in expected_weights.items():
-
-            with self.subTest(mode=mode):
-
-                reward = make_reward(mode)
-
-                self.assertAlmostEqual(
-                    reward.weight,
-                    weight
-                )
-
-                self.assertAlmostEqual(
-                    reward.bonus(self.transition(0, 0)),
-                    weight
-                )
-
-                self.assertEqual(
-                    default_models(mode),
-                    ("baseline",)
-                )
-
-                self.assertAlmostEqual(
-                    reward.config()["alignment_weight"],
-                    weight
-                )
-
-                self.assertAlmostEqual(
-                    reward.diagnostics()["alignment_weight"],
-                    weight
-                )
-
-    def test_linear_weight_sensitivity(self):
-
-        modes = {
-            "alignment_linear_w001": 0.01,
-            "alignment_linear": 0.02,
-            "alignment_linear_w005": 0.05,
-        }
-
-        for mode, weight in modes.items():
-
-            with self.subTest(mode=mode):
-
-                reward = make_reward(mode)
-
-                for distance in (
-                    0, 0.25, 0.5, 0.75, 1, 1.5
-                ):
-
-                    expected = weight * max(
-                        0.0, 1.0 - distance
-                    )
-
-                    self.assertAlmostEqual(
-                        reward.bonus(
-                            self.transition(0, distance)
-                        ),
-                        expected
-                    )
-
-    def test_quadratic_weight_sensitivity(self):
-
-        modes = {
-            "alignment_quadratic_w001": 0.01,
-            "alignment_quadratic": 0.02,
-            "alignment_quadratic_w005": 0.05,
-        }
-
-        for mode, weight in modes.items():
-
-            with self.subTest(mode=mode):
-
-                reward = make_reward(mode)
-
-                for distance in (
-                    0, 0.25, 0.5, 0.75, 1, 1.5
-                ):
-
-                    expected = weight * max(
-                        0.0, 1.0 - distance ** 2
-                    )
-
-                    self.assertAlmostEqual(
-                        reward.bonus(
-                            self.transition(0, distance)
-                        ),
-                        expected
-                    )
-
-    def test_weight_variants_terminal(self):
+    def test_alignment_manual_cap(self):
 
         ctx = replace(
             self.ctx,
-            terminated=True,
-            episode_done=True,
-            raw_reward=-1.0
+            episode_done=True
         )
 
-        for mode in WEIGHT_MODES:
-
-            with self.subTest(mode=mode):
-
-                self.assertEqual(
-                    make_reward(mode).shape(ctx),
-                    -1.0
-                )
-
-    # ========================================================
-    # COMMON ALIGNMENT TESTS
-    # ========================================================
-
-    def test_terminal_handling(self):
-
-        ctx = replace(
-            self.ctx,
-            terminated=True,
-            episode_done=True,
-            raw_reward=-1.0
+        self.assertEqual(
+            make_reward(ALIGNMENT_MODE).shape(ctx),
+            0.1
         )
 
-        for mode in ALL_ALIGNMENT_MODES:
-
-            if mode == "alignment_potential":
-                continue
-
-            with self.subTest(mode=mode):
-
-                self.assertEqual(
-                    make_reward(mode).shape(ctx),
-                    -1.0
-                )
-
-    def test_no_visible_pipe(self):
+    def test_alignment_no_visible_pipe(self):
 
         state = [
             1.0, 0.0, 1.0,
@@ -632,14 +601,243 @@ class RewardTests(unittest.TestCase):
             next_state=state
         )
 
-        for mode in ALL_ALIGNMENT_MODES:
+        self.assertEqual(
+            make_reward(ALIGNMENT_MODE).bonus(ctx),
+            0.0
+        )
 
-            with self.subTest(mode=mode):
+    # ========================================================
+    # PIPE CONFIGURATION AND FORMULA
+    # ========================================================
 
-                self.assertEqual(
-                    make_reward(mode).bonus(ctx),
-                    0.0
+    def test_pipe_configuration(self):
+
+        reward = make_reward(PIPE_MODE)
+
+        self.assertEqual(PIPE_QUADRATIC_WEIGHT, 0.005)
+        self.assertEqual(PIPE_PROGRESSIVE_CAP, 10)
+
+        self.assertEqual(reward.weight, 0.005)
+        self.assertEqual(reward.cap, 10)
+
+        for metadata in (
+            reward.config(),
+            reward.diagnostics()
+        ):
+
+            self.assertEqual(
+                metadata["pipe_weight"],
+                0.005
+            )
+
+            self.assertEqual(
+                metadata["pipe_cap"],
+                10
+            )
+
+    def test_pipe_formula(self):
+
+        reward = make_reward(PIPE_MODE)
+
+        expected = {
+            1: 0.005,
+            2: 0.020,
+            3: 0.045,
+            4: 0.080,
+            5: 0.125,
+            6: 0.180,
+            7: 0.245,
+            8: 0.320,
+            9: 0.405,
+            10: 0.500,
+            11: 0.500,
+            20: 0.500,
+            100: 0.500
+        }
+
+        for n, bonus in expected.items():
+
+            with self.subTest(pipe=n):
+
+                ctx = self.pipe_transition(n)
+
+                self.assertAlmostEqual(
+                    reward.bonus(ctx),
+                    bonus
                 )
+
+                self.assertAlmostEqual(
+                    reward.shape(ctx),
+                    1.0 + bonus
+                )
+
+    def test_pipe_cap(self):
+
+        reward = make_reward(PIPE_MODE)
+
+        for n in (10, 11, 20, 100, 1000):
+
+            with self.subTest(pipe=n):
+
+                self.assertAlmostEqual(
+                    reward.pipe_bonus(n),
+                    0.5
+                )
+
+    def test_pipe_no_completion(self):
+
+        reward = make_reward(PIPE_MODE)
+
+        self.assertEqual(reward.bonus(self.ctx), 0.0)
+        self.assertEqual(reward.shape(self.ctx), 0.1)
+
+    def test_pipe_no_duplicate(self):
+
+        ctx = replace(
+            self.ctx,
+            previous_pipes=5,
+            pipes=5
+        )
+
+        self.assertEqual(
+            make_reward(PIPE_MODE).bonus(ctx),
+            0.0
+        )
+
+    # ========================================================
+    # PIPE TERMINAL CONDITIONS
+    # ========================================================
+
+    def test_pipe_collision(self):
+
+        ctx = replace(
+            self.ctx,
+            previous_pipes=3,
+            pipes=3,
+            raw_reward=-1.0,
+            terminated=True,
+            episode_done=True
+        )
+
+        self.assertEqual(
+            make_reward(PIPE_MODE).shape(ctx),
+            -1.0
+        )
+
+    def test_pipe_above_screen(self):
+
+        ctx = replace(
+            self.ctx,
+            raw_reward=-0.5
+        )
+
+        self.assertEqual(
+            make_reward(PIPE_MODE).shape(ctx),
+            -0.5
+        )
+
+    def test_pipe_truncated_without_completion(self):
+
+        ctx = replace(
+            self.ctx,
+            truncated=True,
+            episode_done=True
+        )
+
+        self.assertEqual(
+            make_reward(PIPE_MODE).shape(ctx),
+            0.1
+        )
+
+    def test_pipe_completion_at_episode_end(self):
+
+        ctx = replace(
+            self.pipe_transition(1),
+            truncated=True,
+            episode_done=True
+        )
+
+        self.assertAlmostEqual(
+            make_reward(PIPE_MODE).shape(ctx),
+            1.005
+        )
+
+    def test_pipe_multiple_completions(self):
+
+        ctx = replace(
+            self.ctx,
+            previous_pipes=2,
+            pipes=5
+        )
+
+        self.assertAlmostEqual(
+            make_reward(PIPE_MODE).bonus(ctx),
+            0.25
+        )
+
+    # ========================================================
+    # PIPE INDEPENDENCE AND RESET
+    # ========================================================
+
+    def test_pipe_independent_of_alignment(self):
+
+        reward = make_reward(PIPE_MODE)
+
+        centered = replace(
+            self.pipe_transition(5),
+            next_state=make_state(0)
+        )
+
+        off_center = replace(
+            self.pipe_transition(5),
+            next_state=make_state(1.5)
+        )
+
+        self.assertAlmostEqual(
+            reward.bonus(centered),
+            0.125
+        )
+
+        self.assertEqual(
+            reward.bonus(centered),
+            reward.bonus(off_center)
+        )
+
+    def test_pipe_independent_of_survival_time(self):
+
+        reward = make_reward(PIPE_MODE)
+
+        a = replace(
+            self.pipe_transition(5),
+            episode_steps=100
+        )
+
+        b = replace(
+            self.pipe_transition(5),
+            episode_steps=500
+        )
+
+        self.assertEqual(
+            reward.bonus(a),
+            reward.bonus(b)
+        )
+
+    def test_pipe_episode_reset(self):
+
+        reward = make_reward(PIPE_MODE)
+
+        reward.on_episode_end(
+            EpisodeResult(
+                1, 100, 20, 100, 20.0, 25.0
+            )
+        )
+
+        reward.on_episode_start(make_state(), {})
+
+        self.assertAlmostEqual(
+            reward.bonus(self.pipe_transition(1)),
+            0.005
+        )
 
     # ========================================================
     # HISTORY AND REGISTRY
@@ -647,36 +845,56 @@ class RewardTests(unittest.TestCase):
 
     def test_history_isolation(self):
 
-        a = make_reward("default")
-        b = make_reward("default")
+        for mode in REWARD_MODES:
 
-        a.on_episode_end(
-            EpisodeResult(
-                1, 10, 1, 10, 1.0, 1.0
-            )
-        )
+            with self.subTest(mode=mode):
 
-        self.assertEqual(len(a.history), 1)
-        self.assertEqual(len(b.history), 0)
+                a = make_reward(mode)
+                b = make_reward(mode)
+
+                a.on_episode_end(
+                    EpisodeResult(
+                        1, 10, 1, 10, 1.0, 1.0
+                    )
+                )
+
+                self.assertEqual(len(a.history), 1)
+                self.assertEqual(len(b.history), 0)
 
     def test_registry(self):
 
         self.assertEqual(
-            len(default_models("default")),
-            4
+            REWARD_MODES,
+            (
+                "default",
+                SURVIVAL_MODE,
+                ALIGNMENT_MODE,
+                PIPE_MODE
+            )
         )
 
         self.assertEqual(
-            default_models("survival"),
-            ("baseline",)
+            default_models("default"),
+            (
+                "baseline",
+                "demos",
+                "success",
+                "success_combined"
+            )
         )
 
-        for mode in ALL_ALIGNMENT_MODES:
+        for mode in (
+            SURVIVAL_MODE,
+            ALIGNMENT_MODE,
+            PIPE_MODE
+        ):
 
-            self.assertEqual(
-                default_models(mode),
-                ("baseline",)
-            )
+            with self.subTest(mode=mode):
+
+                self.assertEqual(
+                    default_models(mode),
+                    ("baseline",)
+                )
 
 
 if __name__ == "__main__":
