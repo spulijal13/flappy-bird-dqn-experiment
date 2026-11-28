@@ -1,0 +1,14 @@
+{
+  "method": "outcome",
+  "window": 200,
+  "interval": 1000,
+  "alpha": 0.3,
+  "low": 0.25,
+  "high": 1.75,
+  "score": 0.15458283898996963,
+  "historical_movement_per_10k": 0.1931671560153398,
+  "historical_tracking_error": 0.049496772484794324,
+  "historical_contrast": 0.4338580102184668,
+  "synthetic_reference_error": 0.0939168568649361,
+  "stress_tracking_error": 0.04590499627077653
+}

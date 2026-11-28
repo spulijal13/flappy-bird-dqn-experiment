@@ -1,0 +1,1930 @@
+baseline_seed123: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed123: 20000/200000, eps=0.400, validation=0.90, first pipe=90.0%
+Scores: [0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+baseline_seed123: 30000/200000, eps=0.270, validation=0.45, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0]
+baseline_seed123: 40000/200000, eps=0.210, validation=0.50, first pipe=50.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0]
+baseline_seed123: 50000/200000, eps=0.150, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+baseline_seed123: 60000/200000, eps=0.140, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+baseline_seed123: 70000/200000, eps=0.130, validation=1.15, first pipe=80.0%
+Scores: [0, 2, 1, 0, 2, 1, 1, 0, 2, 1, 1, 1, 1, 4, 0, 1, 1, 1, 1, 2]
+baseline_seed123: 80000/200000, eps=0.120, validation=0.85, first pipe=60.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 2, 1, 1, 1, 1, 1, 1, 2, 2]
+baseline_seed123: 90000/200000, eps=0.110, validation=2.60, first pipe=80.0%
+Scores: [0, 2, 2, 0, 0, 5, 2, 0, 6, 4, 4, 3, 5, 6, 4, 1, 3, 1, 2, 2]
+baseline_seed123: 100000/200000, eps=0.100, validation=1.60, first pipe=55.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 3, 3, 1, 10, 0, 2, 1, 2, 2, 2]
+baseline_seed123: 110000/200000, eps=0.095, validation=2.10, first pipe=90.0%
+Scores: [0, 1, 1, 1, 1, 2, 2, 0, 1, 3, 4, 4, 5, 2, 3, 2, 5, 1, 2, 2]
+baseline_seed123: 120000/200000, eps=0.090, validation=2.60, first pipe=85.0%
+Scores: [0, 2, 3, 0, 2, 4, 1, 0, 2, 4, 4, 3, 1, 10, 5, 2, 2, 2, 2, 3]
+baseline_seed123: 130000/200000, eps=0.085, validation=1.80, first pipe=90.0%
+Scores: [0, 2, 2, 4, 2, 1, 1, 0, 6, 1, 1, 1, 1, 4, 1, 1, 1, 1, 1, 5]
+baseline_seed123: 140000/200000, eps=0.080, validation=4.35, first pipe=100.0%
+Scores: [12, 2, 2, 1, 2, 1, 1, 14, 7, 2, 1, 4, 1, 11, 17, 2, 1, 2, 2, 2]
+baseline_seed123: 150000/200000, eps=0.075, validation=3.15, first pipe=85.0%
+Scores: [0, 2, 2, 14, 2, 2, 10, 0, 2, 3, 2, 4, 2, 10, 0, 2, 1, 1, 2, 2]
+baseline_seed123: 160000/200000, eps=0.070, validation=5.90, first pipe=95.0%
+Scores: [1, 2, 9, 5, 2, 5, 2, 0, 5, 9, 7, 4, 8, 17, 2, 20, 7, 2, 5, 6]
+baseline_seed123: 170000/200000, eps=0.065, validation=2.95, first pipe=100.0%
+Scores: [1, 1, 2, 1, 1, 5, 2, 1, 4, 5, 4, 8, 5, 7, 2, 2, 3, 1, 2, 2]
+baseline_seed123: 180000/200000, eps=0.060, validation=5.90, first pipe=100.0%
+Scores: [14, 1, 2, 1, 1, 5, 11, 14, 5, 8, 7, 5, 1, 8, 5, 8, 13, 1, 1, 7]
+baseline_seed123: 190000/200000, eps=0.055, validation=2.10, first pipe=65.0%
+Scores: [0, 1, 0, 1, 1, 2, 2, 0, 7, 0, 2, 1, 2, 11, 0, 10, 1, 0, 1, 0]
+baseline_seed123: 200000/200000, eps=0.050, validation=2.70, first pipe=100.0%
+Scores: [1, 1, 2, 1, 1, 1, 2, 1, 1, 9, 4, 3, 5, 3, 2, 8, 1, 4, 3, 1]
+Complete: baseline_seed123; best step=160000; best validation=5.90
+baseline_seed123_best: mean=4.13, first pipe=94.0%, max=18
+baseline_seed123_last: mean=2.09, first pipe=98.0%, max=10
+baseline_seed456: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed456: 20000/200000, eps=0.400, validation=0.90, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 3, 1, 2, 1, 0, 0, 2, 1, 2, 2, 2]
+baseline_seed456: 30000/200000, eps=0.270, validation=0.80, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 1, 2, 1, 0, 0, 2, 1, 2, 2, 1]
+baseline_seed456: 40000/200000, eps=0.210, validation=0.10, first pipe=10.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+baseline_seed456: 50000/200000, eps=0.150, validation=0.90, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 4, 0, 0, 0, 2, 1, 2, 2, 2]
+baseline_seed456: 60000/200000, eps=0.140, validation=0.90, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 3, 1, 0, 0, 2, 1, 2, 2, 2]
+baseline_seed456: 70000/200000, eps=0.130, validation=1.70, first pipe=70.0%
+Scores: [0, 2, 2, 0, 1, 0, 0, 0, 3, 2, 1, 3, 1, 10, 0, 2, 1, 2, 2, 2]
+baseline_seed456: 80000/200000, eps=0.120, validation=0.40, first pipe=25.0%
+Scores: [0, 2, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0, 0]
+baseline_seed456: 90000/200000, eps=0.110, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed456: 100000/200000, eps=0.100, validation=1.80, first pipe=90.0%
+Scores: [1, 2, 0, 1, 2, 1, 1, 1, 2, 2, 1, 3, 1, 7, 1, 2, 1, 0, 2, 5]
+baseline_seed456: 110000/200000, eps=0.095, validation=1.80, first pipe=90.0%
+Scores: [1, 2, 0, 1, 2, 1, 1, 1, 2, 2, 1, 3, 1, 10, 1, 2, 1, 0, 2, 2]
+baseline_seed456: 120000/200000, eps=0.090, validation=1.60, first pipe=100.0%
+Scores: [1, 2, 2, 3, 2, 1, 1, 1, 2, 3, 1, 1, 1, 1, 1, 2, 1, 2, 1, 3]
+baseline_seed456: 130000/200000, eps=0.085, validation=0.90, first pipe=85.0%
+Scores: [0, 1, 2, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+baseline_seed456: 140000/200000, eps=0.080, validation=0.80, first pipe=70.0%
+Scores: [0, 2, 1, 0, 2, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+baseline_seed456: 150000/200000, eps=0.075, validation=1.05, first pipe=80.0%
+Scores: [0, 2, 2, 0, 2, 1, 1, 0, 2, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 2]
+baseline_seed456: 160000/200000, eps=0.070, validation=1.45, first pipe=80.0%
+Scores: [2, 2, 0, 2, 2, 2, 2, 2, 2, 0, 1, 2, 1, 2, 2, 0, 1, 0, 2, 2]
+baseline_seed456: 170000/200000, eps=0.065, validation=1.25, first pipe=55.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 1, 1, 1, 6, 0, 1, 1, 1, 1, 6]
+baseline_seed456: 180000/200000, eps=0.060, validation=0.95, first pipe=85.0%
+Scores: [0, 1, 2, 1, 1, 1, 1, 0, 1, 2, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+baseline_seed456: 190000/200000, eps=0.055, validation=1.05, first pipe=85.0%
+Scores: [0, 1, 1, 1, 1, 1, 1, 0, 1, 2, 1, 2, 1, 1, 0, 1, 1, 1, 2, 2]
+baseline_seed456: 200000/200000, eps=0.050, validation=0.50, first pipe=30.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4, 1, 0, 0, 0, 1, 0, 1, 2]
+Complete: baseline_seed456; best step=100000; best validation=1.80
+baseline_seed456_best: mean=1.42, first pipe=83.0%, max=5
+baseline_seed456_last: mean=0.41, first pipe=23.0%, max=4
+baseline_seed789: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed789: 20000/200000, eps=0.400, validation=0.60, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 2, 1, 1, 0, 0, 0, 2, 1, 2, 1, 1]
+baseline_seed789: 30000/200000, eps=0.270, validation=0.65, first pipe=35.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 0, 2, 0, 0, 0, 2, 0, 2, 2, 1]
+baseline_seed789: 40000/200000, eps=0.210, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed789: 50000/200000, eps=0.150, validation=0.40, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 2, 0, 2, 0, 0]
+baseline_seed789: 60000/200000, eps=0.140, validation=0.15, first pipe=10.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0]
+baseline_seed789: 70000/200000, eps=0.130, validation=1.00, first pipe=45.0%
+Scores: [0, 0, 3, 0, 0, 0, 0, 0, 0, 3, 2, 3, 0, 0, 0, 2, 2, 2, 2, 1]
+baseline_seed789: 80000/200000, eps=0.120, validation=0.30, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 2, 0, 2, 0, 0]
+baseline_seed789: 90000/200000, eps=0.110, validation=1.00, first pipe=45.0%
+Scores: [0, 0, 3, 0, 0, 0, 0, 0, 0, 3, 2, 2, 2, 0, 0, 2, 2, 2, 2, 0]
+baseline_seed789: 100000/200000, eps=0.100, validation=1.00, first pipe=60.0%
+Scores: [0, 1, 0, 0, 1, 0, 0, 0, 1, 3, 2, 3, 1, 1, 0, 2, 2, 0, 2, 1]
+baseline_seed789: 110000/200000, eps=0.095, validation=1.45, first pipe=60.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 4, 3, 2, 10, 0, 0, 2, 1, 2, 1]
+baseline_seed789: 120000/200000, eps=0.090, validation=1.95, first pipe=85.0%
+Scores: [0, 2, 2, 1, 1, 1, 1, 0, 2, 1, 3, 3, 1, 10, 0, 1, 1, 2, 2, 5]
+baseline_seed789: 130000/200000, eps=0.085, validation=1.55, first pipe=60.0%
+Scores: [0, 0, 0, 1, 0, 1, 1, 0, 0, 4, 2, 3, 2, 10, 0, 2, 2, 0, 2, 1]
+baseline_seed789: 140000/200000, eps=0.080, validation=1.05, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 1, 4, 1, 0, 0, 2, 1, 2, 2, 2]
+baseline_seed789: 150000/200000, eps=0.075, validation=0.55, first pipe=35.0%
+Scores: [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 3, 2, 0, 0, 0, 1, 0, 2, 1]
+baseline_seed789: 160000/200000, eps=0.070, validation=2.40, first pipe=65.0%
+Scores: [0, 2, 0, 5, 2, 5, 1, 0, 4, 0, 4, 3, 1, 6, 0, 0, 7, 0, 2, 6]
+baseline_seed789: 170000/200000, eps=0.065, validation=1.40, first pipe=75.0%
+Scores: [0, 2, 2, 0, 0, 1, 1, 0, 2, 3, 4, 4, 1, 1, 0, 2, 1, 1, 1, 2]
+baseline_seed789: 180000/200000, eps=0.060, validation=1.80, first pipe=75.0%
+Scores: [0, 2, 2, 0, 0, 1, 1, 0, 6, 3, 3, 1, 1, 10, 0, 1, 1, 1, 1, 2]
+baseline_seed789: 190000/200000, eps=0.055, validation=2.05, first pipe=70.0%
+Scores: [6, 2, 0, 2, 2, 2, 2, 2, 2, 0, 0, 3, 1, 9, 4, 0, 0, 0, 3, 1]
+baseline_seed789: 200000/200000, eps=0.050, validation=2.45, first pipe=100.0%
+Scores: [10, 2, 2, 2, 2, 2, 2, 1, 2, 3, 1, 1, 1, 7, 1, 1, 1, 2, 1, 5]
+Complete: baseline_seed789; best step=200000; best validation=2.45
+baseline_seed789_best: mean=2.23, first pipe=100.0%, max=12
+baseline_seed789_last: mean=2.23, first pipe=100.0%, max=12
+baseline_seed1024: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed1024: 20000/200000, eps=0.400, validation=0.75, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 1, 2, 0, 0, 0, 2, 1, 2, 2, 1]
+baseline_seed1024: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed1024: 40000/200000, eps=0.210, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed1024: 50000/200000, eps=0.150, validation=0.60, first pipe=40.0%
+Scores: [0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 2, 1, 2, 1, 0]
+baseline_seed1024: 60000/200000, eps=0.140, validation=0.30, first pipe=15.0%
+Scores: [0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 0, 0]
+baseline_seed1024: 70000/200000, eps=0.130, validation=1.15, first pipe=40.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 3, 3, 0, 0, 0, 2, 0, 2, 2, 5]
+baseline_seed1024: 80000/200000, eps=0.120, validation=2.15, first pipe=100.0%
+Scores: [1, 2, 2, 1, 1, 2, 2, 1, 4, 1, 4, 3, 5, 5, 1, 2, 1, 2, 2, 1]
+baseline_seed1024: 90000/200000, eps=0.110, validation=1.20, first pipe=55.0%
+Scores: [0, 0, 2, 0, 2, 0, 0, 0, 0, 4, 1, 3, 1, 0, 0, 1, 1, 1, 2, 6]
+baseline_seed1024: 100000/200000, eps=0.100, validation=2.00, first pipe=100.0%
+Scores: [1, 1, 2, 5, 1, 5, 2, 1, 4, 1, 1, 1, 1, 5, 3, 1, 1, 1, 1, 2]
+baseline_seed1024: 110000/200000, eps=0.095, validation=0.85, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 3, 0, 0, 0, 1, 5, 1, 0, 0, 0, 0, 0]
+baseline_seed1024: 120000/200000, eps=0.090, validation=0.45, first pipe=45.0%
+Scores: [0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 0, 1, 0, 1, 1]
+baseline_seed1024: 130000/200000, eps=0.085, validation=1.65, first pipe=70.0%
+Scores: [0, 1, 0, 1, 1, 1, 1, 0, 2, 0, 2, 3, 1, 10, 1, 0, 1, 0, 3, 5]
+baseline_seed1024: 140000/200000, eps=0.080, validation=1.00, first pipe=80.0%
+Scores: [1, 2, 0, 1, 1, 1, 1, 1, 3, 0, 1, 1, 1, 2, 1, 0, 1, 0, 1, 1]
+baseline_seed1024: 150000/200000, eps=0.075, validation=3.05, first pipe=60.0%
+Scores: [10, 2, 0, 5, 2, 5, 4, 2, 7, 0, 0, 0, 1, 10, 8, 0, 0, 0, 0, 5]
+baseline_seed1024: 160000/200000, eps=0.070, validation=1.70, first pipe=100.0%
+Scores: [7, 1, 1, 2, 2, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 6]
+baseline_seed1024: 170000/200000, eps=0.065, validation=1.20, first pipe=80.0%
+Scores: [1, 2, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 8, 0, 1, 0, 1, 1]
+baseline_seed1024: 180000/200000, eps=0.060, validation=2.35, first pipe=100.0%
+Scores: [7, 1, 1, 4, 8, 1, 1, 3, 1, 1, 1, 1, 1, 1, 10, 1, 1, 1, 1, 1]
+baseline_seed1024: 190000/200000, eps=0.055, validation=1.60, first pipe=80.0%
+Scores: [0, 2, 1, 0, 2, 1, 1, 0, 2, 4, 1, 4, 1, 1, 0, 2, 1, 1, 4, 4]
+baseline_seed1024: 200000/200000, eps=0.050, validation=1.25, first pipe=100.0%
+Scores: [1, 2, 1, 2, 2, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Complete: baseline_seed1024; best step=150000; best validation=3.05
+baseline_seed1024_best: mean=2.44, first pipe=75.0%, max=13
+baseline_seed1024_last: mean=1.36, first pipe=91.0%, max=8
+baseline_seed2026: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed2026: 20000/200000, eps=0.400, validation=0.75, first pipe=65.0%
+Scores: [0, 1, 0, 1, 1, 2, 2, 0, 1, 0, 1, 1, 1, 1, 0, 0, 1, 0, 1, 1]
+baseline_seed2026: 30000/200000, eps=0.270, validation=0.95, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 4, 2, 2, 0, 0, 2, 2, 2, 2, 1]
+baseline_seed2026: 40000/200000, eps=0.210, validation=1.10, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 5, 2, 5, 0, 0, 0, 2, 2, 2, 2, 1]
+baseline_seed2026: 50000/200000, eps=0.150, validation=0.85, first pipe=40.0%
+Scores: [0, 1, 3, 0, 1, 0, 0, 0, 0, 3, 0, 0, 2, 0, 0, 2, 0, 2, 0, 3]
+baseline_seed2026: 60000/200000, eps=0.140, validation=2.40, first pipe=100.0%
+Scores: [1, 2, 1, 2, 1, 2, 1, 1, 2, 5, 3, 4, 1, 10, 2, 1, 1, 1, 2, 5]
+baseline_seed2026: 70000/200000, eps=0.130, validation=1.80, first pipe=100.0%
+Scores: [1, 2, 2, 4, 1, 1, 1, 1, 4, 2, 2, 1, 1, 5, 1, 1, 1, 2, 1, 2]
+baseline_seed2026: 80000/200000, eps=0.120, validation=1.10, first pipe=45.0%
+Scores: [7, 2, 0, 2, 2, 1, 1, 0, 2, 0, 0, 0, 0, 4, 1, 0, 0, 0, 0, 0]
+baseline_seed2026: 90000/200000, eps=0.110, validation=1.50, first pipe=40.0%
+Scores: [0, 2, 0, 8, 3, 2, 2, 0, 2, 0, 0, 0, 0, 10, 1, 0, 0, 0, 0, 0]
+baseline_seed2026: 100000/200000, eps=0.100, validation=1.20, first pipe=60.0%
+Scores: [1, 2, 0, 1, 1, 2, 1, 1, 3, 0, 0, 0, 1, 5, 3, 0, 0, 0, 0, 3]
+baseline_seed2026: 110000/200000, eps=0.095, validation=1.50, first pipe=85.0%
+Scores: [0, 2, 2, 2, 2, 1, 1, 0, 2, 3, 1, 1, 1, 6, 0, 1, 1, 1, 1, 2]
+baseline_seed2026: 120000/200000, eps=0.090, validation=3.45, first pipe=95.0%
+Scores: [7, 2, 2, 16, 2, 1, 1, 0, 2, 4, 1, 4, 1, 15, 1, 1, 1, 2, 3, 3]
+baseline_seed2026: 130000/200000, eps=0.085, validation=1.80, first pipe=100.0%
+Scores: [1, 2, 2, 2, 2, 2, 2, 1, 2, 1, 1, 1, 1, 7, 2, 1, 1, 3, 1, 1]
+baseline_seed2026: 140000/200000, eps=0.080, validation=1.45, first pipe=100.0%
+Scores: [1, 2, 2, 1, 2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 5, 1, 2]
+baseline_seed2026: 150000/200000, eps=0.075, validation=3.50, first pipe=55.0%
+Scores: [10, 4, 0, 5, 5, 5, 2, 4, 7, 0, 0, 0, 0, 10, 12, 0, 0, 0, 0, 6]
+baseline_seed2026: 160000/200000, eps=0.070, validation=5.90, first pipe=80.0%
+Scores: [8, 12, 2, 6, 11, 5, 2, 13, 7, 4, 0, 3, 0, 10, 19, 2, 0, 0, 8, 6]
+baseline_seed2026: 170000/200000, eps=0.065, validation=1.40, first pipe=100.0%
+Scores: [1, 2, 2, 2, 2, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1, 2, 1, 2]
+baseline_seed2026: 180000/200000, eps=0.060, validation=4.80, first pipe=100.0%
+Scores: [2, 2, 2, 2, 2, 5, 8, 1, 6, 3, 2, 4, 7, 16, 5, 5, 1, 8, 8, 7]
+baseline_seed2026: 190000/200000, eps=0.055, validation=2.70, first pipe=100.0%
+Scores: [2, 2, 2, 5, 2, 5, 8, 1, 2, 1, 1, 1, 1, 8, 5, 1, 1, 4, 1, 1]
+baseline_seed2026: 200000/200000, eps=0.050, validation=1.40, first pipe=100.0%
+Scores: [1, 2, 2, 4, 2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+Complete: baseline_seed2026; best step=160000; best validation=5.90
+baseline_seed2026_best: mean=4.46, first pipe=84.0%, max=26
+baseline_seed2026_last: mean=1.85, first pipe=100.0%, max=10
+Consolidated baseline: results/v3_frozen_combined_fixed/baseline_train.csv, results/v3_frozen_combined_fixed/baseline_eval.csv
+Pretrain 200/2000: loss=0.0446
+Pretrain 400/2000: loss=0.1898
+Pretrain 600/2000: loss=0.1363
+Pretrain 800/2000: loss=0.2353
+Pretrain 1000/2000: loss=0.3185
+Pretrain 1200/2000: loss=0.1795
+Pretrain 1400/2000: loss=0.1500
+Pretrain 1600/2000: loss=0.1549
+Pretrain 1800/2000: loss=0.1599
+Pretrain 2000/2000: loss=0.1438
+demos_seed123: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed123: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed123: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed123: 40000/200000, eps=0.210, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+demos_seed123: 50000/200000, eps=0.150, validation=0.20, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+demos_seed123: 60000/200000, eps=0.140, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed123: 70000/200000, eps=0.130, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+demos_seed123: 80000/200000, eps=0.120, validation=0.65, first pipe=65.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0]
+demos_seed123: 90000/200000, eps=0.110, validation=0.65, first pipe=65.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0]
+demos_seed123: 100000/200000, eps=0.100, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed123: 110000/200000, eps=0.095, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed123: 120000/200000, eps=0.090, validation=1.15, first pipe=65.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 4, 0, 3, 1, 2, 0, 3, 0, 0, 0]
+demos_seed123: 130000/200000, eps=0.085, validation=0.65, first pipe=60.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 2, 1, 0, 1, 0, 0, 0]
+demos_seed123: 140000/200000, eps=0.080, validation=0.55, first pipe=50.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0]
+demos_seed123: 150000/200000, eps=0.075, validation=0.50, first pipe=50.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0]
+demos_seed123: 160000/200000, eps=0.070, validation=1.30, first pipe=80.0%
+Scores: [1, 1, 0, 2, 1, 5, 2, 1, 2, 0, 1, 1, 1, 3, 2, 0, 1, 0, 1, 1]
+demos_seed123: 170000/200000, eps=0.065, validation=0.90, first pipe=65.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 2, 1, 0, 0, 1, 2, 2, 1, 0, 0, 0, 0]
+demos_seed123: 180000/200000, eps=0.060, validation=1.20, first pipe=55.0%
+Scores: [2, 2, 0, 1, 2, 2, 2, 1, 3, 0, 0, 0, 5, 2, 2, 0, 0, 0, 0, 0]
+demos_seed123: 190000/200000, eps=0.055, validation=1.25, first pipe=80.0%
+Scores: [1, 1, 0, 1, 1, 5, 2, 1, 2, 0, 1, 1, 1, 3, 2, 0, 1, 0, 1, 1]
+demos_seed123: 200000/200000, eps=0.050, validation=0.95, first pipe=80.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 1, 1, 1, 1, 2, 0, 1, 0, 1, 1]
+Complete: demos_seed123; best step=160000; best validation=1.30
+demos_seed123_best: mean=1.52, first pipe=81.0%, max=6
+demos_seed123_last: mean=0.96, first pipe=81.0%, max=4
+Pretrain 200/2000: loss=0.1317
+Pretrain 400/2000: loss=0.0953
+Pretrain 600/2000: loss=0.0600
+Pretrain 800/2000: loss=0.0934
+Pretrain 1000/2000: loss=0.1871
+Pretrain 1200/2000: loss=0.1754
+Pretrain 1400/2000: loss=0.1495
+Pretrain 1600/2000: loss=0.1537
+Pretrain 1800/2000: loss=0.2544
+Pretrain 2000/2000: loss=0.1406
+demos_seed456: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed456: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed456: 30000/200000, eps=0.270, validation=0.20, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+demos_seed456: 40000/200000, eps=0.210, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed456: 50000/200000, eps=0.150, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed456: 60000/200000, eps=0.140, validation=0.10, first pipe=10.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+demos_seed456: 70000/200000, eps=0.130, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+demos_seed456: 80000/200000, eps=0.120, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+demos_seed456: 90000/200000, eps=0.110, validation=0.60, first pipe=60.0%
+Scores: [0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+demos_seed456: 100000/200000, eps=0.100, validation=0.50, first pipe=50.0%
+Scores: [0, 1, 0, 0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0, 1, 1]
+demos_seed456: 110000/200000, eps=0.095, validation=1.10, first pipe=80.0%
+Scores: [1, 1, 0, 1, 1, 3, 2, 1, 1, 0, 1, 1, 2, 1, 3, 0, 1, 0, 1, 1]
+demos_seed456: 120000/200000, eps=0.090, validation=1.25, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 3, 1, 2, 1, 1, 1, 1, 1]
+demos_seed456: 130000/200000, eps=0.085, validation=0.55, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0]
+demos_seed456: 140000/200000, eps=0.080, validation=0.50, first pipe=50.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0]
+demos_seed456: 150000/200000, eps=0.075, validation=0.55, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0]
+demos_seed456: 160000/200000, eps=0.070, validation=1.60, first pipe=85.0%
+Scores: [0, 2, 1, 1, 1, 2, 2, 0, 3, 3, 4, 2, 1, 2, 0, 2, 1, 1, 2, 2]
+demos_seed456: 170000/200000, eps=0.065, validation=1.70, first pipe=85.0%
+Scores: [0, 1, 1, 1, 1, 3, 2, 0, 2, 1, 4, 2, 5, 2, 0, 1, 3, 1, 2, 2]
+demos_seed456: 180000/200000, eps=0.060, validation=1.55, first pipe=75.0%
+Scores: [0, 2, 0, 1, 2, 5, 1, 0, 5, 1, 1, 3, 1, 3, 0, 1, 1, 0, 2, 2]
+demos_seed456: 190000/200000, eps=0.055, validation=1.55, first pipe=100.0%
+Scores: [2, 2, 1, 2, 2, 1, 1, 2, 2, 1, 1, 1, 1, 6, 1, 1, 1, 1, 1, 1]
+demos_seed456: 200000/200000, eps=0.050, validation=1.00, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Complete: demos_seed456; best step=170000; best validation=1.70
+demos_seed456_best: mean=1.18, first pipe=71.0%, max=4
+demos_seed456_last: mean=1.08, first pipe=100.0%, max=4
+Pretrain 200/2000: loss=0.0771
+Pretrain 400/2000: loss=0.1805
+Pretrain 600/2000: loss=0.2739
+Pretrain 800/2000: loss=0.0940
+Pretrain 1000/2000: loss=0.0599
+Pretrain 1200/2000: loss=0.1501
+Pretrain 1400/2000: loss=0.0882
+Pretrain 1600/2000: loss=0.0702
+Pretrain 1800/2000: loss=0.0657
+Pretrain 2000/2000: loss=0.1745
+demos_seed789: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed789: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed789: 30000/200000, eps=0.270, validation=0.20, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+demos_seed789: 40000/200000, eps=0.210, validation=0.60, first pipe=35.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 4, 0, 0, 0, 1, 1, 0, 2, 2]
+demos_seed789: 50000/200000, eps=0.150, validation=0.25, first pipe=25.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1]
+demos_seed789: 60000/200000, eps=0.140, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed789: 70000/200000, eps=0.130, validation=0.55, first pipe=25.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 2, 0, 2, 0, 1]
+demos_seed789: 80000/200000, eps=0.120, validation=0.40, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 2, 0, 2, 0, 0]
+demos_seed789: 90000/200000, eps=0.110, validation=0.65, first pipe=50.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0]
+demos_seed789: 100000/200000, eps=0.100, validation=1.20, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 5, 2, 1, 1, 0, 0, 0, 5, 4, 2, 0, 0, 0, 0, 0]
+demos_seed789: 110000/200000, eps=0.095, validation=1.25, first pipe=65.0%
+Scores: [1, 1, 0, 1, 1, 3, 2, 1, 1, 0, 4, 0, 4, 1, 2, 0, 3, 0, 0, 0]
+demos_seed789: 120000/200000, eps=0.090, validation=2.70, first pipe=100.0%
+Scores: [1, 3, 1, 4, 1, 5, 2, 1, 4, 1, 2, 3, 2, 11, 2, 1, 1, 1, 2, 6]
+demos_seed789: 130000/200000, eps=0.085, validation=0.65, first pipe=50.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0]
+demos_seed789: 140000/200000, eps=0.080, validation=2.25, first pipe=80.0%
+Scores: [10, 1, 0, 1, 1, 5, 2, 1, 1, 0, 4, 2, 5, 2, 3, 0, 4, 0, 2, 1]
+demos_seed789: 150000/200000, eps=0.075, validation=2.10, first pipe=80.0%
+Scores: [1, 1, 0, 1, 1, 5, 2, 1, 4, 0, 1, 3, 5, 5, 3, 0, 1, 0, 2, 6]
+demos_seed789: 160000/200000, eps=0.070, validation=2.70, first pipe=90.0%
+Scores: [7, 2, 0, 5, 1, 1, 1, 1, 2, 4, 1, 3, 1, 10, 3, 2, 1, 0, 3, 6]
+demos_seed789: 170000/200000, eps=0.065, validation=0.55, first pipe=15.0%
+Scores: [7, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0]
+demos_seed789: 180000/200000, eps=0.060, validation=2.35, first pipe=100.0%
+Scores: [7, 2, 1, 2, 2, 1, 1, 3, 2, 2, 1, 1, 1, 7, 1, 2, 1, 1, 4, 5]
+demos_seed789: 190000/200000, eps=0.055, validation=4.55, first pipe=100.0%
+Scores: [7, 2, 2, 5, 2, 5, 2, 1, 2, 4, 4, 13, 1, 16, 5, 4, 1, 4, 4, 7]
+demos_seed789: 200000/200000, eps=0.050, validation=2.95, first pipe=100.0%
+Scores: [3, 2, 2, 3, 2, 1, 1, 1, 2, 4, 2, 4, 4, 8, 2, 2, 1, 4, 4, 7]
+Complete: demos_seed789; best step=190000; best validation=4.55
+demos_seed789_best: mean=2.92, first pipe=96.0%, max=10
+demos_seed789_last: mean=2.39, first pipe=82.0%, max=13
+Pretrain 200/2000: loss=0.1924
+Pretrain 400/2000: loss=0.1311
+Pretrain 600/2000: loss=0.0950
+Pretrain 800/2000: loss=0.2192
+Pretrain 1000/2000: loss=0.1057
+Pretrain 1200/2000: loss=0.3074
+Pretrain 1400/2000: loss=0.2637
+Pretrain 1600/2000: loss=0.2669
+Pretrain 1800/2000: loss=0.0686
+Pretrain 2000/2000: loss=0.1703
+demos_seed1024: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed1024: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed1024: 30000/200000, eps=0.270, validation=0.15, first pipe=15.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+demos_seed1024: 40000/200000, eps=0.210, validation=0.05, first pipe=5.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+demos_seed1024: 50000/200000, eps=0.150, validation=0.60, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 2]
+demos_seed1024: 60000/200000, eps=0.140, validation=1.05, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 3, 4, 1, 0, 0, 3, 1, 1, 2, 2]
+demos_seed1024: 70000/200000, eps=0.130, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed1024: 80000/200000, eps=0.120, validation=2.30, first pipe=70.0%
+Scores: [0, 3, 1, 0, 2, 0, 0, 0, 4, 4, 5, 4, 2, 10, 0, 2, 2, 1, 2, 4]
+demos_seed1024: 90000/200000, eps=0.110, validation=1.65, first pipe=80.0%
+Scores: [0, 2, 1, 0, 1, 2, 2, 0, 2, 1, 4, 2, 5, 2, 0, 1, 3, 1, 2, 2]
+demos_seed1024: 100000/200000, eps=0.100, validation=1.25, first pipe=65.0%
+Scores: [0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 4, 3, 1, 3, 0, 2, 4, 1, 2, 1]
+demos_seed1024: 110000/200000, eps=0.095, validation=0.85, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 4, 2, 1, 1, 0, 0, 0, 1, 2, 2, 0, 0, 0, 0, 0]
+demos_seed1024: 120000/200000, eps=0.090, validation=0.40, first pipe=30.0%
+Scores: [1, 0, 0, 1, 0, 2, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+demos_seed1024: 130000/200000, eps=0.085, validation=0.80, first pipe=50.0%
+Scores: [1, 1, 0, 1, 1, 5, 2, 1, 1, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0]
+demos_seed1024: 140000/200000, eps=0.080, validation=1.25, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 5, 2, 1, 4, 0, 0, 0, 5, 2, 2, 0, 0, 0, 0, 0]
+demos_seed1024: 150000/200000, eps=0.075, validation=1.30, first pipe=50.0%
+Scores: [6, 1, 0, 1, 1, 5, 2, 2, 2, 0, 0, 0, 0, 3, 3, 0, 0, 0, 0, 0]
+demos_seed1024: 160000/200000, eps=0.070, validation=1.15, first pipe=85.0%
+Scores: [0, 2, 2, 1, 2, 1, 1, 0, 1, 1, 1, 2, 1, 1, 0, 1, 1, 1, 2, 2]
+demos_seed1024: 170000/200000, eps=0.065, validation=2.40, first pipe=100.0%
+Scores: [1, 2, 2, 5, 2, 1, 1, 1, 2, 2, 2, 4, 1, 8, 1, 5, 1, 1, 4, 2]
+demos_seed1024: 180000/200000, eps=0.060, validation=1.60, first pipe=100.0%
+Scores: [1, 2, 2, 1, 2, 2, 2, 1, 2, 2, 1, 2, 1, 2, 1, 1, 1, 2, 2, 2]
+demos_seed1024: 190000/200000, eps=0.055, validation=1.45, first pipe=85.0%
+Scores: [0, 2, 2, 4, 2, 1, 1, 0, 2, 2, 1, 1, 1, 1, 0, 5, 1, 1, 1, 1]
+demos_seed1024: 200000/200000, eps=0.050, validation=2.15, first pipe=100.0%
+Scores: [1, 2, 1, 1, 1, 1, 1, 1, 4, 4, 1, 1, 1, 11, 1, 3, 1, 1, 1, 5]
+Complete: demos_seed1024; best step=170000; best validation=2.40
+demos_seed1024_best: mean=1.96, first pipe=100.0%, max=5
+demos_seed1024_last: mean=1.88, first pipe=93.0%, max=8
+Pretrain 200/2000: loss=0.2149
+Pretrain 400/2000: loss=0.1260
+Pretrain 600/2000: loss=0.1189
+Pretrain 800/2000: loss=0.1350
+Pretrain 1000/2000: loss=0.0709
+Pretrain 1200/2000: loss=0.2087
+Pretrain 1400/2000: loss=0.1565
+Pretrain 1600/2000: loss=0.0465
+Pretrain 1800/2000: loss=0.0887
+Pretrain 2000/2000: loss=0.1842
+demos_seed2026: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed2026: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed2026: 30000/200000, eps=0.270, validation=0.10, first pipe=10.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+demos_seed2026: 40000/200000, eps=0.210, validation=0.80, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 4, 1, 3, 0, 0, 0, 2, 1, 1, 2, 1]
+demos_seed2026: 50000/200000, eps=0.150, validation=0.80, first pipe=60.0%
+Scores: [0, 1, 0, 0, 1, 0, 0, 0, 1, 1, 3, 1, 2, 1, 0, 1, 2, 0, 1, 1]
+demos_seed2026: 60000/200000, eps=0.140, validation=1.00, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 2, 1, 3, 1, 1, 4, 0, 1, 1, 1, 1, 1]
+demos_seed2026: 70000/200000, eps=0.130, validation=1.25, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 4, 1, 1, 3, 1, 6, 0, 2, 1, 1, 1, 1]
+demos_seed2026: 80000/200000, eps=0.120, validation=1.05, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 1, 4, 1, 1, 1, 3, 0, 2, 1, 2, 1, 1]
+demos_seed2026: 90000/200000, eps=0.110, validation=1.50, first pipe=85.0%
+Scores: [0, 1, 1, 1, 1, 5, 2, 0, 2, 1, 4, 2, 1, 2, 0, 1, 1, 1, 2, 2]
+demos_seed2026: 100000/200000, eps=0.100, validation=0.65, first pipe=50.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0]
+demos_seed2026: 110000/200000, eps=0.095, validation=0.95, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 5, 2, 1, 1, 0, 0, 0, 1, 3, 2, 0, 0, 0, 0, 0]
+demos_seed2026: 120000/200000, eps=0.090, validation=2.10, first pipe=80.0%
+Scores: [0, 1, 0, 2, 1, 2, 2, 1, 3, 1, 2, 3, 2, 11, 0, 1, 2, 0, 2, 6]
+demos_seed2026: 130000/200000, eps=0.085, validation=2.20, first pipe=85.0%
+Scores: [1, 2, 0, 5, 1, 5, 2, 1, 2, 2, 1, 1, 2, 11, 4, 0, 1, 0, 1, 2]
+demos_seed2026: 140000/200000, eps=0.080, validation=3.30, first pipe=100.0%
+Scores: [1, 2, 1, 4, 2, 5, 2, 1, 3, 4, 3, 4, 1, 10, 4, 6, 1, 1, 9, 2]
+demos_seed2026: 150000/200000, eps=0.075, validation=1.10, first pipe=75.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 3, 0, 1, 1, 1, 3, 3, 0, 0, 0, 1, 2]
+demos_seed2026: 160000/200000, eps=0.070, validation=1.40, first pipe=90.0%
+Scores: [1, 2, 0, 2, 2, 2, 2, 1, 2, 2, 1, 1, 1, 2, 2, 1, 1, 0, 1, 2]
+demos_seed2026: 170000/200000, eps=0.065, validation=2.40, first pipe=100.0%
+Scores: [1, 2, 1, 2, 2, 2, 2, 1, 2, 3, 1, 4, 1, 8, 1, 3, 1, 1, 8, 2]
+demos_seed2026: 180000/200000, eps=0.060, validation=3.20, first pipe=95.0%
+Scores: [12, 2, 2, 2, 2, 6, 11, 1, 2, 2, 1, 3, 2, 5, 5, 1, 1, 0, 2, 2]
+demos_seed2026: 190000/200000, eps=0.055, validation=0.55, first pipe=35.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 1, 4, 0, 1, 1, 1, 0, 0]
+demos_seed2026: 200000/200000, eps=0.050, validation=3.25, first pipe=100.0%
+Scores: [2, 2, 2, 2, 2, 6, 2, 1, 2, 1, 1, 12, 1, 11, 4, 1, 1, 1, 5, 6]
+Complete: demos_seed2026; best step=140000; best validation=3.30
+demos_seed2026_best: mean=2.38, first pipe=97.0%, max=8
+demos_seed2026_last: mean=2.77, first pipe=100.0%, max=11
+Consolidated demos: results/v3_frozen_combined_fixed/demos_train.csv, results/v3_frozen_combined_fixed/demos_eval.csv
+success_seed123: 10000/200000, eps=0.600, validation=1.05, first pipe=45.0%
+Scores: [0, 1, 0, 0, 1, 0, 0, 0, 3, 0, 1, 2, 1, 7, 0, 0, 0, 0, 2, 3]
+success_seed123: 20000/200000, eps=0.400, validation=0.45, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1]
+success_seed123: 30000/200000, eps=0.270, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+success_seed123: 40000/200000, eps=0.210, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+success_seed123: 50000/200000, eps=0.150, validation=1.25, first pipe=65.0%
+Scores: [0, 2, 0, 0, 0, 1, 1, 0, 2, 3, 1, 3, 1, 1, 0, 2, 1, 0, 2, 5]
+success_seed123: 60000/200000, eps=0.140, validation=1.40, first pipe=70.0%
+Scores: [0, 2, 2, 1, 1, 0, 0, 1, 0, 4, 1, 3, 1, 0, 0, 2, 1, 2, 1, 6]
+success_seed123: 70000/200000, eps=0.130, validation=1.70, first pipe=70.0%
+Scores: [0, 2, 1, 0, 2, 0, 0, 0, 2, 3, 1, 4, 1, 10, 0, 2, 1, 1, 2, 2]
+success_seed123: 80000/200000, eps=0.120, validation=1.80, first pipe=85.0%
+Scores: [0, 2, 2, 1, 2, 1, 1, 0, 2, 4, 1, 1, 1, 10, 0, 1, 1, 3, 1, 2]
+success_seed123: 90000/200000, eps=0.110, validation=3.35, first pipe=100.0%
+Scores: [7, 1, 2, 1, 1, 5, 10, 1, 2, 1, 3, 3, 2, 8, 7, 1, 2, 2, 2, 6]
+success_seed123: 100000/200000, eps=0.100, validation=1.95, first pipe=100.0%
+Scores: [1, 1, 1, 1, 2, 2, 2, 1, 1, 4, 4, 3, 1, 5, 3, 2, 1, 1, 2, 1]
+success_seed123: 110000/200000, eps=0.095, validation=2.75, first pipe=85.0%
+Scores: [7, 1, 0, 5, 2, 5, 2, 0, 5, 5, 2, 3, 1, 6, 5, 2, 1, 0, 2, 1]
+success_seed123: 120000/200000, eps=0.090, validation=3.45, first pipe=80.0%
+Scores: [7, 1, 0, 1, 1, 5, 2, 1, 2, 0, 6, 3, 5, 11, 5, 0, 11, 0, 2, 6]
+success_seed123: 130000/200000, eps=0.085, validation=3.75, first pipe=100.0%
+Scores: [10, 2, 2, 5, 7, 5, 2, 1, 6, 4, 1, 4, 1, 10, 5, 2, 1, 2, 2, 3]
+success_seed123: 140000/200000, eps=0.080, validation=3.15, first pipe=100.0%
+Scores: [1, 2, 2, 4, 1, 5, 4, 1, 2, 2, 3, 4, 1, 10, 5, 4, 1, 3, 3, 5]
+success_seed123: 150000/200000, eps=0.075, validation=5.65, first pipe=100.0%
+Scores: [11, 2, 10, 5, 1, 5, 4, 1, 9, 4, 7, 8, 1, 16, 4, 3, 11, 2, 3, 6]
+success_seed123: 160000/200000, eps=0.070, validation=5.70, first pipe=95.0%
+Scores: [10, 2, 2, 5, 2, 5, 2, 2, 7, 4, 4, 13, 1, 16, 22, 0, 1, 2, 8, 6]
+success_seed123: 170000/200000, eps=0.065, validation=3.50, first pipe=100.0%
+Scores: [7, 2, 2, 1, 1, 1, 2, 4, 3, 3, 1, 4, 1, 10, 2, 2, 1, 8, 8, 7]
+success_seed123: 180000/200000, eps=0.060, validation=1.00, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+success_seed123: 190000/200000, eps=0.055, validation=8.15, first pipe=100.0%
+Scores: [22, 2, 9, 7, 2, 6, 4, 4, 2, 18, 8, 8, 8, 8, 25, 8, 1, 4, 3, 14]
+success_seed123: 200000/200000, eps=0.050, validation=4.60, first pipe=100.0%
+Scores: [10, 2, 2, 7, 2, 5, 11, 1, 7, 4, 1, 4, 1, 10, 11, 1, 1, 4, 2, 6]
+Complete: success_seed123; best step=190000; best validation=8.15
+success_seed123_best: mean=6.05, first pipe=100.0%, max=29
+success_seed123_last: mean=4.98, first pipe=100.0%, max=28
+success_seed456: 10000/200000, eps=0.600, validation=0.85, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 5, 2, 1, 1, 0, 0, 0, 1, 2, 1, 0, 0, 0, 0, 0]
+success_seed456: 20000/200000, eps=0.400, validation=0.90, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 0, 0, 2, 1, 1, 2, 2]
+success_seed456: 30000/200000, eps=0.270, validation=1.60, first pipe=70.0%
+Scores: [0, 1, 3, 0, 1, 0, 0, 0, 1, 5, 2, 3, 2, 1, 0, 2, 2, 2, 2, 5]
+success_seed456: 40000/200000, eps=0.210, validation=0.65, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 1, 0, 0, 0, 1, 1, 2, 1, 2]
+success_seed456: 50000/200000, eps=0.150, validation=0.35, first pipe=20.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 1, 0, 2, 0, 0]
+success_seed456: 60000/200000, eps=0.140, validation=1.65, first pipe=60.0%
+Scores: [0, 2, 0, 0, 2, 0, 0, 0, 2, 4, 1, 3, 1, 8, 0, 2, 1, 0, 2, 5]
+success_seed456: 70000/200000, eps=0.130, validation=0.65, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 1, 1, 2, 0, 0, 0, 1, 1, 1, 2, 2]
+success_seed456: 80000/200000, eps=0.120, validation=2.00, first pipe=70.0%
+Scores: [0, 3, 2, 0, 1, 0, 0, 0, 3, 4, 2, 3, 2, 10, 0, 2, 1, 2, 2, 3]
+success_seed456: 90000/200000, eps=0.110, validation=0.95, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 3, 0, 0, 0, 2, 1, 4, 2, 2]
+success_seed456: 100000/200000, eps=0.100, validation=1.40, first pipe=70.0%
+Scores: [0, 2, 1, 0, 2, 0, 0, 0, 3, 1, 1, 4, 1, 6, 0, 1, 1, 1, 2, 2]
+success_seed456: 110000/200000, eps=0.095, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed456: 120000/200000, eps=0.090, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed456: 130000/200000, eps=0.085, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed456: 140000/200000, eps=0.080, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+success_seed456: 150000/200000, eps=0.075, validation=0.85, first pipe=50.0%
+Scores: [0, 2, 0, 0, 2, 0, 0, 0, 2, 0, 1, 1, 1, 4, 0, 0, 1, 0, 1, 2]
+success_seed456: 160000/200000, eps=0.070, validation=1.35, first pipe=100.0%
+Scores: [1, 2, 1, 1, 2, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 3, 1, 1, 1, 2]
+success_seed456: 170000/200000, eps=0.065, validation=1.00, first pipe=70.0%
+Scores: [0, 2, 1, 0, 1, 0, 0, 0, 2, 2, 1, 1, 1, 2, 0, 2, 1, 1, 1, 2]
+success_seed456: 180000/200000, eps=0.060, validation=1.10, first pipe=75.0%
+Scores: [1, 2, 0, 5, 2, 1, 1, 1, 2, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0]
+success_seed456: 190000/200000, eps=0.055, validation=1.80, first pipe=90.0%
+Scores: [1, 1, 0, 1, 2, 1, 1, 1, 1, 4, 1, 4, 1, 1, 1, 2, 1, 0, 7, 5]
+success_seed456: 200000/200000, eps=0.050, validation=1.80, first pipe=85.0%
+Scores: [1, 1, 2, 0, 1, 0, 0, 1, 1, 2, 1, 4, 1, 6, 1, 4, 1, 3, 4, 2]
+Complete: success_seed456; best step=80000; best validation=2.00
+success_seed456_best: mean=1.42, first pipe=64.0%, max=6
+success_seed456_last: mean=1.32, first pipe=78.0%, max=5
+success_seed789: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed789: 20000/200000, eps=0.400, validation=0.20, first pipe=10.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0]
+success_seed789: 30000/200000, eps=0.270, validation=1.20, first pipe=60.0%
+Scores: [0, 1, 2, 0, 1, 0, 0, 0, 0, 3, 3, 2, 2, 0, 0, 2, 2, 2, 2, 2]
+success_seed789: 40000/200000, eps=0.210, validation=1.30, first pipe=70.0%
+Scores: [0, 1, 2, 0, 1, 0, 0, 0, 1, 3, 2, 3, 2, 1, 0, 2, 2, 2, 2, 2]
+success_seed789: 50000/200000, eps=0.150, validation=0.50, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0, 2, 0, 2, 0, 0]
+success_seed789: 60000/200000, eps=0.140, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed789: 70000/200000, eps=0.130, validation=2.00, first pipe=95.0%
+Scores: [1, 1, 1, 1, 1, 5, 2, 1, 4, 3, 2, 3, 2, 5, 0, 2, 2, 1, 2, 1]
+success_seed789: 80000/200000, eps=0.120, validation=1.85, first pipe=85.0%
+Scores: [0, 2, 1, 1, 1, 1, 1, 0, 2, 4, 1, 4, 1, 7, 0, 2, 1, 1, 2, 5]
+success_seed789: 90000/200000, eps=0.110, validation=1.60, first pipe=65.0%
+Scores: [0, 2, 0, 5, 1, 2, 2, 0, 2, 0, 1, 1, 1, 8, 0, 0, 1, 0, 1, 5]
+success_seed789: 100000/200000, eps=0.100, validation=1.80, first pipe=75.0%
+Scores: [7, 2, 0, 0, 2, 0, 0, 3, 2, 4, 1, 1, 1, 6, 1, 2, 1, 0, 1, 2]
+success_seed789: 110000/200000, eps=0.095, validation=1.60, first pipe=60.0%
+Scores: [0, 2, 0, 0, 2, 0, 0, 0, 2, 4, 1, 3, 1, 6, 0, 2, 1, 0, 2, 6]
+success_seed789: 120000/200000, eps=0.090, validation=1.40, first pipe=100.0%
+Scores: [1, 2, 2, 1, 2, 1, 1, 1, 2, 1, 1, 2, 1, 2, 1, 1, 1, 1, 2, 2]
+success_seed789: 130000/200000, eps=0.085, validation=3.15, first pipe=85.0%
+Scores: [0, 2, 2, 7, 2, 6, 10, 0, 2, 4, 1, 4, 1, 7, 0, 3, 1, 3, 3, 5]
+success_seed789: 140000/200000, eps=0.080, validation=2.80, first pipe=80.0%
+Scores: [0, 2, 2, 7, 2, 2, 2, 0, 7, 4, 2, 4, 1, 7, 0, 0, 1, 3, 3, 7]
+success_seed789: 150000/200000, eps=0.075, validation=2.95, first pipe=90.0%
+Scores: [0, 2, 2, 5, 2, 4, 1, 0, 3, 3, 1, 4, 1, 10, 11, 2, 1, 3, 2, 2]
+success_seed789: 160000/200000, eps=0.070, validation=1.70, first pipe=100.0%
+Scores: [1, 2, 2, 1, 1, 1, 1, 1, 2, 2, 1, 3, 1, 7, 1, 1, 1, 1, 2, 2]
+success_seed789: 170000/200000, eps=0.065, validation=1.40, first pipe=100.0%
+Scores: [1, 2, 2, 1, 1, 2, 2, 1, 2, 2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 2]
+success_seed789: 180000/200000, eps=0.060, validation=2.00, first pipe=100.0%
+Scores: [1, 2, 2, 1, 2, 2, 2, 1, 2, 4, 3, 4, 1, 2, 1, 2, 1, 2, 2, 3]
+success_seed789: 190000/200000, eps=0.055, validation=2.05, first pipe=100.0%
+Scores: [1, 1, 2, 1, 1, 2, 2, 1, 3, 3, 1, 4, 1, 4, 1, 2, 1, 2, 4, 4]
+success_seed789: 200000/200000, eps=0.050, validation=2.45, first pipe=85.0%
+Scores: [0, 2, 1, 3, 1, 1, 1, 0, 3, 1, 1, 4, 6, 16, 0, 1, 1, 1, 2, 4]
+Complete: success_seed789; best step=130000; best validation=3.15
+success_seed789_best: mean=2.55, first pipe=78.0%, max=16
+success_seed789_last: mean=2.26, first pipe=88.0%, max=11
+success_seed1024: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed1024: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed1024: 30000/200000, eps=0.270, validation=0.60, first pipe=45.0%
+Scores: [0, 0, 3, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 2, 1, 1]
+success_seed1024: 40000/200000, eps=0.210, validation=0.10, first pipe=10.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+success_seed1024: 50000/200000, eps=0.150, validation=0.45, first pipe=25.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 2, 2, 2, 0, 0]
+success_seed1024: 60000/200000, eps=0.140, validation=1.60, first pipe=60.0%
+Scores: [0, 0, 3, 0, 0, 2, 2, 0, 0, 5, 4, 3, 1, 0, 0, 2, 2, 2, 1, 5]
+success_seed1024: 70000/200000, eps=0.130, validation=0.85, first pipe=75.0%
+Scores: [0, 1, 2, 0, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 2]
+success_seed1024: 80000/200000, eps=0.120, validation=0.90, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 4, 1, 0, 0, 1, 1, 2, 2, 2]
+success_seed1024: 90000/200000, eps=0.110, validation=1.95, first pipe=80.0%
+Scores: [0, 2, 2, 0, 2, 5, 2, 0, 2, 1, 1, 4, 2, 10, 0, 1, 1, 1, 1, 2]
+success_seed1024: 100000/200000, eps=0.100, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed1024: 110000/200000, eps=0.095, validation=0.45, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 2, 0, 2, 0, 0]
+success_seed1024: 120000/200000, eps=0.090, validation=1.75, first pipe=55.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 1, 3, 1, 10, 0, 3, 1, 3, 2, 5]
+success_seed1024: 130000/200000, eps=0.085, validation=2.70, first pipe=90.0%
+Scores: [2, 2, 0, 6, 2, 5, 2, 1, 6, 4, 1, 1, 2, 11, 2, 3, 1, 0, 1, 2]
+success_seed1024: 140000/200000, eps=0.080, validation=1.05, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+success_seed1024: 150000/200000, eps=0.075, validation=1.00, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+success_seed1024: 160000/200000, eps=0.070, validation=4.20, first pipe=100.0%
+Scores: [13, 2, 2, 7, 2, 5, 11, 1, 2, 4, 1, 2, 1, 1, 19, 2, 1, 3, 2, 3]
+success_seed1024: 170000/200000, eps=0.065, validation=3.15, first pipe=100.0%
+Scores: [6, 1, 5, 1, 1, 5, 10, 7, 5, 1, 1, 1, 1, 10, 1, 1, 1, 3, 1, 1]
+success_seed1024: 180000/200000, eps=0.060, validation=3.50, first pipe=100.0%
+Scores: [1, 3, 1, 6, 4, 4, 5, 1, 4, 4, 1, 4, 1, 7, 1, 4, 1, 4, 8, 6]
+success_seed1024: 190000/200000, eps=0.055, validation=1.05, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+success_seed1024: 200000/200000, eps=0.050, validation=0.55, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1]
+Complete: success_seed1024; best step=160000; best validation=4.20
+success_seed1024_best: mean=2.87, first pipe=99.0%, max=20
+success_seed1024_last: mean=0.69, first pipe=69.0%, max=1
+success_seed2026: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed2026: 20000/200000, eps=0.400, validation=1.50, first pipe=85.0%
+Scores: [0, 1, 3, 1, 1, 1, 1, 0, 1, 3, 2, 3, 1, 1, 0, 2, 2, 2, 2, 3]
+success_seed2026: 30000/200000, eps=0.270, validation=0.95, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 4, 1, 0, 0, 1, 1, 3, 2, 2]
+success_seed2026: 40000/200000, eps=0.210, validation=1.45, first pipe=90.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 1, 4, 3, 1, 2, 2, 1, 2, 0, 2, 1]
+success_seed2026: 50000/200000, eps=0.150, validation=1.25, first pipe=70.0%
+Scores: [0, 1, 2, 0, 1, 0, 0, 0, 1, 4, 1, 4, 1, 1, 0, 2, 1, 2, 2, 2]
+success_seed2026: 60000/200000, eps=0.140, validation=1.15, first pipe=85.0%
+Scores: [0, 1, 2, 1, 1, 1, 1, 0, 2, 2, 1, 1, 1, 2, 0, 2, 1, 1, 1, 2]
+success_seed2026: 70000/200000, eps=0.130, validation=2.25, first pipe=80.0%
+Scores: [0, 2, 2, 0, 1, 5, 1, 0, 2, 2, 1, 3, 1, 10, 0, 5, 1, 2, 2, 5]
+success_seed2026: 80000/200000, eps=0.120, validation=2.55, first pipe=90.0%
+Scores: [0, 2, 2, 5, 1, 1, 1, 0, 2, 4, 1, 4, 1, 10, 5, 2, 1, 1, 3, 5]
+success_seed2026: 90000/200000, eps=0.110, validation=2.10, first pipe=65.0%
+Scores: [6, 2, 1, 8, 1, 2, 2, 1, 3, 0, 0, 0, 2, 10, 3, 0, 0, 1, 0, 0]
+success_seed2026: 100000/200000, eps=0.100, validation=1.90, first pipe=85.0%
+Scores: [1, 2, 0, 2, 2, 2, 2, 1, 2, 3, 1, 4, 1, 7, 2, 0, 1, 0, 3, 2]
+success_seed2026: 110000/200000, eps=0.095, validation=2.65, first pipe=100.0%
+Scores: [1, 1, 2, 3, 1, 5, 3, 4, 1, 3, 1, 3, 1, 10, 1, 1, 1, 2, 3, 6]
+success_seed2026: 120000/200000, eps=0.090, validation=1.35, first pipe=45.0%
+Scores: [0, 2, 0, 3, 3, 5, 2, 0, 4, 0, 0, 0, 1, 6, 0, 0, 0, 0, 0, 1]
+success_seed2026: 130000/200000, eps=0.085, validation=1.05, first pipe=90.0%
+Scores: [0, 2, 1, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+success_seed2026: 140000/200000, eps=0.080, validation=1.05, first pipe=100.0%
+Scores: [1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+success_seed2026: 150000/200000, eps=0.075, validation=1.55, first pipe=100.0%
+Scores: [2, 1, 1, 4, 2, 1, 1, 2, 1, 3, 1, 1, 1, 1, 1, 1, 1, 2, 1, 3]
+success_seed2026: 160000/200000, eps=0.070, validation=4.50, first pipe=100.0%
+Scores: [7, 2, 1, 4, 2, 6, 10, 2, 7, 4, 1, 4, 8, 10, 12, 2, 1, 1, 3, 3]
+success_seed2026: 170000/200000, eps=0.065, validation=3.20, first pipe=100.0%
+Scores: [12, 2, 1, 2, 2, 5, 2, 2, 7, 1, 1, 4, 2, 10, 5, 1, 1, 1, 1, 2]
+success_seed2026: 180000/200000, eps=0.060, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed2026: 190000/200000, eps=0.055, validation=2.30, first pipe=100.0%
+Scores: [3, 1, 1, 1, 1, 6, 2, 1, 3, 3, 1, 2, 7, 3, 4, 1, 1, 1, 1, 3]
+success_seed2026: 200000/200000, eps=0.050, validation=6.70, first pipe=100.0%
+Scores: [13, 1, 12, 9, 1, 4, 11, 14, 1, 9, 4, 8, 1, 1, 13, 7, 13, 4, 2, 6]
+Complete: success_seed2026; best step=200000; best validation=6.70
+success_seed2026_best: mean=4.58, first pipe=100.0%, max=19
+success_seed2026_last: mean=4.58, first pipe=100.0%, max=19
+Consolidated success: results/v3_frozen_combined_fixed/success_train.csv, results/v3_frozen_combined_fixed/success_eval.csv
+Pretrain 200/2000: loss=0.0446
+Pretrain 400/2000: loss=0.1898
+Pretrain 600/2000: loss=0.1363
+Pretrain 800/2000: loss=0.2353
+Pretrain 1000/2000: loss=0.3185
+Pretrain 1200/2000: loss=0.1795
+Pretrain 1400/2000: loss=0.1500
+Pretrain 1600/2000: loss=0.1549
+Pretrain 1800/2000: loss=0.1599
+Pretrain 2000/2000: loss=0.1438
+success_combined_seed123: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed123: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed123: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed123: 40000/200000, eps=0.210, validation=0.10, first pipe=10.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+success_combined_seed123: 50000/200000, eps=0.150, validation=0.45, first pipe=45.0%
+Scores: [0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 0, 1, 0, 1, 1]
+success_combined_seed123: 60000/200000, eps=0.140, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+success_combined_seed123: 70000/200000, eps=0.130, validation=1.85, first pipe=90.0%
+Scores: [0, 2, 1, 2, 2, 2, 1, 0, 2, 1, 1, 4, 2, 8, 2, 1, 1, 1, 2, 2]
+success_combined_seed123: 80000/200000, eps=0.120, validation=2.30, first pipe=85.0%
+Scores: [1, 2, 0, 1, 1, 1, 1, 0, 4, 4, 2, 3, 2, 11, 1, 2, 2, 0, 2, 6]
+success_combined_seed123: 90000/200000, eps=0.110, validation=1.60, first pipe=75.0%
+Scores: [0, 2, 0, 1, 1, 1, 1, 0, 3, 4, 2, 3, 1, 3, 0, 2, 2, 0, 2, 4]
+success_combined_seed123: 100000/200000, eps=0.100, validation=1.70, first pipe=90.0%
+Scores: [0, 1, 1, 1, 1, 2, 2, 0, 2, 2, 4, 2, 3, 2, 2, 2, 3, 1, 2, 1]
+success_combined_seed123: 110000/200000, eps=0.095, validation=0.90, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 1, 1, 2, 2, 2, 1, 0, 1, 1, 1, 2, 1]
+success_combined_seed123: 120000/200000, eps=0.090, validation=0.85, first pipe=75.0%
+Scores: [0, 1, 0, 1, 1, 2, 2, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 1, 1]
+success_combined_seed123: 130000/200000, eps=0.085, validation=1.40, first pipe=90.0%
+Scores: [0, 1, 1, 2, 1, 2, 2, 0, 1, 1, 3, 1, 1, 2, 2, 2, 1, 2, 2, 1]
+success_combined_seed123: 140000/200000, eps=0.080, validation=1.65, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 4, 2, 2, 2, 2, 1, 3, 1, 2, 2]
+success_combined_seed123: 150000/200000, eps=0.075, validation=2.50, first pipe=85.0%
+Scores: [0, 2, 2, 0, 2, 5, 2, 0, 2, 4, 3, 4, 1, 10, 5, 1, 1, 1, 1, 4]
+success_combined_seed123: 160000/200000, eps=0.070, validation=1.80, first pipe=70.0%
+Scores: [0, 2, 0, 2, 2, 6, 2, 0, 2, 0, 1, 3, 2, 6, 4, 0, 1, 0, 2, 1]
+success_combined_seed123: 170000/200000, eps=0.065, validation=1.40, first pipe=50.0%
+Scores: [1, 2, 0, 1, 2, 5, 2, 1, 5, 0, 0, 0, 0, 6, 3, 0, 0, 0, 0, 0]
+success_combined_seed123: 180000/200000, eps=0.060, validation=1.10, first pipe=100.0%
+Scores: [1, 2, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+success_combined_seed123: 190000/200000, eps=0.055, validation=1.85, first pipe=95.0%
+Scores: [1, 2, 2, 2, 2, 5, 1, 1, 1, 3, 1, 2, 1, 1, 1, 2, 1, 0, 2, 6]
+success_combined_seed123: 200000/200000, eps=0.050, validation=1.00, first pipe=95.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 2]
+Complete: success_combined_seed123; best step=150000; best validation=2.50
+success_combined_seed123_best: mean=2.32, first pipe=78.0%, max=9
+success_combined_seed123_last: mean=1.23, first pipe=89.0%, max=8
+Pretrain 200/2000: loss=0.1317
+Pretrain 400/2000: loss=0.0953
+Pretrain 600/2000: loss=0.0600
+Pretrain 800/2000: loss=0.0934
+Pretrain 1000/2000: loss=0.1871
+Pretrain 1200/2000: loss=0.1754
+Pretrain 1400/2000: loss=0.1495
+Pretrain 1600/2000: loss=0.1537
+Pretrain 1800/2000: loss=0.2544
+Pretrain 2000/2000: loss=0.1406
+success_combined_seed456: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed456: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed456: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed456: 40000/200000, eps=0.210, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+success_combined_seed456: 50000/200000, eps=0.150, validation=0.45, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1]
+success_combined_seed456: 60000/200000, eps=0.140, validation=1.10, first pipe=80.0%
+Scores: [1, 2, 0, 4, 2, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 2]
+success_combined_seed456: 70000/200000, eps=0.130, validation=1.20, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 2, 5, 2, 0, 0, 2, 1, 1, 2, 5]
+success_combined_seed456: 80000/200000, eps=0.120, validation=0.85, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 3, 3, 2, 0, 0, 1, 2, 1, 2, 1]
+success_combined_seed456: 90000/200000, eps=0.110, validation=1.75, first pipe=80.0%
+Scores: [0, 2, 1, 0, 2, 1, 1, 0, 2, 3, 1, 4, 1, 6, 0, 3, 1, 1, 3, 3]
+success_combined_seed456: 100000/200000, eps=0.100, validation=0.85, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 3, 1, 0, 0, 1, 1, 1, 5, 2]
+success_combined_seed456: 110000/200000, eps=0.095, validation=1.00, first pipe=50.0%
+Scores: [0, 2, 0, 0, 2, 0, 0, 0, 2, 0, 1, 3, 1, 3, 0, 0, 1, 0, 2, 3]
+success_combined_seed456: 120000/200000, eps=0.090, validation=1.60, first pipe=65.0%
+Scores: [0, 2, 0, 1, 2, 2, 2, 0, 2, 0, 1, 3, 1, 8, 0, 0, 1, 0, 2, 5]
+success_combined_seed456: 130000/200000, eps=0.085, validation=1.25, first pipe=55.0%
+Scores: [6, 1, 0, 2, 1, 1, 1, 1, 4, 0, 0, 0, 1, 6, 1, 0, 0, 0, 0, 0]
+success_combined_seed456: 140000/200000, eps=0.080, validation=0.05, first pipe=5.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed456: 150000/200000, eps=0.075, validation=1.80, first pipe=90.0%
+Scores: [2, 2, 0, 1, 1, 5, 2, 1, 4, 1, 1, 1, 1, 6, 4, 1, 1, 0, 1, 1]
+success_combined_seed456: 160000/200000, eps=0.070, validation=1.10, first pipe=55.0%
+Scores: [1, 2, 0, 3, 1, 4, 1, 1, 2, 0, 0, 0, 1, 5, 1, 0, 0, 0, 0, 0]
+success_combined_seed456: 170000/200000, eps=0.065, validation=2.50, first pipe=100.0%
+Scores: [1, 2, 2, 8, 2, 1, 1, 1, 3, 4, 1, 4, 1, 6, 1, 2, 1, 3, 3, 3]
+success_combined_seed456: 180000/200000, eps=0.060, validation=2.25, first pipe=65.0%
+Scores: [9, 2, 0, 4, 1, 5, 2, 1, 4, 0, 1, 0, 1, 10, 4, 0, 1, 0, 0, 0]
+success_combined_seed456: 190000/200000, eps=0.055, validation=2.30, first pipe=55.0%
+Scores: [7, 2, 0, 6, 2, 5, 2, 1, 2, 0, 0, 0, 1, 10, 8, 0, 0, 0, 0, 0]
+success_combined_seed456: 200000/200000, eps=0.050, validation=3.70, first pipe=90.0%
+Scores: [7, 2, 0, 5, 8, 5, 2, 1, 5, 1, 3, 3, 1, 16, 5, 1, 1, 0, 2, 6]
+Complete: success_combined_seed456; best step=200000; best validation=3.70
+success_combined_seed456_best: mean=2.36, first pipe=86.0%, max=10
+success_combined_seed456_last: mean=2.36, first pipe=86.0%, max=10
+Pretrain 200/2000: loss=0.0771
+Pretrain 400/2000: loss=0.1805
+Pretrain 600/2000: loss=0.2739
+Pretrain 800/2000: loss=0.0940
+Pretrain 1000/2000: loss=0.0599
+Pretrain 1200/2000: loss=0.1501
+Pretrain 1400/2000: loss=0.0882
+Pretrain 1600/2000: loss=0.0702
+Pretrain 1800/2000: loss=0.0657
+Pretrain 2000/2000: loss=0.1745
+success_combined_seed789: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed789: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed789: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed789: 40000/200000, eps=0.210, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed789: 50000/200000, eps=0.150, validation=0.25, first pipe=25.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1]
+success_combined_seed789: 60000/200000, eps=0.140, validation=0.75, first pipe=60.0%
+Scores: [0, 1, 0, 0, 1, 0, 0, 0, 1, 2, 1, 1, 0, 1, 0, 1, 1, 2, 1, 2]
+success_combined_seed789: 70000/200000, eps=0.130, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed789: 80000/200000, eps=0.120, validation=1.00, first pipe=60.0%
+Scores: [0, 2, 1, 0, 2, 0, 0, 0, 0, 1, 3, 2, 1, 0, 0, 2, 1, 1, 2, 2]
+success_combined_seed789: 90000/200000, eps=0.110, validation=0.75, first pipe=60.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 0, 0, 1, 1, 2, 0, 0, 1, 0, 0]
+success_combined_seed789: 100000/200000, eps=0.100, validation=1.40, first pipe=80.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 2, 0, 4, 2, 1, 2, 2, 0, 3, 0, 2, 1]
+success_combined_seed789: 110000/200000, eps=0.095, validation=0.60, first pipe=30.0%
+Scores: [0, 1, 0, 1, 1, 0, 0, 0, 2, 0, 0, 0, 5, 2, 0, 0, 0, 0, 0, 0]
+success_combined_seed789: 120000/200000, eps=0.090, validation=0.55, first pipe=50.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0]
+success_combined_seed789: 130000/200000, eps=0.085, validation=0.95, first pipe=80.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 1, 1, 1, 1, 2, 0, 1, 0, 1, 1]
+success_combined_seed789: 140000/200000, eps=0.080, validation=0.75, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 0, 0, 1, 2, 2, 0, 0, 0, 0, 0]
+success_combined_seed789: 150000/200000, eps=0.075, validation=0.75, first pipe=60.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 0, 0, 1, 1, 2, 0, 1, 0, 0, 0]
+success_combined_seed789: 160000/200000, eps=0.070, validation=2.20, first pipe=85.0%
+Scores: [7, 2, 0, 2, 1, 5, 2, 1, 2, 0, 1, 1, 1, 11, 4, 1, 1, 0, 1, 1]
+success_combined_seed789: 170000/200000, eps=0.065, validation=1.15, first pipe=55.0%
+Scores: [1, 2, 0, 3, 1, 1, 1, 1, 2, 0, 0, 0, 1, 8, 2, 0, 0, 0, 0, 0]
+success_combined_seed789: 180000/200000, eps=0.060, validation=2.45, first pipe=90.0%
+Scores: [7, 2, 0, 5, 2, 1, 1, 1, 2, 4, 1, 4, 1, 10, 1, 2, 1, 0, 2, 2]
+success_combined_seed789: 190000/200000, eps=0.055, validation=2.55, first pipe=80.0%
+Scores: [10, 2, 0, 5, 2, 5, 2, 1, 2, 0, 1, 1, 0, 10, 6, 1, 1, 0, 1, 1]
+success_combined_seed789: 200000/200000, eps=0.050, validation=4.65, first pipe=100.0%
+Scores: [10, 2, 2, 2, 2, 5, 2, 1, 2, 9, 4, 13, 5, 13, 7, 2, 1, 2, 2, 7]
+Complete: success_combined_seed789; best step=200000; best validation=4.65
+success_combined_seed789_best: mean=3.45, first pipe=100.0%, max=16
+success_combined_seed789_last: mean=3.45, first pipe=100.0%, max=16
+Pretrain 200/2000: loss=0.1924
+Pretrain 400/2000: loss=0.1311
+Pretrain 600/2000: loss=0.0950
+Pretrain 800/2000: loss=0.2192
+Pretrain 1000/2000: loss=0.1057
+Pretrain 1200/2000: loss=0.3074
+Pretrain 1400/2000: loss=0.2637
+Pretrain 1600/2000: loss=0.2669
+Pretrain 1800/2000: loss=0.0686
+Pretrain 2000/2000: loss=0.1703
+success_combined_seed1024: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed1024: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed1024: 30000/200000, eps=0.270, validation=0.10, first pipe=10.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+success_combined_seed1024: 40000/200000, eps=0.210, validation=0.10, first pipe=10.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+success_combined_seed1024: 50000/200000, eps=0.150, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed1024: 60000/200000, eps=0.140, validation=0.20, first pipe=10.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0]
+success_combined_seed1024: 70000/200000, eps=0.130, validation=0.20, first pipe=10.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0]
+success_combined_seed1024: 80000/200000, eps=0.120, validation=1.60, first pipe=70.0%
+Scores: [0, 2, 3, 0, 1, 0, 0, 0, 4, 4, 3, 2, 2, 4, 0, 2, 2, 1, 1, 1]
+success_combined_seed1024: 90000/200000, eps=0.110, validation=1.40, first pipe=90.0%
+Scores: [1, 2, 1, 1, 1, 4, 1, 1, 2, 0, 1, 1, 4, 2, 2, 0, 1, 1, 1, 1]
+success_combined_seed1024: 100000/200000, eps=0.100, validation=2.65, first pipe=85.0%
+Scores: [0, 2, 2, 6, 4, 3, 2, 0, 4, 4, 1, 4, 1, 6, 0, 5, 1, 1, 1, 6]
+success_combined_seed1024: 110000/200000, eps=0.095, validation=0.55, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0]
+success_combined_seed1024: 120000/200000, eps=0.090, validation=2.20, first pipe=100.0%
+Scores: [4, 3, 1, 3, 6, 1, 2, 1, 4, 1, 1, 3, 1, 3, 2, 1, 1, 1, 2, 3]
+success_combined_seed1024: 130000/200000, eps=0.085, validation=1.70, first pipe=75.0%
+Scores: [0, 2, 0, 2, 2, 1, 2, 0, 2, 4, 1, 4, 1, 6, 0, 2, 1, 0, 2, 2]
+success_combined_seed1024: 140000/200000, eps=0.080, validation=0.85, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 1, 2, 1, 4, 0, 0, 0, 1, 2, 2, 0, 0, 0, 0, 0]
+success_combined_seed1024: 150000/200000, eps=0.075, validation=2.80, first pipe=80.0%
+Scores: [6, 2, 0, 2, 2, 5, 2, 2, 6, 0, 2, 3, 2, 12, 4, 0, 2, 0, 2, 2]
+success_combined_seed1024: 160000/200000, eps=0.070, validation=2.95, first pipe=95.0%
+Scores: [8, 2, 2, 4, 2, 4, 1, 0, 7, 1, 3, 4, 1, 7, 5, 1, 1, 3, 1, 2]
+success_combined_seed1024: 170000/200000, eps=0.065, validation=2.45, first pipe=80.0%
+Scores: [6, 2, 0, 1, 2, 5, 3, 4, 2, 0, 1, 4, 2, 5, 7, 0, 1, 0, 2, 2]
+success_combined_seed1024: 180000/200000, eps=0.060, validation=1.90, first pipe=60.0%
+Scores: [1, 1, 0, 5, 1, 1, 1, 1, 7, 0, 0, 0, 2, 7, 5, 0, 0, 0, 0, 6]
+success_combined_seed1024: 190000/200000, eps=0.055, validation=2.35, first pipe=100.0%
+Scores: [2, 2, 2, 2, 2, 2, 2, 1, 2, 4, 3, 4, 1, 7, 2, 2, 1, 2, 2, 2]
+success_combined_seed1024: 200000/200000, eps=0.050, validation=4.40, first pipe=95.0%
+Scores: [13, 2, 2, 3, 2, 6, 1, 0, 6, 4, 4, 4, 7, 13, 5, 2, 1, 4, 3, 6]
+Complete: success_combined_seed1024; best step=200000; best validation=4.40
+success_combined_seed1024_best: mean=3.67, first pipe=91.0%, max=19
+success_combined_seed1024_last: mean=3.67, first pipe=91.0%, max=19
+Pretrain 200/2000: loss=0.2149
+Pretrain 400/2000: loss=0.1260
+Pretrain 600/2000: loss=0.1189
+Pretrain 800/2000: loss=0.1350
+Pretrain 1000/2000: loss=0.0709
+Pretrain 1200/2000: loss=0.2087
+Pretrain 1400/2000: loss=0.1565
+Pretrain 1600/2000: loss=0.0465
+Pretrain 1800/2000: loss=0.0887
+Pretrain 2000/2000: loss=0.1842
+success_combined_seed2026: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed2026: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed2026: 30000/200000, eps=0.270, validation=0.50, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1]
+success_combined_seed2026: 40000/200000, eps=0.210, validation=1.25, first pipe=85.0%
+Scores: [0, 1, 1, 1, 1, 1, 1, 0, 1, 3, 2, 2, 2, 1, 0, 2, 2, 1, 2, 1]
+success_combined_seed2026: 50000/200000, eps=0.150, validation=0.85, first pipe=55.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 0, 0, 2, 2, 1, 2, 1]
+success_combined_seed2026: 60000/200000, eps=0.140, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed2026: 70000/200000, eps=0.130, validation=1.10, first pipe=55.0%
+Scores: [0, 1, 2, 0, 1, 0, 0, 0, 1, 4, 1, 3, 0, 0, 0, 2, 0, 2, 2, 3]
+success_combined_seed2026: 80000/200000, eps=0.120, validation=1.40, first pipe=70.0%
+Scores: [2, 1, 0, 1, 1, 5, 2, 1, 2, 0, 4, 2, 1, 3, 0, 0, 1, 0, 2, 0]
+success_combined_seed2026: 90000/200000, eps=0.110, validation=2.20, first pipe=85.0%
+Scores: [7, 2, 0, 2, 1, 5, 3, 1, 3, 1, 1, 1, 1, 10, 0, 1, 1, 0, 1, 3]
+success_combined_seed2026: 100000/200000, eps=0.100, validation=1.50, first pipe=85.0%
+Scores: [1, 2, 0, 1, 1, 1, 1, 1, 2, 4, 1, 3, 1, 5, 0, 2, 1, 0, 2, 1]
+success_combined_seed2026: 110000/200000, eps=0.095, validation=1.60, first pipe=80.0%
+Scores: [1, 2, 0, 3, 1, 1, 1, 1, 2, 0, 1, 3, 1, 5, 1, 0, 1, 0, 2, 6]
+success_combined_seed2026: 120000/200000, eps=0.090, validation=1.40, first pipe=55.0%
+Scores: [5, 2, 0, 2, 1, 2, 2, 1, 2, 0, 0, 0, 1, 8, 2, 0, 0, 0, 0, 0]
+success_combined_seed2026: 130000/200000, eps=0.085, validation=1.25, first pipe=80.0%
+Scores: [1, 2, 0, 2, 2, 1, 1, 1, 2, 0, 1, 1, 1, 5, 1, 0, 1, 0, 1, 2]
+success_combined_seed2026: 140000/200000, eps=0.080, validation=0.70, first pipe=45.0%
+Scores: [0, 2, 0, 3, 2, 1, 1, 1, 2, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0]
+success_combined_seed2026: 150000/200000, eps=0.075, validation=0.95, first pipe=80.0%
+Scores: [1, 1, 0, 2, 2, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 2]
+success_combined_seed2026: 160000/200000, eps=0.070, validation=1.90, first pipe=90.0%
+Scores: [4, 2, 2, 4, 2, 1, 1, 4, 1, 0, 1, 1, 1, 7, 1, 0, 1, 2, 1, 2]
+success_combined_seed2026: 170000/200000, eps=0.065, validation=2.25, first pipe=90.0%
+Scores: [2, 2, 0, 1, 1, 1, 1, 2, 4, 1, 1, 4, 1, 7, 2, 1, 1, 0, 8, 5]
+success_combined_seed2026: 180000/200000, eps=0.060, validation=3.50, first pipe=100.0%
+Scores: [1, 2, 2, 14, 2, 5, 2, 1, 3, 4, 1, 4, 1, 11, 1, 3, 1, 5, 5, 2]
+success_combined_seed2026: 190000/200000, eps=0.055, validation=4.55, first pipe=100.0%
+Scores: [2, 2, 2, 5, 2, 5, 2, 1, 7, 9, 7, 4, 1, 11, 5, 9, 1, 4, 5, 7]
+success_combined_seed2026: 200000/200000, eps=0.050, validation=1.65, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 10, 1, 1, 1, 1, 1, 3]
+Complete: success_combined_seed2026; best step=190000; best validation=4.55
+success_combined_seed2026_best: mean=3.66, first pipe=100.0%, max=17
+success_combined_seed2026_last: mean=2.15, first pipe=97.0%, max=10
+Consolidated success_combined: results/v3_frozen_combined_fixed/success_combined_train.csv, results/v3_frozen_combined_fixed/success_combined_eval.csv
+All runs complete: results/v3_frozen_combined_fixed
+baseline_seed123: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed123: 20000/200000, eps=0.400, validation=0.70, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+baseline_seed123: 30000/200000, eps=0.270, validation=0.35, first pipe=35.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0]
+baseline_seed123: 40000/200000, eps=0.210, validation=1.10, first pipe=80.0%
+Scores: [0, 2, 0, 1, 2, 1, 1, 0, 2, 2, 1, 1, 1, 2, 1, 1, 1, 0, 1, 2]
+baseline_seed123: 50000/200000, eps=0.150, validation=1.60, first pipe=70.0%
+Scores: [6, 1, 0, 0, 1, 1, 1, 0, 2, 0, 4, 3, 1, 5, 3, 0, 1, 0, 2, 1]
+baseline_seed123: 60000/200000, eps=0.140, validation=1.50, first pipe=55.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 1, 3, 1, 10, 0, 1, 1, 3, 2, 2]
+baseline_seed123: 70000/200000, eps=0.130, validation=1.80, first pipe=80.0%
+Scores: [0, 1, 2, 0, 1, 5, 2, 0, 1, 3, 4, 2, 2, 1, 0, 2, 3, 2, 2, 3]
+baseline_seed123: 80000/200000, eps=0.120, validation=1.40, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 5, 4, 3, 1, 0, 0, 2, 1, 2, 2, 6]
+baseline_seed123: 90000/200000, eps=0.110, validation=1.75, first pipe=80.0%
+Scores: [0, 3, 2, 0, 2, 1, 1, 0, 4, 5, 1, 3, 1, 3, 0, 1, 1, 1, 2, 4]
+baseline_seed123: 100000/200000, eps=0.100, validation=2.10, first pipe=85.0%
+Scores: [0, 2, 2, 4, 8, 1, 1, 0, 4, 1, 3, 3, 1, 1, 0, 2, 1, 1, 2, 5]
+baseline_seed123: 110000/200000, eps=0.095, validation=2.35, first pipe=95.0%
+Scores: [2, 1, 2, 0, 1, 1, 1, 4, 4, 4, 1, 3, 1, 6, 5, 1, 1, 2, 2, 5]
+baseline_seed123: 120000/200000, eps=0.090, validation=3.45, first pipe=90.0%
+Scores: [10, 2, 2, 6, 2, 6, 2, 1, 0, 4, 3, 4, 6, 0, 4, 3, 1, 3, 3, 7]
+baseline_seed123: 130000/200000, eps=0.085, validation=4.70, first pipe=95.0%
+Scores: [0, 1, 2, 14, 1, 5, 10, 7, 5, 4, 3, 12, 1, 6, 6, 2, 2, 4, 2, 7]
+baseline_seed123: 140000/200000, eps=0.080, validation=1.75, first pipe=55.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 2, 1, 6, 9, 0, 3, 1, 4, 1, 2]
+baseline_seed123: 150000/200000, eps=0.075, validation=1.85, first pipe=100.0%
+Scores: [1, 2, 2, 1, 2, 2, 2, 1, 2, 2, 1, 1, 1, 6, 5, 1, 1, 1, 1, 2]
+baseline_seed123: 160000/200000, eps=0.070, validation=6.25, first pipe=100.0%
+Scores: [10, 2, 2, 5, 8, 5, 2, 1, 7, 4, 4, 11, 8, 16, 11, 11, 2, 4, 7, 5]
+baseline_seed123: 170000/200000, eps=0.065, validation=2.65, first pipe=100.0%
+Scores: [1, 1, 2, 1, 1, 2, 2, 1, 4, 4, 1, 1, 5, 11, 5, 3, 1, 4, 1, 2]
+baseline_seed123: 180000/200000, eps=0.060, validation=8.25, first pipe=100.0%
+Scores: [1, 14, 17, 5, 14, 5, 4, 1, 7, 5, 7, 13, 8, 16, 5, 7, 11, 4, 8, 13]
+baseline_seed123: 190000/200000, eps=0.055, validation=1.40, first pipe=100.0%
+Scores: [1, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1]
+baseline_seed123: 200000/200000, eps=0.050, validation=4.25, first pipe=100.0%
+Scores: [7, 2, 2, 3, 2, 5, 2, 1, 2, 1, 8, 4, 16, 11, 5, 1, 1, 1, 4, 7]
+Complete: baseline_seed123; best step=180000; best validation=8.25
+baseline_seed123_best: mean=7.90, first pipe=100.0%, max=37
+baseline_seed123_last: mean=3.24, first pipe=100.0%, max=26
+baseline_seed456: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed456: 20000/200000, eps=0.400, validation=0.80, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 1, 2, 1, 0, 0, 2, 1, 1, 2, 2]
+baseline_seed456: 30000/200000, eps=0.270, validation=0.75, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 1, 2, 1, 0, 0, 2, 1, 1, 2, 1]
+baseline_seed456: 40000/200000, eps=0.210, validation=0.25, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+baseline_seed456: 50000/200000, eps=0.150, validation=0.90, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 5, 2, 2, 0, 0, 0, 2, 2, 1, 2, 1]
+baseline_seed456: 60000/200000, eps=0.140, validation=1.70, first pipe=75.0%
+Scores: [0, 1, 2, 1, 1, 0, 0, 0, 2, 3, 2, 5, 1, 5, 0, 2, 2, 2, 2, 3]
+baseline_seed456: 70000/200000, eps=0.130, validation=1.55, first pipe=75.0%
+Scores: [0, 1, 1, 1, 1, 0, 0, 0, 3, 4, 2, 3, 2, 5, 0, 2, 2, 1, 2, 1]
+baseline_seed456: 80000/200000, eps=0.120, validation=1.25, first pipe=70.0%
+Scores: [0, 1, 2, 0, 1, 0, 0, 0, 1, 3, 1, 4, 1, 1, 0, 2, 1, 2, 2, 3]
+baseline_seed456: 90000/200000, eps=0.110, validation=1.35, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 2, 4, 1, 0, 0, 2, 2, 2, 2, 6]
+baseline_seed456: 100000/200000, eps=0.100, validation=1.00, first pipe=55.0%
+Scores: [0, 0, 2, 1, 0, 0, 0, 0, 0, 1, 4, 3, 1, 0, 0, 2, 1, 2, 2, 1]
+baseline_seed456: 110000/200000, eps=0.095, validation=1.95, first pipe=75.0%
+Scores: [0, 2, 1, 5, 2, 0, 0, 0, 2, 4, 1, 4, 1, 6, 0, 2, 1, 1, 2, 5]
+baseline_seed456: 120000/200000, eps=0.090, validation=1.25, first pipe=95.0%
+Scores: [1, 2, 1, 3, 1, 1, 1, 1, 2, 1, 1, 1, 0, 3, 1, 1, 1, 1, 1, 1]
+baseline_seed456: 130000/200000, eps=0.085, validation=0.55, first pipe=50.0%
+Scores: [1, 1, 0, 1, 2, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0]
+baseline_seed456: 140000/200000, eps=0.080, validation=1.50, first pipe=100.0%
+Scores: [1, 2, 2, 3, 1, 1, 1, 1, 2, 1, 1, 1, 1, 5, 1, 1, 1, 2, 1, 1]
+baseline_seed456: 150000/200000, eps=0.075, validation=0.25, first pipe=25.0%
+Scores: [0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0]
+baseline_seed456: 160000/200000, eps=0.070, validation=1.05, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1]
+baseline_seed456: 170000/200000, eps=0.065, validation=1.25, first pipe=70.0%
+Scores: [0, 2, 2, 0, 2, 0, 0, 0, 4, 2, 1, 1, 1, 3, 0, 1, 1, 3, 1, 1]
+baseline_seed456: 180000/200000, eps=0.060, validation=1.05, first pipe=80.0%
+Scores: [1, 2, 0, 2, 2, 1, 1, 1, 2, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 2]
+baseline_seed456: 190000/200000, eps=0.055, validation=1.05, first pipe=95.0%
+Scores: [1, 1, 1, 1, 2, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+baseline_seed456: 200000/200000, eps=0.050, validation=1.45, first pipe=100.0%
+Scores: [1, 1, 2, 1, 1, 1, 1, 1, 1, 4, 1, 1, 1, 1, 1, 3, 1, 3, 1, 2]
+Complete: baseline_seed456; best step=110000; best validation=1.95
+baseline_seed456_best: mean=1.23, first pipe=71.0%, max=5
+baseline_seed456_last: mean=1.43, first pipe=100.0%, max=5
+baseline_seed789: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed789: 20000/200000, eps=0.400, validation=0.40, first pipe=20.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 2, 0, 2, 0, 0]
+baseline_seed789: 30000/200000, eps=0.270, validation=0.75, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 2, 1, 2, 0, 0, 0, 2, 1, 2, 2, 2]
+baseline_seed789: 40000/200000, eps=0.210, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed789: 50000/200000, eps=0.150, validation=0.90, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 3, 1, 2, 1, 0, 0, 2, 1, 2, 2, 2]
+baseline_seed789: 60000/200000, eps=0.140, validation=0.75, first pipe=40.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 4, 2, 0, 0, 0, 2, 0, 2, 2, 1]
+baseline_seed789: 70000/200000, eps=0.130, validation=0.70, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 2, 0, 0, 0, 2, 2, 1, 2, 1]
+baseline_seed789: 80000/200000, eps=0.120, validation=1.05, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 3, 2, 4, 0, 0, 0, 2, 1, 2, 2, 3]
+baseline_seed789: 90000/200000, eps=0.110, validation=1.20, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 3, 2, 5, 2, 0, 0, 2, 2, 2, 2, 2]
+baseline_seed789: 100000/200000, eps=0.100, validation=1.00, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 1, 3, 1, 0, 0, 2, 1, 2, 2, 2]
+baseline_seed789: 110000/200000, eps=0.095, validation=1.85, first pipe=85.0%
+Scores: [0, 2, 1, 1, 1, 1, 1, 0, 3, 3, 1, 3, 1, 11, 0, 1, 1, 1, 2, 3]
+baseline_seed789: 120000/200000, eps=0.090, validation=2.05, first pipe=75.0%
+Scores: [0, 2, 0, 1, 1, 2, 2, 0, 3, 1, 2, 3, 2, 11, 0, 1, 2, 0, 2, 6]
+baseline_seed789: 130000/200000, eps=0.085, validation=1.20, first pipe=60.0%
+Scores: [1, 1, 2, 1, 1, 2, 2, 1, 2, 0, 0, 0, 0, 7, 1, 0, 0, 3, 0, 0]
+baseline_seed789: 140000/200000, eps=0.080, validation=1.85, first pipe=70.0%
+Scores: [0, 1, 2, 0, 1, 0, 0, 0, 2, 4, 1, 3, 1, 8, 0, 3, 1, 2, 3, 5]
+baseline_seed789: 150000/200000, eps=0.075, validation=1.00, first pipe=55.0%
+Scores: [1, 2, 0, 3, 2, 2, 2, 1, 2, 0, 0, 0, 1, 2, 2, 0, 0, 0, 0, 0]
+baseline_seed789: 160000/200000, eps=0.070, validation=2.20, first pipe=85.0%
+Scores: [0, 2, 2, 2, 2, 1, 1, 0, 2, 4, 1, 2, 1, 10, 0, 3, 1, 3, 2, 5]
+baseline_seed789: 170000/200000, eps=0.065, validation=1.80, first pipe=80.0%
+Scores: [1, 2, 0, 3, 2, 1, 1, 1, 2, 0, 1, 4, 1, 6, 1, 0, 1, 0, 4, 5]
+baseline_seed789: 180000/200000, eps=0.060, validation=3.50, first pipe=90.0%
+Scores: [10, 2, 0, 5, 1, 1, 1, 3, 5, 4, 1, 4, 1, 10, 8, 3, 1, 0, 4, 6]
+baseline_seed789: 190000/200000, eps=0.055, validation=2.70, first pipe=60.0%
+Scores: [13, 2, 2, 1, 2, 5, 3, 2, 4, 0, 0, 0, 1, 11, 8, 0, 0, 0, 0, 0]
+baseline_seed789: 200000/200000, eps=0.050, validation=2.20, first pipe=100.0%
+Scores: [1, 2, 2, 1, 1, 1, 1, 1, 3, 4, 1, 4, 1, 10, 1, 2, 1, 3, 2, 2]
+Complete: baseline_seed789; best step=180000; best validation=3.50
+baseline_seed789_best: mean=2.41, first pipe=86.0%, max=12
+baseline_seed789_last: mean=2.31, first pipe=100.0%, max=10
+baseline_seed1024: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed1024: 20000/200000, eps=0.400, validation=0.75, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 1, 2, 0, 0, 0, 2, 1, 2, 2, 1]
+baseline_seed1024: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed1024: 40000/200000, eps=0.210, validation=0.45, first pipe=20.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 1, 0, 2, 0, 0]
+baseline_seed1024: 50000/200000, eps=0.150, validation=0.85, first pipe=35.0%
+Scores: [0, 0, 3, 0, 0, 0, 0, 0, 0, 4, 0, 3, 0, 0, 0, 2, 1, 2, 2, 0]
+baseline_seed1024: 60000/200000, eps=0.140, validation=1.05, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 1, 3, 0, 0, 0, 2, 1, 2, 2, 4]
+baseline_seed1024: 70000/200000, eps=0.130, validation=1.20, first pipe=55.0%
+Scores: [0, 0, 2, 1, 1, 0, 0, 0, 0, 3, 2, 3, 0, 0, 0, 2, 1, 2, 2, 5]
+baseline_seed1024: 80000/200000, eps=0.120, validation=2.25, first pipe=75.0%
+Scores: [0, 2, 0, 1, 1, 2, 2, 0, 3, 5, 1, 3, 2, 11, 0, 2, 2, 0, 2, 6]
+baseline_seed1024: 90000/200000, eps=0.110, validation=1.15, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 3, 3, 0, 0, 0, 1, 1, 3, 1, 5]
+baseline_seed1024: 100000/200000, eps=0.100, validation=0.60, first pipe=60.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+baseline_seed1024: 110000/200000, eps=0.095, validation=1.45, first pipe=60.0%
+Scores: [0, 2, 0, 0, 8, 0, 0, 0, 5, 1, 1, 1, 1, 6, 0, 1, 1, 0, 1, 1]
+baseline_seed1024: 120000/200000, eps=0.090, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+baseline_seed1024: 130000/200000, eps=0.085, validation=0.80, first pipe=80.0%
+Scores: [0, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+baseline_seed1024: 140000/200000, eps=0.080, validation=1.40, first pipe=80.0%
+Scores: [1, 2, 0, 2, 2, 1, 1, 4, 2, 0, 1, 4, 1, 2, 1, 0, 1, 0, 1, 2]
+baseline_seed1024: 150000/200000, eps=0.075, validation=1.35, first pipe=90.0%
+Scores: [6, 1, 1, 1, 2, 1, 1, 4, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1]
+baseline_seed1024: 160000/200000, eps=0.070, validation=0.90, first pipe=90.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1]
+baseline_seed1024: 170000/200000, eps=0.065, validation=0.30, first pipe=30.0%
+Scores: [1, 0, 0, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+baseline_seed1024: 180000/200000, eps=0.060, validation=1.15, first pipe=100.0%
+Scores: [1, 2, 1, 1, 2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+baseline_seed1024: 190000/200000, eps=0.055, validation=1.70, first pipe=100.0%
+Scores: [2, 2, 1, 2, 4, 5, 1, 2, 3, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1]
+baseline_seed1024: 200000/200000, eps=0.050, validation=2.75, first pipe=100.0%
+Scores: [2, 2, 2, 4, 1, 1, 1, 5, 2, 4, 1, 4, 1, 10, 1, 2, 1, 2, 2, 7]
+Complete: baseline_seed1024; best step=200000; best validation=2.75
+baseline_seed1024_best: mean=2.02, first pipe=100.0%, max=8
+baseline_seed1024_last: mean=2.02, first pipe=100.0%, max=8
+baseline_seed2026: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+baseline_seed2026: 20000/200000, eps=0.400, validation=1.10, first pipe=80.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 3, 2, 1, 1, 2, 0, 1, 0, 2, 2]
+baseline_seed2026: 30000/200000, eps=0.270, validation=1.10, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 1, 1, 2, 2, 2, 1, 0, 2, 3, 2, 2, 1]
+baseline_seed2026: 40000/200000, eps=0.210, validation=1.55, first pipe=70.0%
+Scores: [0, 1, 2, 0, 1, 0, 0, 0, 1, 5, 4, 3, 1, 5, 0, 2, 1, 2, 2, 1]
+baseline_seed2026: 50000/200000, eps=0.150, validation=1.40, first pipe=70.0%
+Scores: [0, 1, 2, 0, 1, 0, 0, 0, 2, 2, 1, 1, 1, 10, 0, 1, 1, 2, 1, 2]
+baseline_seed2026: 60000/200000, eps=0.140, validation=2.45, first pipe=85.0%
+Scores: [0, 2, 1, 4, 2, 4, 1, 0, 2, 3, 3, 4, 1, 10, 0, 1, 1, 1, 3, 6]
+baseline_seed2026: 70000/200000, eps=0.130, validation=1.20, first pipe=85.0%
+Scores: [0, 1, 2, 1, 1, 1, 1, 0, 1, 2, 1, 3, 1, 1, 0, 1, 1, 3, 1, 2]
+baseline_seed2026: 80000/200000, eps=0.120, validation=1.35, first pipe=55.0%
+Scores: [1, 2, 0, 3, 2, 4, 1, 1, 2, 0, 0, 0, 2, 8, 1, 0, 0, 0, 0, 0]
+baseline_seed2026: 90000/200000, eps=0.110, validation=2.45, first pipe=100.0%
+Scores: [7, 2, 2, 4, 2, 1, 1, 3, 2, 2, 1, 4, 1, 10, 1, 1, 1, 1, 1, 2]
+baseline_seed2026: 100000/200000, eps=0.100, validation=2.00, first pipe=90.0%
+Scores: [3, 2, 2, 4, 2, 1, 1, 0, 2, 2, 1, 2, 1, 6, 0, 2, 1, 3, 2, 3]
+baseline_seed2026: 110000/200000, eps=0.095, validation=3.50, first pipe=95.0%
+Scores: [7, 2, 1, 6, 2, 5, 3, 0, 2, 4, 4, 4, 1, 10, 5, 3, 1, 1, 3, 6]
+baseline_seed2026: 120000/200000, eps=0.090, validation=3.95, first pipe=90.0%
+Scores: [0, 2, 2, 14, 2, 5, 1, 0, 2, 4, 3, 12, 1, 10, 5, 3, 2, 3, 3, 5]
+baseline_seed2026: 130000/200000, eps=0.085, validation=2.55, first pipe=100.0%
+Scores: [1, 2, 2, 14, 2, 5, 2, 1, 2, 1, 1, 3, 1, 6, 1, 1, 1, 1, 2, 2]
+baseline_seed2026: 140000/200000, eps=0.080, validation=1.15, first pipe=100.0%
+Scores: [1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+baseline_seed2026: 150000/200000, eps=0.075, validation=3.35, first pipe=65.0%
+Scores: [12, 2, 0, 14, 2, 4, 1, 3, 2, 4, 0, 0, 1, 16, 5, 1, 0, 0, 0, 0]
+baseline_seed2026: 160000/200000, eps=0.070, validation=2.30, first pipe=95.0%
+Scores: [1, 2, 2, 1, 2, 1, 1, 1, 7, 3, 1, 4, 1, 7, 1, 1, 1, 0, 2, 7]
+baseline_seed2026: 170000/200000, eps=0.065, validation=2.65, first pipe=100.0%
+Scores: [1, 2, 2, 5, 2, 1, 1, 1, 3, 11, 1, 1, 1, 7, 2, 4, 1, 4, 1, 2]
+baseline_seed2026: 180000/200000, eps=0.060, validation=2.15, first pipe=100.0%
+Scores: [1, 1, 2, 1, 1, 1, 1, 1, 1, 3, 1, 2, 1, 7, 1, 1, 1, 5, 4, 7]
+baseline_seed2026: 190000/200000, eps=0.055, validation=8.65, first pipe=100.0%
+Scores: [8, 2, 7, 7, 2, 5, 2, 7, 7, 11, 7, 16, 5, 19, 17, 2, 7, 14, 13, 15]
+baseline_seed2026: 200000/200000, eps=0.050, validation=2.95, first pipe=100.0%
+Scores: [7, 2, 2, 8, 2, 5, 2, 2, 4, 1, 1, 2, 1, 8, 4, 1, 1, 1, 2, 3]
+Complete: baseline_seed2026; best step=190000; best validation=8.65
+baseline_seed2026_best: mean=6.12, first pipe=100.0%, max=26
+baseline_seed2026_last: mean=3.14, first pipe=97.0%, max=13
+Consolidated baseline: results/v3_frozen_combined_adaptive/baseline_train.csv, results/v3_frozen_combined_adaptive/baseline_eval.csv
+Pretrain 200/2000: loss=0.0446
+Pretrain 400/2000: loss=0.1898
+Pretrain 600/2000: loss=0.1363
+Pretrain 800/2000: loss=0.2353
+Pretrain 1000/2000: loss=0.3185
+Pretrain 1200/2000: loss=0.1795
+Pretrain 1400/2000: loss=0.1500
+Pretrain 1600/2000: loss=0.1549
+Pretrain 1800/2000: loss=0.1599
+Pretrain 2000/2000: loss=0.1438
+demos_seed123: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed123: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed123: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed123: 40000/200000, eps=0.210, validation=0.20, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+demos_seed123: 50000/200000, eps=0.150, validation=0.30, first pipe=30.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 0, 0]
+demos_seed123: 60000/200000, eps=0.140, validation=0.20, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+demos_seed123: 70000/200000, eps=0.130, validation=0.20, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1]
+demos_seed123: 80000/200000, eps=0.120, validation=0.55, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0]
+demos_seed123: 90000/200000, eps=0.110, validation=1.00, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+demos_seed123: 100000/200000, eps=0.100, validation=1.75, first pipe=90.0%
+Scores: [0, 2, 2, 2, 2, 1, 1, 0, 2, 3, 1, 2, 1, 5, 2, 1, 1, 2, 2, 3]
+demos_seed123: 110000/200000, eps=0.095, validation=1.15, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 2, 1, 4, 3, 1, 3, 0, 1, 1, 1, 2, 1]
+demos_seed123: 120000/200000, eps=0.090, validation=1.15, first pipe=70.0%
+Scores: [1, 1, 0, 1, 1, 3, 2, 1, 3, 1, 0, 0, 1, 4, 2, 0, 1, 0, 0, 1]
+demos_seed123: 130000/200000, eps=0.085, validation=1.20, first pipe=90.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 4, 1, 2, 1, 1, 1, 3, 0, 1, 1]
+demos_seed123: 140000/200000, eps=0.080, validation=0.75, first pipe=75.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0]
+demos_seed123: 150000/200000, eps=0.075, validation=0.45, first pipe=45.0%
+Scores: [1, 1, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0]
+demos_seed123: 160000/200000, eps=0.070, validation=1.25, first pipe=80.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 4, 2, 1, 1, 3, 0, 1, 0, 2, 1]
+demos_seed123: 170000/200000, eps=0.065, validation=0.65, first pipe=50.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0]
+demos_seed123: 180000/200000, eps=0.060, validation=0.55, first pipe=35.0%
+Scores: [2, 0, 0, 1, 1, 2, 2, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0]
+demos_seed123: 190000/200000, eps=0.055, validation=1.75, first pipe=90.0%
+Scores: [2, 1, 2, 2, 1, 2, 1, 1, 1, 0, 1, 1, 5, 3, 5, 0, 1, 3, 1, 2]
+demos_seed123: 200000/200000, eps=0.050, validation=2.40, first pipe=90.0%
+Scores: [2, 2, 1, 2, 2, 1, 1, 2, 6, 0, 1, 3, 1, 12, 2, 0, 1, 1, 2, 6]
+Complete: demos_seed123; best step=200000; best validation=2.40
+demos_seed123_best: mean=2.25, first pipe=95.0%, max=15
+demos_seed123_last: mean=2.25, first pipe=95.0%, max=15
+Pretrain 200/2000: loss=0.1317
+Pretrain 400/2000: loss=0.0953
+Pretrain 600/2000: loss=0.0600
+Pretrain 800/2000: loss=0.0934
+Pretrain 1000/2000: loss=0.1871
+Pretrain 1200/2000: loss=0.1754
+Pretrain 1400/2000: loss=0.1495
+Pretrain 1600/2000: loss=0.1537
+Pretrain 1800/2000: loss=0.2544
+Pretrain 2000/2000: loss=0.1406
+demos_seed456: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed456: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed456: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed456: 40000/200000, eps=0.210, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed456: 50000/200000, eps=0.150, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed456: 60000/200000, eps=0.140, validation=0.20, first pipe=20.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+demos_seed456: 70000/200000, eps=0.130, validation=0.85, first pipe=85.0%
+Scores: [0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+demos_seed456: 80000/200000, eps=0.120, validation=1.20, first pipe=75.0%
+Scores: [0, 1, 1, 1, 1, 0, 0, 0, 2, 1, 4, 3, 1, 3, 0, 1, 1, 1, 2, 1]
+demos_seed456: 90000/200000, eps=0.110, validation=1.10, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 3, 2, 3, 2, 0, 0, 2, 2, 2, 2, 2]
+demos_seed456: 100000/200000, eps=0.100, validation=1.00, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 4, 2, 5, 0, 0, 1, 1, 1, 1, 1]
+demos_seed456: 110000/200000, eps=0.095, validation=1.00, first pipe=85.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 2, 1, 2, 1, 0, 0, 2, 1, 1, 1]
+demos_seed456: 120000/200000, eps=0.090, validation=0.80, first pipe=75.0%
+Scores: [0, 1, 0, 1, 1, 1, 2, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 1, 1]
+demos_seed456: 130000/200000, eps=0.085, validation=1.00, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 1, 1, 1, 3, 1, 2, 0, 1, 1, 1, 2, 3]
+demos_seed456: 140000/200000, eps=0.080, validation=0.70, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 0, 0, 1, 1, 2, 0, 0, 0, 0, 0]
+demos_seed456: 150000/200000, eps=0.075, validation=0.80, first pipe=80.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1]
+demos_seed456: 160000/200000, eps=0.070, validation=1.00, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+demos_seed456: 170000/200000, eps=0.065, validation=0.80, first pipe=80.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1]
+demos_seed456: 180000/200000, eps=0.060, validation=2.05, first pipe=75.0%
+Scores: [0, 2, 1, 2, 2, 0, 0, 0, 2, 1, 1, 3, 1, 16, 0, 1, 1, 1, 2, 5]
+demos_seed456: 190000/200000, eps=0.055, validation=0.90, first pipe=75.0%
+Scores: [0, 2, 0, 2, 2, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 1, 1]
+demos_seed456: 200000/200000, eps=0.050, validation=1.95, first pipe=70.0%
+Scores: [0, 2, 2, 0, 2, 0, 0, 0, 2, 4, 1, 4, 1, 8, 0, 2, 1, 3, 2, 5]
+Complete: demos_seed456; best step=180000; best validation=2.05
+demos_seed456_best: mean=1.49, first pipe=76.0%, max=5
+demos_seed456_last: mean=1.71, first pipe=69.0%, max=9
+Pretrain 200/2000: loss=0.0771
+Pretrain 400/2000: loss=0.1805
+Pretrain 600/2000: loss=0.2739
+Pretrain 800/2000: loss=0.0940
+Pretrain 1000/2000: loss=0.0599
+Pretrain 1200/2000: loss=0.1501
+Pretrain 1400/2000: loss=0.0882
+Pretrain 1600/2000: loss=0.0702
+Pretrain 1800/2000: loss=0.0657
+Pretrain 2000/2000: loss=0.1745
+demos_seed789: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed789: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed789: 30000/200000, eps=0.270, validation=0.60, first pipe=40.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 1, 0, 0, 0, 1, 0, 2, 1, 2]
+demos_seed789: 40000/200000, eps=0.210, validation=1.45, first pipe=75.0%
+Scores: [0, 1, 0, 1, 1, 5, 2, 0, 2, 1, 1, 3, 1, 5, 0, 1, 1, 0, 2, 2]
+demos_seed789: 50000/200000, eps=0.150, validation=1.50, first pipe=60.0%
+Scores: [0, 1, 0, 1, 1, 0, 0, 0, 4, 5, 2, 3, 0, 0, 0, 2, 2, 2, 2, 5]
+demos_seed789: 60000/200000, eps=0.140, validation=1.00, first pipe=45.0%
+Scores: [0, 1, 0, 0, 1, 0, 0, 0, 0, 2, 1, 4, 0, 0, 0, 2, 1, 0, 2, 6]
+demos_seed789: 70000/200000, eps=0.130, validation=0.80, first pipe=55.0%
+Scores: [0, 1, 2, 0, 1, 0, 0, 0, 0, 2, 1, 1, 0, 0, 0, 1, 1, 2, 1, 3]
+demos_seed789: 80000/200000, eps=0.120, validation=1.15, first pipe=65.0%
+Scores: [0, 1, 0, 1, 1, 0, 0, 0, 1, 4, 2, 3, 0, 1, 0, 2, 1, 2, 2, 2]
+demos_seed789: 90000/200000, eps=0.110, validation=1.05, first pipe=35.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 0, 3, 0, 0, 0, 2, 0, 2, 2, 6]
+demos_seed789: 100000/200000, eps=0.100, validation=1.40, first pipe=55.0%
+Scores: [4, 1, 0, 1, 1, 5, 2, 1, 4, 0, 0, 0, 1, 5, 3, 0, 0, 0, 0, 0]
+demos_seed789: 110000/200000, eps=0.095, validation=0.60, first pipe=30.0%
+Scores: [1, 0, 0, 1, 0, 5, 2, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0]
+demos_seed789: 120000/200000, eps=0.090, validation=1.75, first pipe=80.0%
+Scores: [6, 1, 0, 1, 1, 1, 1, 1, 1, 0, 4, 1, 2, 3, 3, 0, 6, 0, 2, 1]
+demos_seed789: 130000/200000, eps=0.085, validation=2.30, first pipe=90.0%
+Scores: [0, 2, 2, 3, 2, 1, 1, 4, 2, 4, 1, 3, 1, 6, 0, 1, 1, 4, 3, 5]
+demos_seed789: 140000/200000, eps=0.080, validation=3.25, first pipe=100.0%
+Scores: [7, 2, 2, 5, 1, 5, 2, 1, 7, 4, 1, 3, 1, 10, 1, 2, 1, 2, 2, 6]
+demos_seed789: 150000/200000, eps=0.075, validation=2.25, first pipe=80.0%
+Scores: [2, 2, 0, 8, 2, 1, 1, 3, 2, 0, 1, 4, 1, 6, 1, 0, 1, 0, 4, 6]
+demos_seed789: 160000/200000, eps=0.070, validation=2.00, first pipe=85.0%
+Scores: [0, 2, 2, 1, 2, 1, 1, 0, 2, 3, 1, 4, 1, 7, 0, 3, 1, 3, 3, 3]
+demos_seed789: 170000/200000, eps=0.065, validation=4.00, first pipe=90.0%
+Scores: [1, 2, 0, 1, 1, 5, 2, 1, 4, 16, 7, 8, 5, 10, 6, 2, 1, 0, 2, 6]
+demos_seed789: 180000/200000, eps=0.060, validation=2.25, first pipe=45.0%
+Scores: [13, 0, 0, 5, 0, 5, 2, 2, 0, 4, 0, 0, 1, 0, 11, 2, 0, 0, 0, 0]
+demos_seed789: 190000/200000, eps=0.055, validation=1.45, first pipe=70.0%
+Scores: [0, 2, 2, 1, 1, 1, 1, 0, 2, 2, 0, 4, 0, 1, 0, 1, 0, 4, 5, 2]
+demos_seed789: 200000/200000, eps=0.050, validation=2.50, first pipe=100.0%
+Scores: [2, 2, 2, 2, 2, 2, 2, 1, 2, 4, 1, 4, 1, 1, 2, 4, 1, 4, 4, 7]
+Complete: demos_seed789; best step=170000; best validation=4.00
+demos_seed789_best: mean=2.35, first pipe=86.0%, max=15
+demos_seed789_last: mean=2.10, first pipe=95.0%, max=7
+Pretrain 200/2000: loss=0.1924
+Pretrain 400/2000: loss=0.1311
+Pretrain 600/2000: loss=0.0950
+Pretrain 800/2000: loss=0.2192
+Pretrain 1000/2000: loss=0.1057
+Pretrain 1200/2000: loss=0.3074
+Pretrain 1400/2000: loss=0.2637
+Pretrain 1600/2000: loss=0.2669
+Pretrain 1800/2000: loss=0.0686
+Pretrain 2000/2000: loss=0.1703
+demos_seed1024: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed1024: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed1024: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed1024: 40000/200000, eps=0.210, validation=0.15, first pipe=15.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+demos_seed1024: 50000/200000, eps=0.150, validation=0.55, first pipe=55.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+demos_seed1024: 60000/200000, eps=0.140, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed1024: 70000/200000, eps=0.130, validation=1.20, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 2, 3, 4, 0, 0, 0, 2, 1, 2, 3, 6]
+demos_seed1024: 80000/200000, eps=0.120, validation=1.40, first pipe=60.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 2, 2, 3, 2, 6, 3, 0, 2, 1, 2, 2, 1]
+demos_seed1024: 90000/200000, eps=0.110, validation=1.00, first pipe=85.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 1, 1, 1, 1, 2, 1, 1, 0, 1, 1]
+demos_seed1024: 100000/200000, eps=0.100, validation=1.35, first pipe=85.0%
+Scores: [0, 2, 1, 0, 2, 2, 2, 1, 2, 1, 4, 1, 3, 1, 0, 1, 1, 1, 1, 1]
+demos_seed1024: 110000/200000, eps=0.095, validation=1.25, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 2, 2, 1, 2, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1]
+demos_seed1024: 120000/200000, eps=0.090, validation=1.35, first pipe=75.0%
+Scores: [2, 2, 0, 1, 1, 4, 2, 2, 2, 0, 1, 1, 1, 4, 2, 0, 0, 0, 1, 1]
+demos_seed1024: 130000/200000, eps=0.085, validation=1.25, first pipe=80.0%
+Scores: [1, 2, 0, 1, 2, 5, 2, 1, 2, 0, 1, 1, 1, 1, 2, 0, 1, 0, 1, 1]
+demos_seed1024: 140000/200000, eps=0.080, validation=2.15, first pipe=90.0%
+Scores: [0, 2, 2, 4, 2, 1, 1, 0, 6, 3, 1, 4, 1, 6, 3, 1, 1, 1, 1, 3]
+demos_seed1024: 150000/200000, eps=0.075, validation=1.95, first pipe=55.0%
+Scores: [6, 2, 0, 2, 2, 5, 4, 2, 2, 0, 0, 0, 2, 10, 2, 0, 0, 0, 0, 0]
+demos_seed1024: 160000/200000, eps=0.070, validation=1.30, first pipe=70.0%
+Scores: [0, 2, 0, 0, 2, 1, 1, 0, 2, 2, 1, 1, 1, 8, 0, 1, 1, 0, 1, 2]
+demos_seed1024: 170000/200000, eps=0.065, validation=0.70, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+demos_seed1024: 180000/200000, eps=0.060, validation=2.00, first pipe=70.0%
+Scores: [0, 0, 2, 1, 1, 0, 0, 0, 2, 2, 3, 4, 1, 10, 0, 1, 1, 2, 8, 2]
+demos_seed1024: 190000/200000, eps=0.055, validation=1.90, first pipe=80.0%
+Scores: [2, 1, 0, 2, 1, 4, 1, 1, 4, 0, 1, 2, 1, 7, 2, 0, 1, 0, 2, 6]
+demos_seed1024: 200000/200000, eps=0.050, validation=1.60, first pipe=95.0%
+Scores: [0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 2, 1, 1, 5, 2, 1, 1, 1, 1, 2]
+Complete: demos_seed1024; best step=140000; best validation=2.15
+demos_seed1024_best: mean=2.11, first pipe=79.0%, max=10
+demos_seed1024_last: mean=1.52, first pipe=85.0%, max=5
+Pretrain 200/2000: loss=0.2149
+Pretrain 400/2000: loss=0.1260
+Pretrain 600/2000: loss=0.1189
+Pretrain 800/2000: loss=0.1350
+Pretrain 1000/2000: loss=0.0709
+Pretrain 1200/2000: loss=0.2087
+Pretrain 1400/2000: loss=0.1565
+Pretrain 1600/2000: loss=0.0465
+Pretrain 1800/2000: loss=0.0887
+Pretrain 2000/2000: loss=0.1842
+demos_seed2026: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed2026: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed2026: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed2026: 40000/200000, eps=0.210, validation=1.05, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 3, 1, 4, 0, 0, 0, 3, 1, 3, 2, 2]
+demos_seed2026: 50000/200000, eps=0.150, validation=0.70, first pipe=55.0%
+Scores: [0, 1, 0, 1, 1, 0, 0, 0, 2, 0, 1, 3, 1, 1, 0, 0, 1, 0, 1, 1]
+demos_seed2026: 60000/200000, eps=0.140, validation=1.00, first pipe=55.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 2, 5, 1, 3, 1, 0, 0, 2, 1, 1, 1, 2]
+demos_seed2026: 70000/200000, eps=0.130, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+demos_seed2026: 80000/200000, eps=0.120, validation=1.40, first pipe=70.0%
+Scores: [0, 1, 2, 1, 1, 0, 0, 0, 0, 4, 1, 3, 1, 5, 0, 2, 1, 2, 2, 2]
+demos_seed2026: 90000/200000, eps=0.110, validation=2.00, first pipe=90.0%
+Scores: [1, 1, 1, 1, 1, 4, 2, 0, 4, 1, 4, 3, 4, 5, 0, 1, 2, 1, 2, 2]
+demos_seed2026: 100000/200000, eps=0.100, validation=0.75, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 0, 0, 1, 1, 3, 0, 0, 0, 0, 0]
+demos_seed2026: 110000/200000, eps=0.095, validation=0.55, first pipe=50.0%
+Scores: [1, 1, 0, 1, 1, 2, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0]
+demos_seed2026: 120000/200000, eps=0.090, validation=1.35, first pipe=65.0%
+Scores: [0, 2, 0, 1, 1, 1, 2, 0, 3, 0, 1, 1, 1, 11, 0, 0, 1, 0, 1, 1]
+demos_seed2026: 130000/200000, eps=0.085, validation=1.60, first pipe=55.0%
+Scores: [6, 1, 0, 3, 1, 1, 2, 1, 4, 0, 0, 0, 5, 5, 3, 0, 0, 0, 0, 0]
+demos_seed2026: 140000/200000, eps=0.080, validation=2.40, first pipe=80.0%
+Scores: [7, 2, 0, 3, 1, 6, 1, 1, 2, 0, 1, 3, 1, 10, 2, 0, 1, 0, 2, 5]
+demos_seed2026: 150000/200000, eps=0.075, validation=1.60, first pipe=80.0%
+Scores: [1, 2, 0, 1, 1, 2, 2, 1, 2, 0, 1, 3, 1, 10, 1, 0, 1, 0, 1, 2]
+demos_seed2026: 160000/200000, eps=0.070, validation=2.55, first pipe=50.0%
+Scores: [12, 1, 0, 2, 1, 5, 10, 1, 4, 0, 0, 0, 0, 13, 2, 0, 0, 0, 0, 0]
+demos_seed2026: 170000/200000, eps=0.065, validation=2.95, first pipe=60.0%
+Scores: [7, 2, 0, 2, 2, 5, 10, 2, 6, 0, 0, 0, 5, 8, 4, 0, 0, 0, 0, 6]
+demos_seed2026: 180000/200000, eps=0.060, validation=3.90, first pipe=95.0%
+Scores: [7, 2, 2, 2, 2, 6, 4, 0, 2, 2, 3, 8, 1, 8, 11, 6, 1, 3, 3, 5]
+demos_seed2026: 190000/200000, eps=0.055, validation=3.35, first pipe=90.0%
+Scores: [12, 2, 1, 9, 2, 5, 2, 0, 2, 2, 3, 4, 1, 8, 0, 5, 1, 1, 5, 2]
+demos_seed2026: 200000/200000, eps=0.050, validation=4.00, first pipe=100.0%
+Scores: [7, 2, 2, 6, 2, 7, 4, 1, 6, 4, 2, 4, 1, 16, 5, 2, 1, 1, 5, 2]
+Complete: demos_seed2026; best step=200000; best validation=4.00
+demos_seed2026_best: mean=3.95, first pipe=100.0%, max=17
+demos_seed2026_last: mean=3.95, first pipe=100.0%, max=17
+Consolidated demos: results/v3_frozen_combined_adaptive/demos_train.csv, results/v3_frozen_combined_adaptive/demos_eval.csv
+success_seed123: 10000/200000, eps=0.600, validation=1.05, first pipe=45.0%
+Scores: [0, 1, 0, 0, 1, 0, 0, 0, 3, 0, 1, 2, 1, 7, 0, 0, 0, 0, 2, 3]
+success_seed123: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed123: 30000/200000, eps=0.270, validation=0.25, first pipe=25.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0]
+success_seed123: 40000/200000, eps=0.210, validation=1.00, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+success_seed123: 50000/200000, eps=0.150, validation=0.90, first pipe=55.0%
+Scores: [0, 2, 0, 0, 0, 0, 0, 0, 1, 4, 3, 1, 1, 1, 0, 2, 1, 0, 1, 1]
+success_seed123: 60000/200000, eps=0.140, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed123: 70000/200000, eps=0.130, validation=1.80, first pipe=70.0%
+Scores: [0, 2, 2, 0, 2, 0, 0, 0, 2, 2, 2, 4, 1, 6, 0, 1, 1, 2, 3, 6]
+success_seed123: 80000/200000, eps=0.120, validation=0.95, first pipe=90.0%
+Scores: [0, 1, 1, 1, 1, 1, 1, 0, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+success_seed123: 90000/200000, eps=0.110, validation=2.30, first pipe=85.0%
+Scores: [1, 2, 0, 1, 2, 5, 2, 1, 6, 4, 1, 3, 1, 6, 3, 0, 1, 0, 2, 5]
+success_seed123: 100000/200000, eps=0.100, validation=3.10, first pipe=95.0%
+Scores: [7, 1, 1, 2, 1, 5, 2, 0, 4, 5, 1, 3, 1, 10, 7, 2, 1, 1, 2, 6]
+success_seed123: 110000/200000, eps=0.095, validation=1.05, first pipe=80.0%
+Scores: [0, 2, 1, 0, 2, 1, 1, 0, 1, 1, 1, 1, 1, 4, 0, 1, 1, 1, 1, 1]
+success_seed123: 120000/200000, eps=0.090, validation=2.40, first pipe=90.0%
+Scores: [1, 1, 0, 1, 2, 5, 2, 1, 4, 1, 5, 3, 5, 6, 5, 1, 1, 0, 2, 2]
+success_seed123: 130000/200000, eps=0.085, validation=3.85, first pipe=100.0%
+Scores: [6, 2, 2, 1, 1, 5, 2, 1, 6, 5, 4, 4, 5, 12, 4, 2, 3, 4, 2, 6]
+success_seed123: 140000/200000, eps=0.080, validation=5.50, first pipe=95.0%
+Scores: [8, 2, 1, 7, 8, 5, 8, 0, 7, 4, 3, 12, 6, 15, 5, 1, 11, 1, 1, 5]
+success_seed123: 150000/200000, eps=0.075, validation=4.15, first pipe=100.0%
+Scores: [7, 2, 2, 5, 2, 5, 2, 1, 2, 5, 2, 8, 2, 11, 6, 3, 1, 2, 7, 8]
+success_seed123: 160000/200000, eps=0.070, validation=2.80, first pipe=100.0%
+Scores: [1, 2, 2, 1, 1, 1, 1, 1, 3, 4, 1, 1, 1, 10, 11, 8, 1, 4, 1, 1]
+success_seed123: 170000/200000, eps=0.065, validation=2.00, first pipe=100.0%
+Scores: [1, 1, 2, 1, 1, 1, 1, 1, 2, 4, 1, 3, 1, 1, 6, 6, 1, 2, 2, 2]
+success_seed123: 180000/200000, eps=0.060, validation=2.85, first pipe=100.0%
+Scores: [4, 2, 1, 3, 2, 2, 2, 1, 3, 5, 1, 1, 1, 10, 2, 10, 1, 2, 1, 3]
+success_seed123: 190000/200000, eps=0.055, validation=4.20, first pipe=95.0%
+Scores: [1, 2, 2, 5, 2, 1, 1, 0, 3, 3, 1, 2, 1, 10, 35, 8, 1, 1, 2, 3]
+success_seed123: 200000/200000, eps=0.050, validation=5.25, first pipe=90.0%
+Scores: [7, 2, 0, 2, 2, 7, 4, 1, 2, 4, 4, 11, 8, 8, 11, 10, 8, 0, 8, 6]
+Complete: success_seed123; best step=140000; best validation=5.50
+success_seed123_best: mean=3.67, first pipe=91.0%, max=15
+success_seed123_last: mean=3.96, first pipe=86.0%, max=26
+success_seed456: 10000/200000, eps=0.600, validation=0.85, first pipe=55.0%
+Scores: [1, 1, 0, 1, 1, 5, 2, 1, 1, 0, 0, 0, 1, 2, 1, 0, 0, 0, 0, 0]
+success_seed456: 20000/200000, eps=0.400, validation=1.00, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 1, 1, 4, 2, 1, 2, 0, 1, 1, 1, 2, 1]
+success_seed456: 30000/200000, eps=0.270, validation=1.15, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 1, 3, 2, 3, 1, 1, 0, 2, 1, 1, 2, 3]
+success_seed456: 40000/200000, eps=0.210, validation=0.75, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 1, 1, 0, 0, 1, 1, 3, 1, 2]
+success_seed456: 50000/200000, eps=0.150, validation=0.45, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1]
+success_seed456: 60000/200000, eps=0.140, validation=0.50, first pipe=40.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 0, 2, 1, 1]
+success_seed456: 70000/200000, eps=0.130, validation=0.95, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 2, 1, 0, 0, 2, 1, 4, 2, 2]
+success_seed456: 80000/200000, eps=0.120, validation=0.80, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 4, 1, 0, 0, 1, 1, 1, 2, 3]
+success_seed456: 90000/200000, eps=0.110, validation=0.85, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 1, 2, 1, 3, 0, 0, 0, 2, 1, 2, 3, 0]
+success_seed456: 100000/200000, eps=0.100, validation=0.85, first pipe=40.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 3, 1, 0, 0, 2, 1, 0, 2, 5]
+success_seed456: 110000/200000, eps=0.095, validation=0.75, first pipe=35.0%
+Scores: [0, 2, 0, 0, 1, 1, 1, 0, 2, 0, 0, 0, 1, 7, 0, 0, 0, 0, 0, 0]
+success_seed456: 120000/200000, eps=0.090, validation=1.25, first pipe=80.0%
+Scores: [1, 2, 0, 1, 2, 1, 1, 1, 2, 0, 1, 1, 1, 5, 1, 0, 1, 0, 2, 2]
+success_seed456: 130000/200000, eps=0.085, validation=0.85, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 1, 1, 0, 0, 3, 1, 3, 1, 2]
+success_seed456: 140000/200000, eps=0.080, validation=1.60, first pipe=50.0%
+Scores: [7, 2, 0, 1, 1, 1, 2, 0, 2, 0, 0, 0, 1, 10, 5, 0, 0, 0, 0, 0]
+success_seed456: 150000/200000, eps=0.075, validation=1.30, first pipe=80.0%
+Scores: [0, 2, 1, 0, 2, 2, 2, 0, 2, 1, 1, 1, 1, 6, 0, 1, 1, 1, 1, 1]
+success_seed456: 160000/200000, eps=0.070, validation=0.30, first pipe=30.0%
+Scores: [0, 1, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0]
+success_seed456: 170000/200000, eps=0.065, validation=1.90, first pipe=100.0%
+Scores: [1, 2, 2, 1, 2, 1, 1, 1, 2, 2, 1, 4, 1, 6, 1, 1, 1, 3, 3, 2]
+success_seed456: 180000/200000, eps=0.060, validation=1.25, first pipe=100.0%
+Scores: [1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 2, 2]
+success_seed456: 190000/200000, eps=0.055, validation=0.95, first pipe=80.0%
+Scores: [1, 2, 0, 1, 2, 1, 1, 1, 2, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1]
+success_seed456: 200000/200000, eps=0.050, validation=2.10, first pipe=100.0%
+Scores: [1, 2, 2, 1, 2, 1, 1, 1, 2, 4, 1, 4, 1, 7, 1, 2, 1, 3, 3, 2]
+Complete: success_seed456; best step=200000; best validation=2.10
+success_seed456_best: mean=1.85, first pipe=100.0%, max=8
+success_seed456_last: mean=1.85, first pipe=100.0%, max=8
+success_seed789: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed789: 20000/200000, eps=0.400, validation=0.10, first pipe=10.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+success_seed789: 30000/200000, eps=0.270, validation=0.50, first pipe=20.0%
+Scores: [0, 0, 3, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 2, 0, 2, 0, 0]
+success_seed789: 40000/200000, eps=0.210, validation=1.20, first pipe=70.0%
+Scores: [0, 1, 1, 0, 1, 0, 0, 0, 1, 3, 2, 4, 1, 1, 0, 2, 1, 1, 2, 3]
+success_seed789: 50000/200000, eps=0.150, validation=1.80, first pipe=80.0%
+Scores: [4, 1, 0, 1, 1, 5, 2, 1, 4, 0, 1, 1, 5, 4, 3, 0, 1, 0, 1, 1]
+success_seed789: 60000/200000, eps=0.140, validation=1.10, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 5, 2, 5, 1, 0, 0, 2, 1, 2, 2, 0]
+success_seed789: 70000/200000, eps=0.130, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed789: 80000/200000, eps=0.120, validation=1.50, first pipe=55.0%
+Scores: [0, 0, 3, 0, 0, 0, 0, 0, 0, 5, 3, 3, 1, 5, 0, 2, 1, 2, 2, 3]
+success_seed789: 90000/200000, eps=0.110, validation=0.20, first pipe=10.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0]
+success_seed789: 100000/200000, eps=0.100, validation=0.75, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 2, 1, 0, 0, 1, 1, 2, 1, 2]
+success_seed789: 110000/200000, eps=0.095, validation=1.65, first pipe=55.0%
+Scores: [7, 2, 0, 4, 1, 1, 1, 3, 2, 0, 0, 0, 1, 10, 1, 0, 0, 0, 0, 0]
+success_seed789: 120000/200000, eps=0.090, validation=0.75, first pipe=35.0%
+Scores: [1, 0, 0, 2, 0, 5, 2, 1, 0, 0, 0, 0, 1, 0, 3, 0, 0, 0, 0, 0]
+success_seed789: 130000/200000, eps=0.085, validation=2.55, first pipe=80.0%
+Scores: [7, 2, 0, 2, 2, 5, 2, 3, 2, 0, 1, 4, 1, 10, 1, 0, 1, 0, 2, 6]
+success_seed789: 140000/200000, eps=0.080, validation=1.45, first pipe=80.0%
+Scores: [1, 2, 0, 2, 1, 2, 2, 1, 2, 0, 1, 1, 1, 8, 1, 0, 1, 0, 1, 2]
+success_seed789: 150000/200000, eps=0.075, validation=1.20, first pipe=90.0%
+Scores: [1, 2, 0, 2, 2, 1, 1, 1, 2, 1, 1, 1, 1, 2, 1, 1, 1, 0, 1, 2]
+success_seed789: 160000/200000, eps=0.070, validation=3.25, first pipe=100.0%
+Scores: [10, 2, 2, 5, 1, 1, 1, 1, 2, 4, 1, 4, 1, 10, 6, 2, 1, 2, 2, 7]
+success_seed789: 170000/200000, eps=0.065, validation=3.05, first pipe=100.0%
+Scores: [10, 2, 2, 2, 2, 1, 11, 1, 2, 4, 1, 1, 1, 8, 1, 4, 1, 4, 1, 2]
+success_seed789: 180000/200000, eps=0.060, validation=2.75, first pipe=100.0%
+Scores: [1, 2, 2, 1, 2, 1, 1, 1, 3, 4, 1, 4, 1, 7, 1, 4, 1, 4, 7, 7]
+success_seed789: 190000/200000, eps=0.055, validation=2.05, first pipe=100.0%
+Scores: [1, 2, 2, 3, 2, 1, 1, 1, 2, 4, 1, 4, 1, 1, 1, 4, 1, 4, 3, 2]
+success_seed789: 200000/200000, eps=0.050, validation=2.20, first pipe=100.0%
+Scores: [7, 2, 2, 1, 2, 1, 1, 1, 3, 1, 1, 2, 1, 10, 1, 1, 1, 1, 2, 3]
+Complete: success_seed789; best step=160000; best validation=3.25
+success_seed789_best: mean=3.03, first pipe=100.0%, max=16
+success_seed789_last: mean=2.30, first pipe=100.0%, max=8
+success_seed1024: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed1024: 20000/200000, eps=0.400, validation=1.55, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 4, 4, 2, 2, 1, 1, 2, 1, 2, 2, 1]
+success_seed1024: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed1024: 40000/200000, eps=0.210, validation=1.00, first pipe=50.0%
+Scores: [0, 0, 3, 0, 0, 0, 0, 0, 0, 3, 2, 2, 1, 0, 0, 2, 2, 2, 2, 1]
+success_seed1024: 50000/200000, eps=0.150, validation=0.75, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 3, 1, 1, 1, 0, 0, 2, 1, 2, 1, 1]
+success_seed1024: 60000/200000, eps=0.140, validation=1.00, first pipe=45.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 1, 3, 0, 0, 0, 1, 1, 3, 2, 3]
+success_seed1024: 70000/200000, eps=0.130, validation=1.50, first pipe=50.0%
+Scores: [0, 0, 3, 0, 0, 0, 0, 0, 0, 3, 4, 5, 2, 0, 0, 2, 2, 2, 2, 5]
+success_seed1024: 80000/200000, eps=0.120, validation=1.60, first pipe=60.0%
+Scores: [0, 0, 2, 0, 0, 2, 2, 0, 0, 4, 2, 5, 2, 0, 0, 2, 2, 2, 2, 5]
+success_seed1024: 90000/200000, eps=0.110, validation=1.80, first pipe=70.0%
+Scores: [0, 2, 2, 0, 2, 0, 0, 0, 4, 3, 1, 3, 1, 5, 0, 2, 1, 3, 2, 5]
+success_seed1024: 100000/200000, eps=0.100, validation=0.65, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 1, 1, 0, 0, 1, 1, 1, 1, 2]
+success_seed1024: 110000/200000, eps=0.095, validation=2.20, first pipe=70.0%
+Scores: [0, 2, 2, 0, 2, 0, 0, 0, 5, 2, 1, 4, 1, 10, 0, 3, 1, 3, 3, 5]
+success_seed1024: 120000/200000, eps=0.090, validation=2.75, first pipe=70.0%
+Scores: [0, 2, 11, 0, 2, 0, 0, 0, 4, 4, 3, 3, 2, 6, 0, 2, 6, 2, 2, 6]
+success_seed1024: 130000/200000, eps=0.085, validation=2.95, first pipe=75.0%
+Scores: [8, 2, 0, 11, 1, 0, 0, 1, 5, 6, 2, 4, 2, 6, 0, 2, 1, 0, 2, 6]
+success_seed1024: 140000/200000, eps=0.080, validation=3.35, first pipe=90.0%
+Scores: [0, 2, 2, 0, 2, 5, 2, 1, 6, 15, 1, 4, 1, 10, 5, 1, 1, 3, 1, 5]
+success_seed1024: 150000/200000, eps=0.075, validation=1.85, first pipe=100.0%
+Scores: [1, 2, 2, 4, 2, 2, 1, 1, 2, 4, 1, 2, 1, 2, 1, 1, 1, 3, 2, 2]
+success_seed1024: 160000/200000, eps=0.070, validation=3.75, first pipe=100.0%
+Scores: [10, 2, 1, 6, 8, 5, 3, 2, 7, 1, 2, 3, 2, 6, 6, 1, 1, 1, 2, 6]
+success_seed1024: 170000/200000, eps=0.065, validation=2.60, first pipe=90.0%
+Scores: [0, 2, 2, 2, 2, 5, 10, 1, 6, 2, 1, 4, 1, 5, 0, 1, 1, 2, 3, 2]
+success_seed1024: 180000/200000, eps=0.060, validation=2.30, first pipe=95.0%
+Scores: [10, 2, 2, 5, 2, 1, 1, 1, 2, 5, 1, 2, 1, 1, 1, 4, 1, 0, 2, 2]
+success_seed1024: 190000/200000, eps=0.055, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed1024: 200000/200000, eps=0.050, validation=1.40, first pipe=100.0%
+Scores: [1, 2, 2, 1, 2, 1, 1, 1, 2, 1, 1, 1, 1, 2, 1, 1, 1, 4, 1, 1]
+Complete: success_seed1024; best step=160000; best validation=3.75
+success_seed1024_best: mean=2.79, first pipe=97.0%, max=13
+success_seed1024_last: mean=1.91, first pipe=100.0%, max=13
+success_seed2026: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_seed2026: 20000/200000, eps=0.400, validation=0.25, first pipe=10.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0]
+success_seed2026: 30000/200000, eps=0.270, validation=1.05, first pipe=60.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 1, 3, 2, 2, 1, 1, 0, 2, 2, 2, 2, 1]
+success_seed2026: 40000/200000, eps=0.210, validation=1.65, first pipe=75.0%
+Scores: [1, 1, 3, 0, 0, 0, 0, 0, 2, 3, 2, 3, 2, 6, 1, 2, 2, 2, 2, 1]
+success_seed2026: 50000/200000, eps=0.150, validation=1.10, first pipe=55.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 3, 2, 3, 1, 1, 0, 2, 1, 4, 1, 2]
+success_seed2026: 60000/200000, eps=0.140, validation=2.60, first pipe=100.0%
+Scores: [1, 3, 1, 5, 1, 1, 1, 1, 3, 4, 1, 3, 1, 11, 3, 2, 1, 1, 2, 6]
+success_seed2026: 70000/200000, eps=0.130, validation=2.80, first pipe=100.0%
+Scores: [1, 2, 2, 2, 1, 5, 1, 1, 2, 2, 3, 5, 2, 10, 5, 2, 1, 4, 2, 3]
+success_seed2026: 80000/200000, eps=0.120, validation=1.50, first pipe=65.0%
+Scores: [0, 2, 0, 5, 2, 2, 2, 0, 2, 0, 1, 1, 1, 8, 0, 0, 1, 0, 1, 2]
+success_seed2026: 90000/200000, eps=0.110, validation=1.80, first pipe=100.0%
+Scores: [1, 2, 2, 2, 2, 2, 2, 1, 2, 1, 1, 1, 1, 7, 1, 1, 1, 2, 1, 3]
+success_seed2026: 100000/200000, eps=0.100, validation=1.60, first pipe=85.0%
+Scores: [1, 2, 0, 2, 2, 1, 1, 1, 2, 4, 1, 3, 1, 1, 1, 0, 1, 0, 2, 6]
+success_seed2026: 110000/200000, eps=0.095, validation=4.05, first pipe=95.0%
+Scores: [13, 2, 1, 14, 0, 5, 2, 3, 2, 1, 1, 4, 1, 7, 10, 1, 1, 1, 7, 5]
+success_seed2026: 120000/200000, eps=0.090, validation=2.55, first pipe=75.0%
+Scores: [7, 2, 0, 5, 2, 5, 4, 2, 4, 0, 1, 1, 0, 10, 5, 0, 1, 0, 1, 1]
+success_seed2026: 130000/200000, eps=0.085, validation=1.25, first pipe=60.0%
+Scores: [2, 2, 0, 2, 2, 2, 2, 2, 1, 0, 0, 0, 1, 4, 2, 0, 0, 0, 0, 3]
+success_seed2026: 140000/200000, eps=0.080, validation=2.70, first pipe=85.0%
+Scores: [7, 2, 0, 4, 2, 5, 2, 1, 2, 2, 1, 3, 1, 10, 3, 1, 0, 0, 2, 6]
+success_seed2026: 150000/200000, eps=0.075, validation=0.80, first pipe=80.0%
+Scores: [0, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+success_seed2026: 160000/200000, eps=0.070, validation=1.15, first pipe=100.0%
+Scores: [1, 1, 1, 1, 2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+success_seed2026: 170000/200000, eps=0.065, validation=1.70, first pipe=100.0%
+Scores: [1, 2, 1, 1, 1, 2, 2, 1, 2, 3, 1, 2, 1, 2, 1, 3, 1, 2, 2, 3]
+success_seed2026: 180000/200000, eps=0.060, validation=4.85, first pipe=100.0%
+Scores: [10, 5, 2, 5, 2, 5, 2, 1, 7, 5, 1, 4, 2, 11, 6, 8, 1, 4, 8, 8]
+success_seed2026: 190000/200000, eps=0.055, validation=2.65, first pipe=100.0%
+Scores: [1, 2, 1, 2, 2, 5, 2, 1, 2, 1, 1, 4, 1, 8, 1, 7, 1, 4, 5, 2]
+success_seed2026: 200000/200000, eps=0.050, validation=3.85, first pipe=100.0%
+Scores: [1, 2, 2, 1, 1, 5, 2, 1, 2, 5, 4, 8, 5, 11, 2, 2, 11, 4, 2, 6]
+Complete: success_seed2026; best step=180000; best validation=4.85
+success_seed2026_best: mean=3.90, first pipe=90.0%, max=20
+success_seed2026_last: mean=2.89, first pipe=100.0%, max=10
+Consolidated success: results/v3_frozen_combined_adaptive/success_train.csv, results/v3_frozen_combined_adaptive/success_eval.csv
+Pretrain 200/2000: loss=0.0446
+Pretrain 400/2000: loss=0.1898
+Pretrain 600/2000: loss=0.1363
+Pretrain 800/2000: loss=0.2353
+Pretrain 1000/2000: loss=0.3185
+Pretrain 1200/2000: loss=0.1795
+Pretrain 1400/2000: loss=0.1500
+Pretrain 1600/2000: loss=0.1549
+Pretrain 1800/2000: loss=0.1599
+Pretrain 2000/2000: loss=0.1438
+success_combined_seed123: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed123: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed123: 30000/200000, eps=0.270, validation=0.10, first pipe=10.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+success_combined_seed123: 40000/200000, eps=0.210, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+success_combined_seed123: 50000/200000, eps=0.150, validation=0.50, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1]
+success_combined_seed123: 60000/200000, eps=0.140, validation=1.05, first pipe=100.0%
+Scores: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+success_combined_seed123: 70000/200000, eps=0.130, validation=0.80, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 3, 1, 1, 1, 0, 0, 2, 1, 2, 1, 2]
+success_combined_seed123: 80000/200000, eps=0.120, validation=1.70, first pipe=70.0%
+Scores: [0, 2, 1, 0, 2, 0, 0, 0, 2, 3, 1, 3, 1, 9, 0, 3, 1, 1, 2, 3]
+success_combined_seed123: 90000/200000, eps=0.110, validation=0.85, first pipe=35.0%
+Scores: [0, 2, 0, 1, 2, 2, 2, 0, 4, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0]
+success_combined_seed123: 100000/200000, eps=0.100, validation=1.15, first pipe=100.0%
+Scores: [2, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+success_combined_seed123: 110000/200000, eps=0.095, validation=0.90, first pipe=90.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1]
+success_combined_seed123: 120000/200000, eps=0.090, validation=1.50, first pipe=65.0%
+Scores: [0, 2, 0, 2, 1, 5, 2, 0, 5, 0, 4, 2, 1, 2, 0, 0, 1, 0, 2, 1]
+success_combined_seed123: 130000/200000, eps=0.085, validation=2.00, first pipe=95.0%
+Scores: [2, 2, 1, 2, 2, 3, 2, 2, 4, 3, 1, 2, 1, 3, 3, 1, 1, 0, 2, 3]
+success_combined_seed123: 140000/200000, eps=0.080, validation=1.40, first pipe=90.0%
+Scores: [1, 1, 0, 1, 1, 5, 2, 1, 2, 1, 1, 1, 1, 4, 2, 1, 1, 0, 1, 1]
+success_combined_seed123: 150000/200000, eps=0.075, validation=1.40, first pipe=50.0%
+Scores: [6, 2, 0, 2, 2, 5, 2, 1, 2, 0, 0, 0, 0, 3, 3, 0, 0, 0, 0, 0]
+success_combined_seed123: 160000/200000, eps=0.070, validation=2.15, first pipe=80.0%
+Scores: [7, 2, 0, 4, 2, 1, 1, 3, 2, 0, 1, 4, 1, 7, 1, 0, 1, 0, 1, 5]
+success_combined_seed123: 170000/200000, eps=0.065, validation=2.00, first pipe=60.0%
+Scores: [2, 2, 0, 2, 2, 5, 2, 1, 5, 0, 0, 0, 5, 6, 5, 0, 0, 0, 0, 3]
+success_combined_seed123: 180000/200000, eps=0.060, validation=1.90, first pipe=100.0%
+Scores: [2, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 1, 8, 4, 1, 1, 1, 1, 2]
+success_combined_seed123: 190000/200000, eps=0.055, validation=2.30, first pipe=100.0%
+Scores: [2, 2, 2, 2, 2, 2, 1, 1, 2, 3, 1, 2, 1, 10, 2, 2, 1, 1, 2, 5]
+success_combined_seed123: 200000/200000, eps=0.050, validation=1.75, first pipe=80.0%
+Scores: [1, 2, 0, 1, 1, 1, 1, 1, 3, 0, 1, 1, 1, 10, 7, 0, 1, 0, 1, 2]
+Complete: success_combined_seed123; best step=190000; best validation=2.30
+success_combined_seed123_best: mean=2.46, first pipe=100.0%, max=7
+success_combined_seed123_last: mean=2.09, first pipe=81.0%, max=16
+Pretrain 200/2000: loss=0.1317
+Pretrain 400/2000: loss=0.0953
+Pretrain 600/2000: loss=0.0600
+Pretrain 800/2000: loss=0.0934
+Pretrain 1000/2000: loss=0.1871
+Pretrain 1200/2000: loss=0.1754
+Pretrain 1400/2000: loss=0.1495
+Pretrain 1600/2000: loss=0.1537
+Pretrain 1800/2000: loss=0.2544
+Pretrain 2000/2000: loss=0.1406
+success_combined_seed456: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed456: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed456: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed456: 40000/200000, eps=0.210, validation=0.55, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 2, 1, 1, 0, 0, 0, 1, 1, 1, 1, 2]
+success_combined_seed456: 50000/200000, eps=0.150, validation=0.75, first pipe=65.0%
+Scores: [0, 1, 0, 1, 1, 0, 0, 0, 2, 1, 1, 1, 1, 2, 0, 1, 1, 0, 1, 1]
+success_combined_seed456: 60000/200000, eps=0.140, validation=1.15, first pipe=75.0%
+Scores: [1, 1, 0, 1, 1, 4, 1, 1, 2, 0, 1, 1, 1, 5, 0, 0, 1, 0, 1, 1]
+success_combined_seed456: 70000/200000, eps=0.130, validation=0.65, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 1, 1, 1, 0, 0, 1, 1, 1, 1, 2]
+success_combined_seed456: 80000/200000, eps=0.120, validation=0.85, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 3, 2, 1, 0, 0, 2, 1, 1, 2, 1]
+success_combined_seed456: 90000/200000, eps=0.110, validation=0.75, first pipe=40.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 1, 3, 1, 0, 0, 2, 1, 0, 2, 1]
+success_combined_seed456: 100000/200000, eps=0.100, validation=0.90, first pipe=60.0%
+Scores: [0, 2, 0, 0, 1, 0, 0, 0, 2, 1, 1, 1, 1, 5, 0, 1, 1, 0, 1, 1]
+success_combined_seed456: 110000/200000, eps=0.095, validation=0.05, first pipe=5.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed456: 120000/200000, eps=0.090, validation=1.00, first pipe=40.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 2, 4, 1, 0, 0, 3, 1, 0, 3, 3]
+success_combined_seed456: 130000/200000, eps=0.085, validation=0.65, first pipe=40.0%
+Scores: [0, 1, 0, 1, 1, 1, 1, 0, 4, 0, 0, 0, 1, 3, 0, 0, 0, 0, 0, 0]
+success_combined_seed456: 140000/200000, eps=0.080, validation=0.95, first pipe=50.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 1, 4, 1, 0, 0, 1, 1, 1, 3, 3]
+success_combined_seed456: 150000/200000, eps=0.075, validation=1.65, first pipe=50.0%
+Scores: [7, 2, 0, 2, 1, 5, 2, 1, 2, 0, 0, 0, 0, 8, 3, 0, 0, 0, 0, 0]
+success_combined_seed456: 160000/200000, eps=0.070, validation=1.85, first pipe=50.0%
+Scores: [6, 2, 0, 3, 1, 5, 3, 1, 2, 0, 0, 0, 0, 11, 3, 0, 0, 0, 0, 0]
+success_combined_seed456: 170000/200000, eps=0.065, validation=0.90, first pipe=70.0%
+Scores: [1, 2, 0, 1, 2, 1, 1, 1, 2, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 2]
+success_combined_seed456: 180000/200000, eps=0.060, validation=1.35, first pipe=80.0%
+Scores: [6, 2, 0, 3, 2, 1, 1, 1, 2, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 2]
+success_combined_seed456: 190000/200000, eps=0.055, validation=1.75, first pipe=100.0%
+Scores: [1, 2, 2, 2, 2, 1, 2, 1, 2, 2, 1, 1, 1, 1, 1, 3, 1, 3, 4, 2]
+success_combined_seed456: 200000/200000, eps=0.050, validation=3.25, first pipe=90.0%
+Scores: [7, 2, 0, 5, 3, 5, 2, 1, 3, 4, 1, 3, 1, 10, 5, 3, 1, 0, 3, 6]
+Complete: success_combined_seed456; best step=200000; best validation=3.25
+success_combined_seed456_best: mean=1.97, first pipe=86.0%, max=7
+success_combined_seed456_last: mean=1.97, first pipe=86.0%, max=7
+Pretrain 200/2000: loss=0.0771
+Pretrain 400/2000: loss=0.1805
+Pretrain 600/2000: loss=0.2739
+Pretrain 800/2000: loss=0.0940
+Pretrain 1000/2000: loss=0.0599
+Pretrain 1200/2000: loss=0.1501
+Pretrain 1400/2000: loss=0.0882
+Pretrain 1600/2000: loss=0.0702
+Pretrain 1800/2000: loss=0.0657
+Pretrain 2000/2000: loss=0.1745
+success_combined_seed789: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed789: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed789: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed789: 40000/200000, eps=0.210, validation=0.45, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1]
+success_combined_seed789: 50000/200000, eps=0.150, validation=0.25, first pipe=10.0%
+Scores: [0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0]
+success_combined_seed789: 60000/200000, eps=0.140, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed789: 70000/200000, eps=0.130, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed789: 80000/200000, eps=0.120, validation=1.50, first pipe=65.0%
+Scores: [0, 2, 3, 0, 1, 0, 0, 0, 3, 3, 2, 2, 0, 2, 0, 2, 1, 2, 2, 5]
+success_combined_seed789: 90000/200000, eps=0.110, validation=0.85, first pipe=45.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 3, 1, 2, 0, 0, 0, 2, 1, 2, 2, 3]
+success_combined_seed789: 100000/200000, eps=0.100, validation=0.85, first pipe=75.0%
+Scores: [1, 1, 0, 1, 1, 2, 2, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0]
+success_combined_seed789: 110000/200000, eps=0.095, validation=2.20, first pipe=100.0%
+Scores: [1, 2, 1, 2, 2, 5, 2, 2, 5, 1, 1, 1, 1, 11, 2, 1, 1, 1, 1, 1]
+success_combined_seed789: 120000/200000, eps=0.090, validation=1.10, first pipe=100.0%
+Scores: [1, 1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+success_combined_seed789: 130000/200000, eps=0.085, validation=1.25, first pipe=55.0%
+Scores: [1, 1, 0, 5, 1, 1, 1, 1, 2, 0, 0, 0, 1, 10, 1, 0, 0, 0, 0, 0]
+success_combined_seed789: 140000/200000, eps=0.080, validation=1.80, first pipe=85.0%
+Scores: [0, 2, 2, 3, 2, 1, 1, 0, 2, 2, 1, 4, 1, 6, 0, 1, 1, 3, 2, 2]
+success_combined_seed789: 150000/200000, eps=0.075, validation=1.60, first pipe=70.0%
+Scores: [0, 2, 2, 0, 2, 0, 0, 0, 2, 2, 1, 4, 1, 6, 0, 2, 1, 3, 2, 2]
+success_combined_seed789: 160000/200000, eps=0.070, validation=1.40, first pipe=70.0%
+Scores: [0, 2, 2, 0, 2, 0, 0, 0, 2, 3, 1, 1, 1, 6, 0, 1, 1, 3, 1, 2]
+success_combined_seed789: 170000/200000, eps=0.065, validation=1.00, first pipe=70.0%
+Scores: [0, 1, 2, 0, 1, 0, 0, 0, 1, 2, 1, 1, 1, 0, 1, 1, 1, 4, 1, 2]
+success_combined_seed789: 180000/200000, eps=0.060, validation=0.95, first pipe=85.0%
+Scores: [1, 1, 0, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 0, 1, 0, 1, 2]
+success_combined_seed789: 190000/200000, eps=0.055, validation=2.40, first pipe=100.0%
+Scores: [7, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2, 4, 1, 7, 2, 2, 1, 4, 2, 3]
+success_combined_seed789: 200000/200000, eps=0.050, validation=4.05, first pipe=100.0%
+Scores: [13, 2, 2, 1, 2, 1, 1, 1, 7, 4, 7, 13, 1, 7, 5, 2, 1, 2, 2, 7]
+Complete: success_combined_seed789; best step=200000; best validation=4.05
+success_combined_seed789_best: mean=2.79, first pipe=100.0%, max=11
+success_combined_seed789_last: mean=2.79, first pipe=100.0%, max=11
+Pretrain 200/2000: loss=0.1924
+Pretrain 400/2000: loss=0.1311
+Pretrain 600/2000: loss=0.0950
+Pretrain 800/2000: loss=0.2192
+Pretrain 1000/2000: loss=0.1057
+Pretrain 1200/2000: loss=0.3074
+Pretrain 1400/2000: loss=0.2637
+Pretrain 1600/2000: loss=0.2669
+Pretrain 1800/2000: loss=0.0686
+Pretrain 2000/2000: loss=0.1703
+success_combined_seed1024: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed1024: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed1024: 30000/200000, eps=0.270, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed1024: 40000/200000, eps=0.210, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed1024: 50000/200000, eps=0.150, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed1024: 60000/200000, eps=0.140, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed1024: 70000/200000, eps=0.130, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed1024: 80000/200000, eps=0.120, validation=2.25, first pipe=65.0%
+Scores: [0, 2, 1, 0, 0, 0, 0, 0, 2, 5, 4, 2, 5, 8, 0, 2, 3, 1, 2, 8]
+success_combined_seed1024: 90000/200000, eps=0.110, validation=1.85, first pipe=80.0%
+Scores: [0, 2, 1, 0, 2, 5, 3, 0, 5, 3, 1, 3, 1, 3, 0, 2, 1, 1, 2, 2]
+success_combined_seed1024: 100000/200000, eps=0.100, validation=1.45, first pipe=80.0%
+Scores: [1, 2, 0, 1, 1, 5, 2, 1, 2, 0, 1, 1, 1, 1, 2, 0, 1, 0, 1, 6]
+success_combined_seed1024: 110000/200000, eps=0.095, validation=2.35, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 9, 4, 1, 0, 16, 0, 2, 10, 1, 1, 1]
+success_combined_seed1024: 120000/200000, eps=0.090, validation=1.00, first pipe=80.0%
+Scores: [1, 1, 0, 2, 1, 2, 2, 1, 1, 0, 1, 1, 1, 1, 2, 0, 1, 0, 1, 1]
+success_combined_seed1024: 130000/200000, eps=0.085, validation=2.50, first pipe=100.0%
+Scores: [1, 2, 1, 1, 1, 5, 2, 1, 4, 1, 1, 1, 5, 16, 2, 1, 1, 1, 1, 2]
+success_combined_seed1024: 140000/200000, eps=0.080, validation=1.35, first pipe=80.0%
+Scores: [1, 1, 0, 1, 1, 5, 2, 1, 2, 0, 1, 1, 1, 5, 2, 0, 1, 0, 1, 1]
+success_combined_seed1024: 150000/200000, eps=0.075, validation=2.30, first pipe=100.0%
+Scores: [7, 2, 1, 4, 2, 5, 2, 1, 5, 1, 1, 3, 1, 3, 2, 1, 1, 1, 2, 1]
+success_combined_seed1024: 160000/200000, eps=0.070, validation=1.20, first pipe=55.0%
+Scores: [6, 1, 0, 1, 1, 1, 1, 1, 4, 0, 0, 0, 2, 5, 1, 0, 0, 0, 0, 0]
+success_combined_seed1024: 170000/200000, eps=0.065, validation=3.40, first pipe=100.0%
+Scores: [10, 2, 1, 5, 2, 5, 2, 2, 6, 1, 1, 4, 1, 6, 6, 1, 1, 1, 5, 6]
+success_combined_seed1024: 180000/200000, eps=0.060, validation=3.25, first pipe=100.0%
+Scores: [12, 2, 1, 2, 2, 5, 10, 2, 2, 1, 4, 4, 1, 7, 1, 1, 1, 1, 3, 3]
+success_combined_seed1024: 190000/200000, eps=0.055, validation=1.55, first pipe=75.0%
+Scores: [0, 2, 2, 0, 0, 1, 1, 0, 2, 4, 1, 4, 1, 7, 0, 1, 1, 1, 1, 2]
+success_combined_seed1024: 200000/200000, eps=0.050, validation=3.75, first pipe=95.0%
+Scores: [7, 2, 2, 2, 2, 6, 1, 0, 7, 4, 1, 4, 4, 10, 5, 2, 1, 4, 4, 7]
+Complete: success_combined_seed1024; best step=200000; best validation=3.75
+success_combined_seed1024_best: mean=2.96, first pipe=90.0%, max=13
+success_combined_seed1024_last: mean=2.96, first pipe=90.0%, max=13
+Pretrain 200/2000: loss=0.2149
+Pretrain 400/2000: loss=0.1260
+Pretrain 600/2000: loss=0.1189
+Pretrain 800/2000: loss=0.1350
+Pretrain 1000/2000: loss=0.0709
+Pretrain 1200/2000: loss=0.2087
+Pretrain 1400/2000: loss=0.1565
+Pretrain 1600/2000: loss=0.0465
+Pretrain 1800/2000: loss=0.0887
+Pretrain 2000/2000: loss=0.1842
+success_combined_seed2026: 10000/200000, eps=0.600, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed2026: 20000/200000, eps=0.400, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed2026: 30000/200000, eps=0.270, validation=0.10, first pipe=10.0%
+Scores: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+success_combined_seed2026: 40000/200000, eps=0.210, validation=1.05, first pipe=70.0%
+Scores: [0, 1, 2, 0, 1, 0, 0, 0, 1, 2, 1, 2, 1, 1, 0, 2, 1, 2, 2, 2]
+success_combined_seed2026: 50000/200000, eps=0.150, validation=1.50, first pipe=75.0%
+Scores: [0, 1, 3, 1, 1, 0, 0, 0, 3, 3, 2, 3, 2, 3, 0, 2, 2, 1, 2, 1]
+success_combined_seed2026: 60000/200000, eps=0.140, validation=0.85, first pipe=50.0%
+Scores: [0, 0, 2, 0, 0, 0, 0, 0, 0, 4, 1, 2, 1, 0, 0, 2, 1, 1, 2, 1]
+success_combined_seed2026: 70000/200000, eps=0.130, validation=0.00, first pipe=0.0%
+Scores: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+success_combined_seed2026: 80000/200000, eps=0.120, validation=1.45, first pipe=95.0%
+Scores: [0, 1, 1, 1, 1, 5, 2, 1, 1, 1, 4, 1, 2, 1, 1, 1, 2, 1, 1, 1]
+success_combined_seed2026: 90000/200000, eps=0.110, validation=1.60, first pipe=85.0%
+Scores: [0, 1, 1, 1, 1, 5, 2, 0, 1, 1, 1, 1, 1, 10, 0, 1, 1, 1, 1, 2]
+success_combined_seed2026: 100000/200000, eps=0.100, validation=1.35, first pipe=70.0%
+Scores: [0, 2, 1, 0, 2, 0, 0, 0, 2, 1, 1, 1, 1, 10, 0, 1, 1, 1, 1, 2]
+success_combined_seed2026: 110000/200000, eps=0.095, validation=1.50, first pipe=60.0%
+Scores: [6, 2, 0, 1, 1, 5, 1, 1, 4, 0, 1, 0, 0, 4, 3, 0, 1, 0, 0, 0]
+success_combined_seed2026: 120000/200000, eps=0.090, validation=2.15, first pipe=80.0%
+Scores: [6, 2, 0, 3, 1, 5, 2, 1, 2, 0, 1, 3, 1, 5, 3, 0, 1, 0, 2, 5]
+success_combined_seed2026: 130000/200000, eps=0.085, validation=1.20, first pipe=50.0%
+Scores: [2, 1, 0, 1, 1, 5, 2, 1, 4, 0, 0, 0, 0, 4, 3, 0, 0, 0, 0, 0]
+success_combined_seed2026: 140000/200000, eps=0.080, validation=1.80, first pipe=80.0%
+Scores: [1, 2, 0, 2, 2, 2, 2, 4, 2, 0, 1, 4, 1, 8, 1, 0, 1, 0, 2, 1]
+success_combined_seed2026: 150000/200000, eps=0.075, validation=1.50, first pipe=80.0%
+Scores: [1, 2, 0, 1, 1, 1, 1, 1, 2, 0, 1, 3, 1, 10, 1, 0, 1, 0, 1, 2]
+success_combined_seed2026: 160000/200000, eps=0.070, validation=1.05, first pipe=90.0%
+Scores: [0, 2, 1, 1, 2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
+success_combined_seed2026: 170000/200000, eps=0.065, validation=1.05, first pipe=95.0%
+Scores: [1, 2, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1]
+success_combined_seed2026: 180000/200000, eps=0.060, validation=1.30, first pipe=95.0%
+Scores: [1, 2, 2, 2, 2, 1, 1, 1, 2, 2, 1, 1, 1, 1, 0, 1, 1, 1, 1, 2]
+success_combined_seed2026: 190000/200000, eps=0.055, validation=2.85, first pipe=100.0%
+Scores: [1, 2, 2, 5, 1, 5, 2, 1, 3, 4, 2, 4, 1, 11, 5, 1, 1, 2, 2, 2]
+success_combined_seed2026: 200000/200000, eps=0.050, validation=2.50, first pipe=95.0%
+Scores: [7, 2, 2, 2, 2, 5, 1, 1, 3, 4, 1, 4, 1, 8, 0, 1, 1, 1, 2, 2]
+Complete: success_combined_seed2026; best step=190000; best validation=2.85
+success_combined_seed2026_best: mean=2.45, first pipe=100.0%, max=15
+success_combined_seed2026_last: mean=2.31, first pipe=86.0%, max=9
+Consolidated success_combined: results/v3_frozen_combined_adaptive/success_combined_train.csv, results/v3_frozen_combined_adaptive/success_combined_eval.csv
+All runs complete: results/v3_frozen_combined_adaptive

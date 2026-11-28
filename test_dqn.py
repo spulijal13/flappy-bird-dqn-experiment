@@ -1,51 +1,33 @@
-"""Fast unit tests: no Flappy Bird window needed. Run: python test_dqn.py"""
+"""Regression tests for frozen DQN; no game environment required."""
 import tempfile
 from pathlib import Path
-
+import unittest
 import numpy as np
+import torch
+from dqn import DQNAgent, ReplayBuffer, success_priority
 
-from dqn import DQNAgent, ReplayBuffer
-from train import gap_fraction, shaped_reward
+class DQNTests(unittest.TestCase):
+    def test_replay_learning_checkpoint(self):
+        torch.set_num_threads(1)
+        s=np.zeros(12,dtype=np.float32); ns=np.ones(12,dtype=np.float32)
+        for strategy in ('uniform','success'):
+            agent=DQNAgent(12,replay_strategy=strategy)
+            for i in range(100):
+                agent.store(s,i%2,.1,ns,i%20==19)
+                if i%20==19: agent.finish_episode(i//20)
+            batch=agent.memory.sample(); self.assertEqual(batch[0].shape,(64,12)); self.assertEqual(batch[-1].shape,(64,)); self.assertTrue(np.isfinite(agent.learn()))
+            agent.step()
+            with tempfile.TemporaryDirectory() as folder:
+                path=Path(folder)/'agent.pt'; agent.save(path,{'test':True}); restored,meta=DQNAgent.from_checkpoint(path)
+                self.assertEqual(restored.training_steps,1); self.assertTrue(meta['test']); self.assertEqual(restored.replay_strategy,strategy)
+                self.assertEqual(restored.select_action(s,False),agent.select_action(s,False))
+    def test_priority(self):
+        self.assertEqual([success_priority(n) for n in (0,1,2,4,5,9,10)],[1,3,5,5,8,8,10])
+        b=ReplayBuffer(capacity=3,strategy='success'); s=np.zeros(12)
+        for _ in range(5): b.add(s,0,.1,s,False)
+        b.finish_episode(5); self.assertEqual(b.tree.total(),24)
+    def test_pretraining(self):
+        s=np.zeros(12,dtype=np.float32); a=DQNAgent(12); a.pretrain_on_demos([(s,i%2,.1,s,False) for i in range(80)],updates=2)
+        self.assertEqual(a.gradient_steps,2); self.assertEqual(a.training_steps,0); self.assertEqual(len(a.memory),0)
 
-
-def main():
-    s = np.zeros(12, dtype=np.float32)
-    s[4], s[5], s[9] = 0.2, 0.6, 0.5  # 75% of the gap
-    assert abs(gap_fraction(s) - 0.75) < 1e-6
-    reward_at_target = shaped_reward(s, 1.0, s, False)
-    s2 = s.copy()
-    s2[9] = 0.4  # 50% of the gap
-    assert reward_at_target > shaped_reward(s2, 1.0, s2, False)
-    assert shaped_reward(s, -1.0, s, True) < -1.0
-    assert shaped_reward(s, 0.1, s, False) == 0.1
-    assert shaped_reward(s, 1.0, s, False, mode="default") == 1.0
-    print("PASS: reward shaping")
-
-    for prioritized in (False, True):
-        agent = DQNAgent(state_size=12, prioritized_replay=prioritized)
-        for i in range(100):
-            agent.store(s, i % 2, 1.0 if i % 10 == 0 else 0.1, s2, i % 20 == 0)
-        batch = agent.memory.sample()
-        assert batch[0].shape == (64, 12)
-        assert batch[-1].shape == (64,)
-        assert np.isfinite(agent.learn())
-        agent.step()
-        with tempfile.TemporaryDirectory() as folder:
-            path = Path(folder) / "agent.pt"
-            agent.save(path, {"test": True})
-            restored, meta = DQNAgent.from_checkpoint(path)
-            assert restored.training_steps == agent.training_steps
-            assert meta["test"]
-            assert restored.select_action(s, training=False) in (0, 1)
-        print(f"PASS: {'prioritized' if prioritized else 'uniform'} replay, learning, checkpoint")
-
-    demos = [(s, i % 2, 0.1, s2, False) for i in range(80)]
-    agent = DQNAgent(12)
-    agent.pretrain_on_demos(demos, updates=2,
-                            reward_transform=lambda a, r, b, d: shaped_reward(a, r, b, d))
-    print("PASS: demonstration pretraining")
-    print("ALL UNIT TESTS PASSED")
-
-
-if __name__ == "__main__":
-    main()
+if __name__=='__main__': unittest.main()

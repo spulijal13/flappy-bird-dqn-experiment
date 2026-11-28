@@ -1,0 +1,2 @@
+reward_mode,model,training_seed,checkpoint,mean_pipes,median_pipes,max_pipes,std_pipes,capped_episodes,rate_1,rate_3,rate_5,rate_10
+default,baseline,123,best,2.5,2.5,4,1.5,0,1.0,0.5,0.0,0.0
