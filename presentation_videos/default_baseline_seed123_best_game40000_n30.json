@@ -1,5 +1,5 @@
 {
-  "checkpoint": "checkpoints/v3_frozen_default/baseline_seed123_best.pt",
+  "checkpoint": "checkpoints/default_reward/baseline_seed123_best.pt",
   "model": "baseline",
   "reward": "default",
   "training_seed": 123,

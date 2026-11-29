@@ -1,3 +1,0 @@
-reward_mode,model,training_seed,checkpoint,training_steps,checkpoint_sha256,eval_seed,pipes,raw_reward,steps,capped
-default,baseline,123,best,190000,e8f47f7507de7422c1843f2ea3019627989bd38fd0cd495571c74c902e10c344,30000,1,8.399999999999986,86,False
-default,baseline,123,best,190000,e8f47f7507de7422c1843f2ea3019627989bd38fd0cd495571c74c902e10c344,30001,4,22.40000000000006,199,False

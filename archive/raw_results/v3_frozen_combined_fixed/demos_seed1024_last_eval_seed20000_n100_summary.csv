@@ -1,2 +1,0 @@
-model,training_seed,checkpoint,training_steps,eval_seed,eval_episodes,mean_pipes,std_pipes,median_pipes,max_pipes,min_pipes,success_rate_1,success_rate_3,success_rate_5,success_rate_10,mean_raw_reward,mean_episode_steps,capped_episodes
-demos,1024,demos_seed1024_last,200000,20000,100,1.88,1.6809521111560557,1.0,8,0,0.93,0.24,0.08,0.0,12.17600000000001,116.11,0

@@ -1,2 +1,0 @@
-model,training_seed,checkpoint,training_steps,eval_seed,eval_episodes,mean_pipes,std_pipes,median_pipes,max_pipes,min_pipes,success_rate_1,success_rate_3,success_rate_5,success_rate_10,mean_raw_reward,mean_episode_steps,capped_episodes
-baseline,789,baseline_seed789_best,190000,20000,100,3.05,3.350746185553301,2.0,14,0,0.85,0.39,0.18,0.09,17.532000000000046,159.05,0

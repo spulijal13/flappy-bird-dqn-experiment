@@ -7,15 +7,16 @@ from pathlib import Path
 import gymnasium as gym
 import imageio.v2 as imageio
 import numpy as np
-from dqn import DQNAgent, MODEL_CONFIGS
+from dqn import MODEL_CONFIGS
 from rewards import REWARD_MODES
-from train import TRAIN_SEEDS, MAX_EPISODE_STEPS, evaluate_agent, get_score, run_tag, set_seed
+from train import TRAIN_SEEDS, MAX_EPISODE_STEPS, evaluate_agent, get_score, run_tag, set_seed, load_checkpoint
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--model', choices=MODEL_CONFIGS, default='baseline')
     p.add_argument('--reward', choices=REWARD_MODES, default='combined_adaptive')
+    p.add_argument('--run-name', help='Optional retraining run suffix')
     p.add_argument('--seed', type=int, choices=TRAIN_SEEDS, default=123, help='Training seed')
     p.add_argument('--checkpoint', choices=('best', 'last'), default='best')
     p.add_argument('--episodes', type=int, default=20)
@@ -25,7 +26,7 @@ def main():
     a = p.parse_args()
     if a.episodes < 1 or a.game_seed < 0 or (a.fps is not None and a.fps < 1):
         p.error('Episodes and FPS must be positive; game seed must be nonnegative.')
-    tag = run_tag(a.reward)
+    tag = run_tag(a.reward, name=a.run_name)
     path = Path('checkpoints') / tag / f'{a.model}_seed{a.seed}_{a.checkpoint}.pt'
     out = a.output or Path('presentation_videos') / f'{a.reward}_{path.stem}_game{a.game_seed}_n{a.episodes}.mp4'
     if out.suffix.lower() != '.mp4':
@@ -36,11 +37,7 @@ def main():
     if not path.is_file():
         p.error(f'Checkpoint not found: {path}')
     set_seed(a.game_seed)
-    agent, meta = DQNAgent.from_checkpoint(path)
-    expected = dict(model=a.model, seed=a.seed, run_tag=tag, checkpoint_type=a.checkpoint, reward_mode=a.reward)
-    for key, value in expected.items():
-        if meta.get(key) != value:
-            raise ValueError(f'Checkpoint metadata mismatch for {key}: {meta.get(key)!r} != {value!r}')
+    agent, _ = load_checkpoint(path, a.model, a.seed, a.reward, a.checkpoint, tag)
     metrics = evaluate_agent(agent, a.episodes, a.game_seed, MAX_EPISODE_STEPS)
     games = [dict(seed=a.game_seed+i, pipes=int(score), steps=int(metrics['lengths'][i]), capped=bool(metrics['capped'][i])) for i, score in enumerate(metrics['scores'])]
     for g in games:

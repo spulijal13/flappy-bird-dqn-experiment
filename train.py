@@ -1,5 +1,7 @@
-"""Frozen default-reward experiment. Run from the project root."""
+"""Train or evaluate any model across five seeds. Run from the project root."""
 import argparse
+import re
+from datetime import datetime
 import csv
 import hashlib
 import json
@@ -19,7 +21,6 @@ from dqn import (DQNAgent, MODEL_CONFIGS, BUFFER_SIZE, EPSILON_STEPS, EPSILON_VA
 
 from rewards import REWARD_MODES, StepContext, EpisodeResult, make_reward
 
-DEFAULT_RUN_TAG = 'v3_frozen_default'
 DEMO_PATH = Path('demonstrations/human_demos_all.pkl')
 VALIDATION_SEED = 10000
 TRAIN_SEEDS = (123, 456, 789, 1024, 2026)
@@ -97,13 +98,35 @@ def evaluate_agent(agent, episodes, seed, max_episode_steps=MAX_EPISODE_STEPS, r
                 capped_episodes=sum(capped), scores=scores, rewards=rewards, lengths=lengths, capped=capped)
 
 
-def run_tag(reward, smoke=False):
-    return f"v3_frozen_{reward}" + ("_smoke" if smoke else "")
+RUN_NAMES = dict(default='default_reward', combined_fixed='fixed_reward',
+                 combined_adaptive='adaptive_reward', alignment_linear='alignment_reward',
+                 pipe_quadratic_w0005='pipe_reward', survival_exponential_w0025='survival_reward')
 
 
-def train(model, seed, smoke=False, reward="default"):
+def run_tag(reward, smoke=False, name=None):
+    if name and not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]*', name):
+        raise ValueError('Run name must contain only letters, numbers, underscores or hyphens')
+    return RUN_NAMES[reward] + (f'_{name}' if name else '') + ('_smoke' if smoke else '')
+
+
+def load_checkpoint(path, model, seed, reward, kind, tag):
+    agent, meta = DQNAgent.from_checkpoint(path)
+    expected = dict(model=model, seed=seed, reward_mode=reward, checkpoint_type=kind)
+    # Original checkpoints retain their historical metadata and file hashes.
+    tags = {tag}
+    if tag == run_tag(reward):
+        tags.add(f'v3_frozen_{reward}')
+    if any(meta.get(k) != v for k, v in expected.items()) or meta.get('run_tag') not in tags:
+        raise ValueError(f'Checkpoint metadata mismatch: {path}')
+    steps = meta.get('train_steps_requested', STEPS)
+    if not 0 < agent.training_steps <= steps or (kind == 'last' and agent.training_steps != steps):
+        raise ValueError(f'Incomplete checkpoint: {path}')
+    return agent, meta
+
+
+def train(model, seed, smoke=False, reward="default", name=None):
     # Smoke runs are deliberately isolated and never used as research results.
-    tag = run_tag(reward, smoke)
+    tag = run_tag(reward, smoke, name)
     steps = 1200 if smoke else STEPS
     pretrain_updates = 2 if smoke else PRETRAIN_UPDATES
     eval_every = 600 if smoke else EVAL_EVERY
@@ -116,7 +139,7 @@ def train(model, seed, smoke=False, reward="default"):
     best_path, last_path = cp / f'{prefix}_best.pt', cp / f'{prefix}_last.pt'
     log_path = out / f'{prefix}_train.csv'
     if any(p.exists() for p in (best_path,last_path,log_path)):
-        raise FileExistsError(f'Existing run {prefix} in {tag}; archive its files before rerunning')
+        raise FileExistsError(f'Existing run {prefix} in {tag}; choose another --run-name')
     set_seed(seed)
     env = make_env()
     try:
@@ -150,7 +173,7 @@ def train(model, seed, smoke=False, reward="default"):
         best_mean, best_step = float('-inf'), 0
         episode = episode_steps = 0
         episode_reward = episode_shaped_reward = 0.
-        losses, recent_pipes = deque(maxlen=200), deque(maxlen=100)
+        losses = deque(maxlen=200)
         start = time.perf_counter()
         with log_path.open('x', newline='') as handle:
             writer = csv.DictWriter(handle, fieldnames=fields)
@@ -180,7 +203,6 @@ def train(model, seed, smoke=False, reward="default"):
                     episode += 1
                     diagnostics = json.dumps(shaper.diagnostics(), sort_keys=True)
                     shaper.on_episode_end(EpisodeResult(episode, step, pipes, episode_steps, episode_reward, episode_shaped_reward))
-                    recent_pipes.append(pipes)
                     writer.writerow(dict(event='episode', episode=episode, episode_steps=episode_steps, episode_pipes=pipes,
                                          episode_raw_reward=episode_reward, episode_shaped_reward=episode_shaped_reward, reward_diagnostics=diagnostics,
                                          loss=float(np.mean(losses)) if losses else '', flap_rate=agent.get_flap_rate(), **common))
@@ -205,14 +227,99 @@ def train(model, seed, smoke=False, reward="default"):
         env.close()
 
 
+
+def read_csv(path):
+    with path.open(newline='') as f:
+        return list(csv.DictReader(f))
+
+
+def write_csv(path, rows):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix('.tmp')
+    with tmp.open('w', newline='') as f:
+        writer = csv.DictWriter(f, fieldnames=list(dict.fromkeys(k for row in rows for k in row)))
+        writer.writeheader()
+        writer.writerows(rows)
+    tmp.replace(path)
+
+
+def evaluate_checkpoints(model, seeds, reward, tag, episodes=100, game_seed=20000, kinds=('best', 'last')):
+    rows = []
+    for seed in seeds:
+        for kind in kinds:
+            path = Path('checkpoints') / tag / f'{model}_seed{seed}_{kind}.pt'
+            agent, _ = load_checkpoint(path, model, seed, reward, kind, tag)
+            x = evaluate_agent(agent, episodes, game_seed)
+            meta = dict(model=model, training_seed=seed, reward_mode=reward, checkpoint_type=kind)
+            rows.extend(dict(meta, record_type='episode', episode=i+1, seed=game_seed+i,
+                             pipes=score, raw_reward=x['rewards'][i], steps=x['lengths'][i], capped=x['capped'][i])
+                        for i, score in enumerate(x['scores']))
+            rows.append(dict(meta, record_type='summary', checkpoint=path.stem,
+                             training_steps=agent.training_steps, eval_seed=game_seed, eval_episodes=episodes,
+                             **{k:v for k,v in x.items() if k not in ('scores','rewards','lengths','capped')}))
+            print(f'{path.stem}: mean={x["mean_pipes"]:.3f}, first pipe={x["success_rate_1"]:.1%}', flush=True)
+    return rows
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--model', required=True, choices=MODEL_CONFIGS)
-    p.add_argument('--seed', type=int, choices=TRAIN_SEEDS, default=123)
-    p.add_argument('--smoke', action='store_true')
+    p.add_argument('command', choices=('train', 'evaluate'))
+    p.add_argument('--model', required=True, choices=(*MODEL_CONFIGS, 'all'))
     p.add_argument('--reward', choices=REWARD_MODES, default='default')
+    p.add_argument('--seeds', nargs='+', type=int, choices=TRAIN_SEEDS, default=TRAIN_SEEDS)
+    p.add_argument('--run-name', help='Training: new output suffix (default: timestamp); evaluation: suffix to read')
+    p.add_argument('--smoke', action='store_true', help='Short training runs in separate output folders')
+    p.add_argument('--episodes', type=int, help='Evaluation games per checkpoint (default: 100; smoke: 2)')
+    p.add_argument('--game-seed', type=int, default=20000)
+    p.add_argument('--checkpoint', choices=('best', 'last', 'both'), default='both')
+    p.add_argument('--dry-run', action='store_true', help='Show jobs without writing or training')
     a = p.parse_args()
-    train(a.model, a.seed, a.smoke, a.reward)
+    models = tuple(MODEL_CONFIGS) if a.model == 'all' else (a.model,)
+    seeds = tuple(dict.fromkeys(a.seeds))
+    if (a.episodes is not None and a.episodes < 1) or a.game_seed < 0:
+        p.error('Episodes must be positive and game seed nonnegative')
+    if a.command == 'train' and (a.episodes is not None or a.game_seed != 20000 or a.checkpoint != 'both'):
+        p.error('Use the evaluate command for custom evaluation settings')
+    name = a.run_name
+    if a.command == 'train' and name is None:
+        name = datetime.now().strftime('run_%Y%m%d_%H%M%S_%f')
+    try:
+        tag = run_tag(a.reward, a.smoke, name)
+    except ValueError as e:
+        p.error(str(e))
+    cp, out = Path('checkpoints') / tag, Path('results') / tag
+    kinds = ('best', 'last') if a.checkpoint == 'both' else (a.checkpoint,)
+    # Check the entire request before starting expensive work.
+    for model in models:
+        if a.command == 'train':
+            existing = list(cp.glob(f'{model}_seed*_*.pt')) + list(out.glob(f'{model}_*.csv'))
+            if existing:
+                p.error(f'{model} already exists in {tag}; choose a new --run-name to retrain')
+        else:
+            missing = [cp / f'{model}_seed{s}_{k}.pt' for s in seeds for k in kinds
+                       if not (cp / f'{model}_seed{s}_{k}.pt').is_file()]
+            if missing:
+                p.error(f'Missing checkpoint: {missing[0]}')
+    print(f'{a.command}: models={models}, reward={a.reward}, seeds={seeds}\nCheckpoints: {cp}\nResults: {out}', flush=True)
+    if a.dry_run:
+        return
+    for model in models:
+        if a.command == 'train':
+            rows, evaluations = [], []
+            for seed in seeds:
+                train(model, seed, a.smoke, a.reward, name)
+                log = out / f'{model}_seed{seed}_train.csv'
+                rows.extend(dict(r, model=model, training_seed=seed, reward_mode=a.reward) for r in read_csv(log))
+                write_csv(out / f'{model}_train.csv', rows)
+                log.unlink()  # Consolidated successfully; do not recreate an archive.
+                evaluations.extend(evaluate_checkpoints(model, (seed,), a.reward, tag, 2 if a.smoke else 100))
+                write_csv(out / f'{model}_eval.csv', evaluations)
+        else:
+            n = a.episodes or (2 if a.smoke else 100)
+            rows = evaluate_checkpoints(model, seeds, a.reward, tag, n, a.game_seed, kinds)
+            # Include subset details so evaluating one seed cannot replace a five-seed result.
+            subset = '_'.join(map(str, seeds))
+            write_csv(out / f'{model}_eval_seed{a.game_seed}_n{n}_{a.checkpoint}_seeds{subset}.csv', rows)
 
 
 if __name__ == '__main__':

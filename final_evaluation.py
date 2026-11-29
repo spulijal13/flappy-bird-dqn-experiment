@@ -1,7 +1,6 @@
 """Fresh evaluation of frozen checkpoints. Run from project root; never trains."""
 import argparse
 import hashlib
-import json
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -9,8 +8,8 @@ from scipy.stats import t
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from dqn import DQNAgent, MODEL_CONFIGS
-from train import evaluate_agent, set_seed, run_tag, TRAIN_SEEDS, STEPS, MAX_EPISODE_STEPS
+from dqn import MODEL_CONFIGS
+from train import evaluate_agent, set_seed, run_tag, TRAIN_SEEDS, MAX_EPISODE_STEPS, load_checkpoint
 
 REWARDS = ('default', 'combined_fixed', 'combined_adaptive')
 KINDS = ('best', 'last')
@@ -49,13 +48,8 @@ def main():
         h = digest(path)
         dest = raw/f'{r}_{m}_{s}_{k}.csv'
         set_seed(SEED)
-        agent, meta = DQNAgent.from_checkpoint(path)
-        expected = dict(model=m,seed=s,run_tag=run_tag(r),checkpoint_type=k,reward_mode=r)
-        if any(meta.get(key)!=value for key,value in expected.items()):
-            raise ValueError(f'Metadata mismatch: {path}')
+        agent, meta = load_checkpoint(path, m, s, r, k, run_tag(r))
         step = agent.training_steps
-        if not (0 < step <= STEPS) or (k=='last' and step!=STEPS):
-            raise ValueError(f'Invalid checkpoint step: {path}')
         if dest.exists():
             df = pd.read_csv(dest)
             checks = dict(reward_mode=r,model=m,training_seed=s,checkpoint=k,training_steps=step,checkpoint_sha256=h)

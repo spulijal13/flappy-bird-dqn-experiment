@@ -1,7 +1,0 @@
-episode,seed,pipes,raw_reward,steps,capped,record_type,reward_mode,model,training_seed,checkpoint_type,checkpoint,training_steps,eval_seed,eval_episodes,mean_pipes,std_pipes,median_pipes,max_pipes,min_pipes,success_rate_1,success_rate_3,success_rate_5,success_rate_10,mean_raw_reward,mean_episode_steps,capped_episodes
-1,20000,0,2.0000000000000013,31,False,episode,combined_fixed,success_combined,123,best,,,,,,,,,,,,,,,,
-2,20001,0,2.0000000000000013,31,False,episode,combined_fixed,success_combined,123,best,,,,,,,,,,,,,,,,
-,,,,,,summary,combined_fixed,success_combined,123,best,success_combined_seed123_best,600,20000,2,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0.0,2.0000000000000013,31.0,0
-1,20000,0,2.0000000000000013,31,False,episode,combined_fixed,success_combined,123,last,,,,,,,,,,,,,,,,
-2,20001,0,2.0000000000000013,31,False,episode,combined_fixed,success_combined,123,last,,,,,,,,,,,,,,,,
-,,,,,,summary,combined_fixed,success_combined,123,last,success_combined_seed123_last,1200,20000,2,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0.0,2.0000000000000013,31.0,0
