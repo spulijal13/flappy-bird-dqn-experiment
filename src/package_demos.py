@@ -9,9 +9,9 @@ from statistics import mean, median, pstdev
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--root', type=Path, default=Path('demonstrations'))
+    p.add_argument('--root', type=Path, default=Path('data/demonstrations'))
     p.add_argument('--folders', nargs='+', default=['a_epi', 'b_epi', 's_epi'])
-    p.add_argument('--output', type=Path, default=Path('demonstrations/human_demos_all.pkl'))
+    p.add_argument('--output', type=Path, default=Path('data/demonstrations/human_demos_all.pkl'))
     p.add_argument('--min-pipes', type=int, default=10)
     a = p.parse_args()
     report = a.output.with_suffix('.csv')

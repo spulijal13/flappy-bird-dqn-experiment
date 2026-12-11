@@ -33,7 +33,7 @@ def main():
     p.add_argument('--smoke', action='store_true', help='One existing checkpoint, two fresh games, separate output')
     a = p.parse_args()
     n = 2 if a.smoke else N
-    out = Path('final_evaluation_smoke' if a.smoke else 'final_evaluation')
+    out = Path('reports') / ('final_evaluation_smoke' if a.smoke else 'final_evaluation')
     jobs = [(r,m,s,k,Path('checkpoints')/run_tag(r)/f'{m}_seed{s}_{k}.pt')
             for r in REWARDS for m in MODEL_CONFIGS for s in TRAIN_SEEDS for k in KINDS]
     if a.smoke:
@@ -41,7 +41,7 @@ def main():
     missing = [str(j[-1]) for j in jobs if not j[-1].is_file()]
     if missing:
         raise FileNotFoundError('Missing checkpoints:\n'+'\n'.join(missing))
-    out.mkdir(exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     raw = out/'per_checkpoint'; raw.mkdir(exist_ok=True)
     frames = []
     for i,(r,m,s,k,path) in enumerate(jobs,1):

@@ -21,7 +21,7 @@ from dqn import (DQNAgent, MODEL_CONFIGS, BUFFER_SIZE, EPSILON_STEPS, EPSILON_VA
 
 from rewards import REWARD_MODES, StepContext, EpisodeResult, make_reward
 
-DEMO_PATH = Path('demonstrations/human_demos_all.pkl')
+DEMO_PATH = Path('data/demonstrations/human_demos_all.pkl')
 VALIDATION_SEED = 10000
 TRAIN_SEEDS = (123, 456, 789, 1024, 2026)
 STEPS = 200000

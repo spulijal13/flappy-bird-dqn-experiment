@@ -1,0 +1,15 @@
+numpy
+torch
+gymnasium
+flappy-bird-gymnasium==0.4.0
+pygame
+pandas
+matplotlib
+scipy
+imageio
+imageio-ffmpeg
+nbformat
+nbclient
+nbconvert
+ipykernel
+jupyterlab

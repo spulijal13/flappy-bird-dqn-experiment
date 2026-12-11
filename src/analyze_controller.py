@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Offline controller selection. No DQN training, checkpoint writes or evaluation leakage.
-Run: python analyze_controller.py --input results
+Run: python src/analyze_controller.py --input results
 Requires numpy. Outputs CSV rankings, winner trajectories and JSON configuration.
 """
 import argparse
@@ -100,7 +100,7 @@ def write_csv(path, rows):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--input',type=Path,default=Path('results'))
-    p.add_argument('--output',type=Path,default=Path('adaptive_offline_results'))
+    p.add_argument('--output',type=Path,default=Path('reports/controller_analysis'))
     a=p.parse_args(); a.output.mkdir(parents=True,exist_ok=True)
     runs=load_runs(a.input)
     # Preserve the original selection dataset when reading the final results tree.
